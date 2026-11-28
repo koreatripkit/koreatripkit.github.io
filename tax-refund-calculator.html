@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>Korea Tax Refund Calculator 2026 — Immediate vs Airport Refund</title>
+<meta name="description" content="How much of Korea's VAT actually comes back? Enter a receipt and see the refund in KRW and USD, whether the shop can take it off at the till, and what to do at Incheon Airport customs.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Tax Refund Calculator 2026 — Immediate vs Airport Refund">
+<meta property="og:description" content="One receipt in, the real refund out: the table amount, the effective rate, and whether you claim it at the till or at Incheon Airport.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F172A;
+    --body:#334155;
+    --muted:#64748B;
+    --line:#E2E8F0;
+    --line-2:#CBD5E1;
+    --blue:#2563EB;
+    --blue-ink:#1D4ED8;
+    --wash:#F8FAFC;
+    --radius:10px;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  /* Inter's won sign is drawn wide and cluttered; take U+20A9 from a Korean system face instead */
+  @font-face{
+    font-family:"WonGlyph";
+    src:local("Apple SD Gothic Neo"),local("Noto Sans CJK KR"),local("Noto Sans KR"),local("Malgun Gothic"),local("Roboto"),local("Segoe UI"),local("Arial");
+    unicode-range:U+20A9;
+  }
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:#FFFFFF;
+    color:var(--body);
+    font-family:"WonGlyph","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.62;
+    letter-spacing:-0.011em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3,h4{color:var(--ink);margin:0;letter-spacing:-0.025em;font-weight:650}
+  h1{font-size:42px;line-height:1.1;font-weight:700}
+  h2{font-size:25px;line-height:1.28;margin-bottom:8px}
+  h3{font-size:16px;line-height:1.4;margin:30px 0 10px;letter-spacing:-0.015em}
+  h4{font-size:15px;line-height:1.45}
+  p{margin:0 0 12px}
+  a{color:var(--blue-ink);text-decoration:none;border-bottom:1px solid rgba(37,99,235,.25)}
+  a:hover{border-bottom-color:var(--blue)}
+  small{font-size:13px;line-height:1.55}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* ---------- header ---------- */
+  .site-header{border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:5}
+  .site-header .wrap{padding:0 24px}
+  .brand-row{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:650;font-size:15px;letter-spacing:-0.02em;border-bottom:0;white-space:nowrap}
+  .brand i{display:block;width:16px;height:16px;border:2px solid var(--blue);border-radius:3px;border-right-color:transparent;transform:rotate(-12deg)}
+  .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a:hover{color:var(--ink)}
+  .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:44px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+  .kicker{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:600}
+  .hero p.lead{font-size:17.5px;line-height:1.55;color:var(--body);max-width:60ch;margin:14px 0 0}
+  .verified{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--muted);margin-top:16px;letter-spacing:0}
+
+  section{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+  section:last-of-type{border-bottom:0}
+  .sec-head{max-width:62ch;margin-bottom:22px}
+  .sec-head p{color:var(--muted);margin:0;font-size:15px}
+
+  /* ---------- calculator ---------- */
+  .calc{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:start}
+  .form{margin:0}
+  .q{border:0;margin:0 0 26px;padding:0}
+  .q-legend{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0}
+  .q-n{font-size:11.5px;font-weight:700;color:var(--blue);letter-spacing:.02em}
+  .q-t{font-size:14.5px;font-weight:600;color:var(--ink);letter-spacing:-0.01em}
+  .q-hint{font-size:12.5px;color:var(--muted);margin-left:auto;letter-spacing:0}
+
+  /* segment cards */
+  .seg-grid{display:grid;gap:8px}
+  .seg-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .seg-rows{grid-template-columns:1fr}
+  .seg-amount{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .seg-count{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .seg{
+    position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;
+    min-height:52px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius);
+    background:#fff;cursor:pointer;font-family:inherit;text-align:left;
+    transition:border-color .12s ease,background .12s ease,color .12s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .seg:hover{border-color:var(--line-2);background:var(--wash)}
+  .seg:active{transform:scale(.985)}
+  .seg input{position:absolute;opacity:0;width:0;height:0;pointer-events:none}
+  .seg .t{font-size:14.5px;font-weight:550;color:var(--ink);line-height:1.3;letter-spacing:-0.005em}
+  .seg .s{font-size:12px;color:var(--muted);line-height:1.35;letter-spacing:0}
+  .seg.on{background:var(--ink);border-color:var(--ink)}
+  .seg.on .t{color:#fff}
+  .seg.on .s{color:#CBD5E1}
+  .seg:focus-within{outline:2px solid rgba(37,99,235,.4);outline-offset:2px}
+  .seg-amount .seg,.seg-count .seg{align-items:center;text-align:center;padding:9px 4px;min-height:50px}
+  .seg-amount .t{font-size:13.5px;font-weight:600}
+  .seg-amount .s{font-size:10.5px;letter-spacing:.01em}
+  .seg-count .t{font-size:15px;font-weight:600}
+  .seg-count .s{font-size:10.5px;letter-spacing:.02em}
+  .seg-rows .seg{min-height:56px}
+  .seg-rows .s{color:var(--body);font-size:12.5px}
+  .seg-rows.on .s{color:#CBD5E1}
+
+  .field{display:flex;align-items:center;gap:8px;margin-top:8px;border:1px solid var(--line);border-radius:var(--radius);padding:0 12px;height:48px;background:#fff;transition:border-color .12s ease}
+  .field:focus-within{border-color:var(--ink)}
+  .field .cur{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:-0.01em}
+  .field input{
+    border:0;outline:0;background:transparent;font:inherit;font-size:16px;font-weight:600;
+    color:var(--ink);letter-spacing:-0.01em;width:100%;min-width:0;-moz-appearance:textfield;
+  }
+  .field input::-webkit-outer-spin-button,.field input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .field .lbl{font-size:11.5px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .reset{margin-top:2px;font-size:13px;color:var(--muted);background:none;border:0;padding:6px 0;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:6px}
+  .reset:hover{color:var(--ink)}
+
+  /* ---------- result ---------- */
+  .result-col{position:sticky;top:20px}
+  .pick{border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -18px rgba(15,23,42,.25)}
+  .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:700;margin:0 0 8px}
+  .pick h2{font-size:24px;line-height:1.2;margin:0 0 6px;letter-spacing:-0.03em}
+  .why{font-size:14px;line-height:1.5;color:var(--body);margin:0 0 16px;max-width:44ch}
+  .total{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+  @keyframes tick{0%{opacity:.3}100%{opacity:1}}
+  .flash{animation:tick .4s ease}
+  .total .krw{font-size:34px;font-weight:700;color:var(--ink);letter-spacing:-0.04em;line-height:1}
+  .total .krw .u{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0;margin-right:6px}
+  .total .usd{font-size:13.5px;color:var(--muted);letter-spacing:0}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:16px}
+  .stat{background:#fff;padding:9px 10px}
+  .stat span{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .stat b{font-size:14px;color:var(--ink);font-weight:650;letter-spacing:-0.02em}
+  .cashnote{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+  .backup{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--wash)}
+  .backup .lbl{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:4px}
+  .backup .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .backup .nm{font-size:14px;font-weight:600;color:var(--ink)}
+  .backup .pc{font-size:14px;font-weight:650;color:var(--ink);white-space:nowrap}
+  .backup .bl{font-size:12.5px;color:var(--muted);line-height:1.45;margin:4px 0 0}
+
+  .detail{margin-top:26px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;font-weight:600;color:var(--ink);background:var(--wash);border-top:1px solid var(--line)}
+  .cards-table th:first-child,.cards-table td.c-name{width:168px}
+  td.r,th.r{text-align:right;white-space:nowrap}
+  tr.tr td{font-weight:650;color:var(--ink);border-top:1px solid var(--line-2);border-bottom:0;padding-top:11px}
+  .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:0 22px}
+  .tbl-scroll table{min-width:520px}
+  ol.check,ul.pitfalls{margin:0;padding-left:19px}
+  ol.check li,ul.pitfalls li{margin-bottom:9px;font-size:13.8px;line-height:1.5}
+  ol.check li::marker{color:var(--blue);font-weight:700}
+  ul.pitfalls li::marker{color:var(--ink)}
+  ul.pitfalls li b{color:var(--ink);font-weight:600}
+  .phase{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:20px 0 8px}
+  .assume{margin-top:14px;font-size:12px;color:var(--muted);line-height:1.55;letter-spacing:0}
+
+  /* ---------- ad + cta ---------- */
+  .ad{margin:28px auto;max-width:var(--max);padding:0 24px}
+  .ad-inner{border:1px dashed var(--line-2);border-radius:6px;min-height:92px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;color:#94A3B8;font-size:11.5px;letter-spacing:.02em;text-align:center;padding:10px}
+  .ad-label{display:block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#94A3B8;margin-bottom:6px}
+  .cta-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+  .cta-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;border-bottom-width:1px}
+  .cta-row:last-child{border-bottom:0}
+  .cta-title{color:var(--ink);font-weight:600;font-size:15px;letter-spacing:-0.015em}
+  .cta-sub{color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.45}
+  .cta-row .go{font-size:13.5px;white-space:nowrap;border-bottom:0;color:var(--blue-ink);font-weight:550}
+  .cta-row:hover .go{color:var(--blue)}
+
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  .rule{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .rule-n{font-size:11.5px;font-weight:700;color:var(--blue);padding-top:3px}
+  .rule h4{margin:0 0 3px;font-size:14.5px}
+  .rule p{margin:0;font-size:13.8px;line-height:1.5;color:var(--body)}
+
+  .faq{max-width:72ch}
+  .faq details{border-bottom:1px solid var(--line);padding:15px 0}
+  .faq summary{cursor:pointer;font-size:15.5px;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;letter-spacing:-0.015em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--muted);font-weight:400;font-size:19px;line-height:1.1}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq details p{margin:9px 0 0;font-size:14px;line-height:1.6}
+  .sources{font-size:12.5px;color:var(--muted);line-height:1.55}
+  .sources ul{margin:6px 0 0;padding-left:18px}
+  .sources li{margin-bottom:4px}
+  .tnote{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.55}
+
+  /* stacked card table on small screens */
+  @media (max-width:640px){
+    .cards-table thead{display:none}
+    .cards-table tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+    .cards-table tr:last-child{border-bottom:0}
+    .cards-table td{display:block;border:0;padding:0 0 9px;font-size:13.5px;line-height:1.5}
+    .cards-table td::before{content:attr(data-label);display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 2px}
+    .cards-table td.c-name{display:block;padding:0 0 10px;font-size:15px;line-height:1.35}
+    .cards-table td.c-name::before{display:none}
+    .cards-table td b{font-size:15px}
+    .cards-table small{font-size:12.5px}
+    .cards-wrap{overflow:visible;margin:0;padding:0}
+    .cards-wrap table{min-width:0}
+    .detail .tbl-scroll table{min-width:0}
+  }
+
+  .site-footer{padding:32px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-footer p{max-width:74ch;line-height:1.6}
+  .foot-nav{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+
+  /* ---------- mobile sticky bar ---------- */
+  .sticky-bar{display:none}
+  @media (max-width:900px){
+    .sticky-bar{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;
+      align-items:center;justify-content:space-between;gap:12px;
+      padding:10px 18px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(255,255,255,.97);backdrop-filter:saturate(180%) blur(10px);
+      border-top:1px solid var(--line);cursor:pointer;
+    }
+    .sticky-bar .left{min-width:0}
+    .sticky-bar .k{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+    .sticky-bar .v{display:block;font-size:13.5px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-0.01em}
+    .sticky-bar .right{display:flex;align-items:center;gap:8px;white-space:nowrap}
+    .sticky-bar .sum{font-size:17px;font-weight:700;color:var(--ink);letter-spacing:-0.03em}
+    .sticky-bar .chev{color:var(--blue);font-size:16px;line-height:1}
+    body{padding-bottom:78px}
+    .calc{grid-template-columns:minmax(0,1fr);gap:30px}
+    .form,.result-col{min-width:0}
+    .result-col{position:static}
+    .rules{grid-template-columns:1fr}
+    h1{font-size:33px}
+    .hero{padding-top:34px;padding-bottom:22px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .site-header .wrap{padding:0 18px}
+    .brand-row{height:52px}
+    .brand{font-size:14px}
+    .header-meta{font-size:11px}
+    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
+    .site-nav a{padding:8px 0 7px}
+    .hero{padding-top:22px;padding-bottom:18px}
+    .kicker{margin-bottom:9px;font-size:10.5px}
+    h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
+    .hero p.lead{font-size:15px;line-height:1.5;margin-top:10px}
+    .verified{font-size:11px;margin-top:12px;gap:2px 12px}
+    section{padding:30px 0}
+    h2{font-size:21px}
+    .q{margin-bottom:22px}
+    .q-t{font-size:14px}
+    .q-hint{font-size:11.5px}
+    .seg-amount .t{font-size:13px}
+    .seg-amount .s{font-size:9.5px}
+    .seg-rows .seg{min-height:58px}
+    .pick{padding:18px 16px 14px;border-radius:12px}
+    .pick h2{font-size:21px}
+    .why{font-size:13.5px}
+    .total .krw{font-size:31px}
+    .tbl-scroll{margin:0 -16px;padding:0 16px}
+    .cta-row{flex-direction:column;align-items:flex-start;gap:4px}
+    .ad{padding:0 18px;margin:22px auto}
+    .ad-inner{min-height:80px}
+    .stats{grid-template-columns:repeat(3,1fr)}
+    .stat{padding:8px 8px}
+    .stat b{font-size:13px}
+  }
+  @media (max-width:360px){
+    .site-header .wrap{padding:0 14px;gap:10px}
+    .brand{font-size:12.5px;gap:6px}
+    .brand i{width:14px;height:14px}
+    .wrap{padding:0 14px}
+    .tbl-scroll{margin:0 -14px;padding:0 14px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-row">
+      <a class="brand" href="index.html"><i></i>Korea Trip Kit</a>
+      <div class="header-meta">Updated 29 Nov 2026</div>
+    </div>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="transit-card-picker.html">Transit Cards</a>
+      <a href="tax-refund-calculator.html" class="on" aria-current="page">Tax Refund</a>
+      <a href="essential-apps-korea.html">Apps</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="kicker">Tax refunds</p>
+    <h1>How much of Korea's VAT actually comes back?</h1>
+    <p class="lead">Less than the sticker suggests. Enter one receipt and see the cash, the real rate, and whether you claim it at the till or at the airport.</p>
+    <div class="verified">
+      <span>Rules: Special Cases Regulations, in force 2 Jan 2026</span>
+      <span>Refund table: Global Tax Free, Aug 2026</span>
+      <span>Updated 29 Nov 2026</span>
+    </div>
+  </div>
+
+  <section id="calculator" style="padding-top:26px">
+    <div class="wrap">
+      <noscript><p style="font-size:14px;color:#64748B;margin:0 0 18px">The calculator needs JavaScript. The comparison table, the refund tiers and the FAQ below are plain HTML.</p></noscript>
+      <div class="calc">
+        <form class="form" id="form">
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">01</span><span class="q-t">Purchase amount per receipt</span><span class="q-hint">tax included</span></div>
+            <div class="seg-grid seg-amount" id="amount-opts">
+              <label class="seg"><input type="radio" name="amount" value="15000" data-custom="0">
+                <span class="t">KRW 15,000</span><span class="s">the minimum</span></label>
+              <label class="seg"><input type="radio" name="amount" value="50000" data-custom="0">
+                <span class="t">KRW 50,000</span><span class="s">a basket</span></label>
+              <label class="seg on"><input type="radio" name="amount" value="150000" data-custom="0" checked>
+                <span class="t">KRW 150,000</span><span class="s">a splurge</span></label>
+              <label class="seg"><input type="radio" name="amount" value="300000" data-custom="0">
+                <span class="t">KRW 300,000</span><span class="s">a bag</span></label>
+              <label class="seg"><input type="radio" name="amount" value="600000" data-custom="0">
+                <span class="t">KRW 600,000</span><span class="s">a big buy</span></label>
+            </div>
+            <div class="field">
+              <span class="cur">KRW </span>
+              <input type="number" id="amount-custom" inputmode="numeric" min="0" step="1000" placeholder="Exact amount" aria-label="Custom purchase amount in won">
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">02</span><span class="q-t">Where are you buying?</span></div>
+            <div class="seg-grid seg-rows">
+              <label class="seg on"><input type="radio" name="store" value="brand" checked>
+                <span class="t">Brand store — immediate refund</span><span class="s">Olive Young, Musinsa, department-store counters</span></label>
+              <label class="seg"><input type="radio" name="store" value="standard">
+                <span class="t">Standard tax-free shop</span><span class="s">A Tax Free sign; you claim it later</span></label>
+              <label class="seg"><input type="radio" name="store" value="dutyfree">
+                <span class="t">Duty-free shop</span><span class="s">Lotte, Shilla — the price is already tax-free</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">03</span><span class="q-t">Receipts this size</span><span class="q-hint">and the whole trip</span></div>
+            <div class="seg-grid seg-count" id="count-opts">
+              <label class="seg on"><input type="radio" name="count" value="1" checked><span class="t">1</span><span class="s">receipt</span></label>
+              <label class="seg"><input type="radio" name="count" value="2"><span class="t">2</span><span class="s">receipts</span></label>
+              <label class="seg"><input type="radio" name="count" value="3"><span class="t">3</span><span class="s">receipts</span></label>
+              <label class="seg"><input type="radio" name="count" value="5"><span class="t">5</span><span class="s">receipts</span></label>
+              <label class="seg"><input type="radio" name="count" value="8"><span class="t">8</span><span class="s">receipts</span></label>
+            </div>
+            <div class="field">
+              <span class="cur">KRW </span>
+              <input type="number" id="trip-total" inputmode="numeric" min="0" step="10000" placeholder="Trip total, all shops (optional)" aria-label="Total shopping this trip in won">
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">04</span><span class="q-t">Passport at the checkout?</span></div>
+            <div class="seg-grid seg-pair">
+              <label class="seg on"><input type="radio" name="passport" value="physical" checked>
+                <span class="t">Yes, original passport</span><span class="s">The booklet, in my bag</span></label>
+              <label class="seg"><input type="radio" name="passport" value="photo">
+                <span class="t">No, photo only</span><span class="s">A picture or a copy</span></label>
+            </div>
+          </fieldset>
+
+          <button type="button" class="reset" id="reset">↺ Reset to defaults</button>
+        </form>
+
+        <div class="result-col" id="result-col">
+          <div id="result" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-top">AdSense slot — top (responsive, 1 unit)</div>
+  </div>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Four ways to pay less tax, and where they stop</h2>
+        <p>They are not interchangeable. The amount is often the same; the timing, the limits and the queue are not.</p>
+      </div>
+      <div class="tbl-scroll cards-wrap">
+        <table class="cards-table">
+          <thead>
+            <tr><th>Route</th><th>When the money comes back</th><th>Amount limits</th><th>What you still do at departure</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="c-name"><b>Immediate refund</b><br><small>at the till</small></td><td data-label="When">At checkout — the tax is taken off the price you pay.</td><td data-label="Limits">KRW 15,000 or more per receipt, <b>under KRW 1,000,000</b> per receipt, and KRW 5,000,000 in total since you entered Korea.</td><td data-label="At departure">Nothing to claim, but the export still has to be confirmed. Customs can select you: passport and unused goods.</td></tr>
+            <tr><td class="c-name"><b>Airport refund</b><br><small>after immigration</small></td><td data-label="When">On departure day, at the kiosk and refund desk after security.</td><td data-label="Limits">KRW 15,000 or more per receipt. <b>No upper limit</b> — this is where a KRW 1M+ purchase goes.</td><td data-label="At departure">Kiosk in the departures hall before your bag is out of your hands; customs desk if flagged; refund desk airside.</td></tr>
+            <tr><td class="c-name"><b>Downtown refund</b><br><small>before the airport</small></td><td data-label="When">Cash in the city, days before you fly — against a card hold.</td><td data-label="Limits">KRW 15,000 or more, up to <b>KRW 6,000,000</b> per receipt, and only that operator's vouchers.</td><td data-label="At departure">Customs confirmation, or the hold on your card is charged.</td></tr>
+            <tr><td class="c-name"><b>Duty-free shop</b><br><small>Lotte, Shilla</small></td><td data-label="When">Never — there is no refund, because the price already excludes the tax.</td><td data-label="Limits">No KRW 15,000 floor. Procurement is limited by your outbound flight and your destination's allowance.</td><td data-label="At departure">Collect downtown or online orders at the airport pickup desk after immigration.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tnote">The refund amount is the same on the first three routes: they all pay the operator's table figure. What changes is when you get it, how much of it the limits allow, and what happens if the paperwork fails.</p>
+    </div>
+  </section>
+
+  <section id="tiers">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What actually comes back, by receipt size</h2>
+        <p>Global Tax Free's published table, the one behind most Korean receipts. Not 10% — never 10%.</p>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr><th>Receipt, tax incl. (KRW)</th><th class="r">Refund (KRW)</th><th class="r">% of price</th><th class="r">VAT inside (KRW)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>15,000 – 29,999</td><td class="r">1,000</td><td class="r">6.7% at the minimum</td><td class="r">1,364</td></tr>
+            <tr><td>30,000 – 49,999</td><td class="r">2,000</td><td class="r">6.7%</td><td class="r">2,727</td></tr>
+            <tr><td>50,000 – 74,999</td><td class="r">3,000</td><td class="r">6.0%</td><td class="r">4,545</td></tr>
+            <tr><td>75,000 – 99,999</td><td class="r">5,000</td><td class="r">6.7%</td><td class="r">6,818</td></tr>
+            <tr><td>100,000 – 124,999</td><td class="r">7,000</td><td class="r">7.0%</td><td class="r">9,091</td></tr>
+            <tr><td>200,000 – 224,999</td><td class="r">12,000</td><td class="r">6.0%</td><td class="r">18,182</td></tr>
+            <tr><td>300,000 – 324,999</td><td class="r">19,000</td><td class="r">6.3%</td><td class="r">27,273</td></tr>
+            <tr><td>500,000 – 549,999</td><td class="r">35,000</td><td class="r">7.0%</td><td class="r">45,455</td></tr>
+            <tr><td>1,000,000 – 1,099,999</td><td class="r">75,000</td><td class="r">7.5%</td><td class="r">90,909</td></tr>
+            <tr><td>2,000,000 – 2,099,999</td><td class="r">150,000</td><td class="r">7.5%</td><td class="r">181,818</td></tr>
+            <tr><td>5,000,000 – 5,099,999</td><td class="r">390,000</td><td class="r">7.8%</td><td class="r">454,545</td></tr>
+            <tr><td>6,000,000 or more</td><td class="r">90% of the VAT</td><td class="r">≈8.2%</td><td class="r">price ÷ 11</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tnote">The table is a staircase, not a curve: at KRW 29,999 you get KRW 1,000, at KRW 30,000 you get KRW 2,000. The bands between the rows above are in the calculator. Global Blue, CubeRefund, Easy Tax Refund and NICE run their own tables and can pay a few hundred to a couple of thousand won differently on the same receipt.</p>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>2026 rules that change the answer</h2>
+        <p>Most guides online still describe the pre-2024 system: KRW 30,000 minimum, KRW 500,000 per purchase. Here is what is in force now.</p>
+      </div>
+      <div class="rules">
+        <div class="rule"><div class="rule-n">01</div><div><h4>The minimum is KRW 15,000</h4><p>Per receipt, tax included, since 1 January 2024 — not KRW 30,000. Two receipts from different shops are never added together, and two receipts of KRW 14,000 earn nothing.</p></div></div>
+        <div class="rule"><div class="rule-n">02</div><div><h4>Instant refund: under KRW 1M a receipt, KRW 5M a trip</h4><p>Both caps doubled on 1 January 2024. Exactly KRW 1,000,000 does not qualify at the till, because the rule says "under", not "up to".</p></div></div>
+        <div class="rule"><div class="rule-n">03</div><div><h4>The till can also take it back</h4><p>An immediate refund still needs the export confirmed at departure. Skip the customs step and the operator can charge the discount back to your card weeks later.</p></div></div>
+        <div class="rule"><div class="rule-n">04</div><div><h4>Three months, sealed</h4><p>Goods must leave Korea within three months of purchase, unused. Leave something behind and later purchases lose the instant refund until it is resolved.</p></div></div>
+        <div class="rule"><div class="rule-n">05</div><div><h4>Not 10% — 6 to 8%</h4><p>The VAT inside a Korean price is 1/11, or 9.09%. Operators keep 15–34% of it as an approved fee. What lands in your hand is about 6–8% of the price.</p></div></div>
+        <div class="rule"><div class="rule-n">06</div><div><h4>Cosmetic surgery refunds have ended</h4><p>The VAT refund on cosmetic and dermatology procedures stopped at the end of 31 December 2025. Services supplied in 2026 are not refundable; two bills to bring it back are still in committee in November 2026, not law.</p></div></div>
+        <div class="rule"><div class="rule-n">07</div><div><h4>Cruise passengers joined in April 2026</h4><p>From 6 April 2026 cruise visitors can use immediate and downtown refunds too. The system had been tied to immigration records that a cruise landing did not produce, so this group was left out until the customs service linked the passenger lists.</p></div></div>
+        <div class="rule"><div class="rule-n">08</div><div><h4>Downtown means a card hold</h4><p>Cash up to KRW 6,000,000 a receipt, against a credit-card hold of about 110%. Miss the customs confirmation at departure and the hold is charged.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Questions visitors ask at the till</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Is the tax refund really 10% of what I paid?</summary>
+          <p>No. Korean prices include VAT, so the tax inside a KRW 100,000 receipt is KRW 9,091 (the price ÷ 11), not KRW 10,000. The refund operator then keeps an approved fee of roughly 15–34% of that. On the Global Tax Free table most receipts get 6–8% of the price back: KRW 7,000 on KRW 100,000, KRW 35,000 on KRW 500,000, KRW 75,000 on KRW 1,000,000. Only receipts of KRW 6,000,000 or more reach 90% of the VAT.</p>
+        </details>
+        <details>
+          <summary>Can I use a photo of my passport instead of the original?</summary>
+          <p>Not for an immediate refund. The shop has to confirm your passport when it sells at the tax-off price, and Olive Young's English notice asks for the physical passport — a photo, a copy or a mobile ID will not do. Pay full price and take the tax-free voucher instead, but plan on carrying the original anyway: the airport kiosk reads it, and customs can ask for it with the goods.</p>
+        </details>
+        <details>
+          <summary>What happens if one receipt is KRW 1,000,000 or more?</summary>
+          <p>You lose the instant refund, not the refund itself. The till route only covers a single transaction under KRW 1,000,000. Pay the full price, take the voucher, and claim at the airport, which has no upper limit. It can even pay better: at the table KRW 999,999 comes back as KRW 68,000, while KRW 1,000,000 comes back as KRW 75,000.</p>
+        </details>
+        <details>
+          <summary>I already got the refund at the till. Do I still see customs?</summary>
+          <p>The export still has to be confirmed. The shop files your purchase electronically, so most travellers walk straight through, but customs can select you and ask for the passport and the unused goods. Keep them sealed and, if you can, in your hand luggage. If the export is never confirmed, the refund can be taken back from your card.</p>
+        </details>
+        <details>
+          <summary>Is duty-free cheaper than claiming the refund?</summary>
+          <p>Compare the final price, not the label. A duty-free price excludes VAT and customs duty, so nothing is refunded later and there is no KRW 15,000 minimum — but downtown and online orders have to be collected at the airport after immigration. A domestic shop with a 6–8% refund can still beat it in a sale, and you leave with the item in your bag and a return option.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-bottom">AdSense slot — below the calculator result (responsive, 1 unit)</div>
+  </div>
+
+  <section id="before-you-go">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Before you shop</h2>
+        <p>Three things that decide how much of this refund you actually keep. Links are affiliate placeholders.</p>
+      </div>
+      <div class="cta-strip">
+        <a class="cta-row" href="#affiliate-oliveyoung">
+          <span><span class="cta-title">Olive Young — stores with immediate refund</span><div class="cta-sub">The tax comes off at the till from KRW 15,000, passport in hand. Not every branch participates.</div></span>
+          <span class="go">See stores →</span>
+        </a>
+        <a class="cta-row" href="#affiliate-esim">
+          <span><span class="cta-title">eSIM with data for the airport</span><div class="cta-sub">The refund desk is airside and the queues move; a working phone gets you the kiosk app and your vouchers.</div></span>
+          <span class="go">Compare →</span>
+        </a>
+        <a class="cta-row" href="#affiliate-arex">
+          <span><span class="cta-title">AREX ticket to Incheon Airport</span><div class="cta-sub">Leave a buffer on departure day: the customs desk sits before check-in, and that queue is the one that costs refunds.</div></span>
+          <span class="go">Book →</span>
+        </a>
+      </div>
+      <p class="assume" style="margin-top:16px">Also in this series: the <a href="transit-card-picker.html">Korea transit card picker</a> — T-money, Climate Card, WOWPASS and NAMANE in 2026.</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How this is calculated</h2>
+      </div>
+      <div style="max-width:74ch">
+        <p>Each receipt is priced with Global Tax Free's published refund table (August 2026) — the operator behind a large share of Korean tax-free receipts — with receipts of KRW 6,000,000 or more paid at 90% of the VAT rounded down to KRW 1,000. Other operators pay slightly differently, so treat the figure as an estimate within a few thousand won. Shops may take the operator's approved fee out of the amount, which the table already reflects.</p>
+        <p>The calculator treats the receipts you describe as purchases made since you entered Korea and counts them against the KRW 5,000,000 trip cap for immediate refunds. The "total shopping this trip" box is read as the worst case: everything else you bought may also have used an immediate refund, which matters once the trip passes KRW 5,000,000. Above that line the calculator moves the excess receipts to the airport route, where there is no cap.</p>
+        <p>Duty-free shops are not a refund at all: the price already excludes VAT and customs duty, so the refund is zero and the saving shows up in the sticker. The comparison to a domestic price in the result is VAT only — imported goods also skip customs duty, which varies by item.</p>
+        <p>Dollar figures use KRW 1,340 per US$1, the Bank of Korea reference rate on 28 November 2026. Your card issuer's rate will differ, and refunds paid in cash at the airport are in won (T1 also pays dollars and yen).</p>
+        <p class="sources">Sources checked 29 November 2026:
+          <ul>
+            <li>「외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정」, in force 2 January 2026 — Articles 6, 8, 9 and 10-2, and its Enforcement Rule, Article 2</li>
+            <li>Korea Tourism Organization, VisitKorea tax refund guide (updated 20 October 2025)</li>
+            <li>Incheon International Airport Corporation, domestic-tax refund procedure and counter hours, airport.kr</li>
+            <li>Global Tax Free refund rate table (merchant guide and IR book, 2026); CubeRefund published table for comparison</li>
+            <li>Ministry of Patriots and Veterans Affairs / Korea Customs Service release, 3 April 2026 — cruise passengers and refund routes</li>
+            <li>National Assembly bill 2218234 (10 April 2026) and 2220579 (13 August 2026) on cosmetic-procedure VAT refunds — both in committee</li>
+          </ul>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Korea Trip Kit is an independent guide to the practical side of visiting Korea — cards, refunds, apps and the rules that catch visitors out. Fares, fees and app behaviour change without much notice; check the operator's page on the day you travel. Some outbound links are affiliate links, which may earn this site a commission at no extra cost to you.</p>
+    <div class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="transit-card-picker.html">Transit Cards</a>
+      <a href="tax-refund-calculator.html">Tax Refund</a>
+      <a href="essential-apps-korea.html">Apps</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+    <p style="margin-top:10px">Korea Trip Kit · Updated 29 November 2026</p>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="sticky" role="button" tabindex="0" aria-label="See the full result">
+  <span class="left"><span class="k" id="sticky-k">Estimated refund</span><span class="v" id="sticky-name">—</span></span>
+  <span class="right"><span class="sum" id="sticky-total">—</span><span class="chev">↓</span></span>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Tax Refund Calculator 2026",
+      "url": "https://koreatripkit.github.io/tax-refund-calculator.html",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "en",
+      "browserRequirements": "Requires JavaScript",
+      "description": "A calculator that estimates the VAT refund on a Korean shopping receipt, the effective refund rate, and whether the purchase can be refunded at the till, claimed at the airport, or is duty-free.",
+      "dateModified": "2026-11-29",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "Refund amount in KRW and USD for a given receipt",
+        "Effective refund rate against the 9.09% VAT inside the price",
+        "Immediate versus airport refund verdict with the 2024-doubled limits",
+        "Passport, three-month and check-in pitfalls that void a refund",
+        "Where and how to claim at Incheon Airport T1 and T2"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the tax refund really 10% of what I paid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Korean prices include VAT, so the tax inside a KRW 100,000 receipt is KRW 9,091 (the price ÷ 11), not KRW 10,000. The refund operator then keeps an approved fee of roughly 15–34% of that. On the Global Tax Free table most receipts get 6–8% of the price back: KRW 7,000 on KRW 100,000, KRW 35,000 on KRW 500,000, KRW 75,000 on KRW 1,000,000. Only receipts of KRW 6,000,000 or more reach 90% of the VAT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a photo of my passport instead of the original?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for an immediate refund. The shop has to confirm your passport when it sells at the tax-off price, and Olive Young's English notice asks for the physical passport — a photo, a copy or a mobile ID will not do. Pay full price and take the tax-free voucher instead, but plan on carrying the original anyway: the airport kiosk reads it, and customs can ask for it with the goods."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if one receipt is KRW 1,000,000 or more?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You lose the instant refund, not the refund itself. The till route only covers a single transaction under KRW 1,000,000. Pay the full price, take the voucher, and claim at the airport, which has no upper limit. It can even pay better: at the table KRW 999,999 comes back as KRW 68,000, while KRW 1,000,000 comes back as KRW 75,000."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I already got the refund at the till. Do I still see customs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The export still has to be confirmed. The shop files your purchase electronically, so most travellers walk straight through, but customs can select you and ask for the passport and the unused goods. Keep them sealed and, if you can, in your hand luggage. If the export is never confirmed, the refund can be taken back from your card."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is duty-free cheaper than claiming the refund?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compare the final price, not the label. A duty-free price excludes VAT and customs duty, so nothing is refunded later and there is no KRW 15,000 minimum — but downtown and online orders have to be collected at the airport after immigration. A domestic shop with a 6–8% refund can still beat it in a sale, and you leave with the item in your bag and a return option."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var CFG = {
+    min: 15000,
+    instantMax: 1000000,      /* a single receipt must be under this */
+    tripCap: 5000000,         /* total immediate refunds since entry */
+    downtownMax: 6000000,
+    fx: 1340
+  };
+
+  /* Global Tax Free published table: [band start, refund] */
+  var BANDS = [
+    [15000,1000],[30000,2000],[50000,3000],[75000,5000],[100000,7000],
+    [125000,8000],[150000,9000],[175000,10000],[200000,12000],[225000,13000],
+    [250000,15000],[275000,17000],[300000,19000],[325000,21000],[350000,23000],
+    [375000,25000],[400000,27000],[425000,28000],[450000,30000],[475000,32000],
+    [500000,35000],[550000,37000],[600000,41000],[650000,45000],[700000,50000],
+    [750000,53000],[800000,57000],[850000,60000],[900000,65000],[950000,68000],
+    [1000000,75000],[1100000,80000],[1200000,90000],[1300000,95000],[1400000,105000],
+    [1500000,110000],[1600000,115000],[1700000,127000],[1800000,135000],[1900000,140000],
+    [2000000,150000],[2100000,155000],[2200000,160000],[2300000,170000],[2400000,177000],
+    [2500000,185000],[2600000,190000],[2700000,200000],[2800000,210000],[2900000,215000],
+    [3000000,225000],[3100000,230000],[3200000,235000],[3300000,240000],[3400000,250000],
+    [3500000,260000],[3600000,270000],[3700000,280000],[3800000,285000],[3900000,290000],
+    [4000000,300000],[4100000,310000],[4200000,315000],[4300000,320000],[4400000,333000],
+    [4500000,340000],[4600000,350000],[4700000,360000],[4800000,370000],[4900000,380000],
+    [5000000,390000],[5100000,400000],[5200000,410000],[5300000,420000],[5400000,430000],
+    [5500000,440000],[5600000,450000],[5700000,460000],[5800000,470000],[5900000,480000]
+  ];
+
+  var won = new Intl.NumberFormat("en-US");
+  function krw(n){ return "KRW " + won.format(Math.round(n)); }
+  function usd(n){
+    var d = n / CFG.fx;
+    return "≈ $" + (d >= 100 ? Math.round(d).toLocaleString("en-US") : d.toFixed(1));
+  }
+  function pct(n){ return (Math.round(n * 10) / 10).toFixed(1).replace(".0","") + "%"; }
+
+  function refundFor(a){
+    if (!(a >= CFG.min)) return 0;
+    if (a >= 6000000) return Math.floor(a * 9 / 110 / 1000) * 1000;
+    var out = 0;
+    for (var i = 0; i < BANDS.length; i++){
+      if (a >= BANDS[i][0]) out = BANDS[i][1];
+      else break;
+    }
+    return out;
+  }
+
+  function nextBand(a){
+    for (var i = 0; i < BANDS.length; i++){
+      if (BANDS[i][0] > a) return { at: BANDS[i][0], refund: BANDS[i][1] };
+    }
+    return null;
+  }
+
+  /* ---------- read form ---------- */
+  function readForm(){
+    var f = document.getElementById("form");
+    function val(name){
+      var el = f.querySelector('input[name="' + name + '"]:checked');
+      return el ? el.value : null;
+    }
+    var rawCustom = document.getElementById("amount-custom").value.trim();
+    var custom = parseInt(rawCustom, 10);
+    var amount = (rawCustom !== "" && !isNaN(custom)) ? custom : (parseInt(val("amount"), 10) || 150000);
+    var trip = parseInt(document.getElementById("trip-total").value, 10);
+    return {
+      amount: amount,
+      store: val("store") || "brand",
+      count: parseInt(val("count"), 10) || 1,
+      passport: val("passport") || "physical",
+      trip: (!isNaN(trip) && trip > 0) ? trip : 0
+    };
+  }
+
+  /* ---------- model ---------- */
+  function buildModel(s){
+    var a = s.amount, n = s.count;
+    var gross = a * n;
+    var trip = s.trip || gross;
+    var other = Math.max(0, trip - gross);
+    var refundPer = s.store === "dutyfree" ? 0 : refundFor(a);
+    var tableRefund = refundFor(a);
+    var vatPer = a / 11;
+
+    var instantCapable = s.store === "brand";
+    var headroom = Math.max(0, CFG.tripCap - other);
+    var instantCount = 0;
+
+    if (instantCapable && s.passport === "physical" && a < CFG.instantMax && a >= CFG.min){
+      instantCount = Math.min(n, Math.floor(headroom / a));
+    }
+    var airportCount = s.store === "dutyfree" ? 0 : n - instantCount;
+
+    var instantRefund = instantCount * refundPer;
+    var airportRefund = airportCount * refundPer;
+    var totalRefund = instantRefund + airportRefund;
+    var rate = gross > 0 ? totalRefund / gross * 100 : 0;
+
+    return {
+      s: s, a: a, n: n, gross: gross, trip: trip, other: other,
+      refundPer: refundPer, tableRefund: tableRefund, vatPer: vatPer,
+      instantCount: instantCount, airportCount: airportCount,
+      instantRefund: instantRefund, airportRefund: airportRefund,
+      totalRefund: totalRefund, rate: rate,
+      headroom: headroom, capHit: (s.store !== "dutyfree" && (a * n) > CFG.tripCap) || trip > CFG.tripCap
+    };
+  }
+
+  /* ---------- headline + verdict ---------- */
+  function verdict(m){
+    var s = m.s;
+
+    if (s.store === "dutyfree"){
+      return {
+        title: "No refund — the price is already tax-free",
+        why: "A duty-free price has the VAT and the customs duty taken out before you see it, so there is nothing to claim at the airport. What you save is in the sticker, not in a refund queue.",
+        big: m.gross * 0.1,
+        label: "of VAT already off the price",
+        routeName: "Duty-free — collect at the airport",
+        routeNote: "Nothing goes through a tax-refund kiosk. A duty-free order is collected at the pickup desk after immigration, with the passport and boarding pass."
+      };
+    }
+
+    if (m.a < CFG.min){
+      var need = CFG.min - m.a;
+      return {
+        title: "Nothing on a receipt this small",
+        why: "A receipt has to reach KRW 15,000, tax included, before any refund exists. You are KRW " + won.format(need) + " short on this one — add an item, or put the whole basket on one receipt.",
+        big: 0, label: "cash back",
+        routeName: "No qualifying purchase",
+        routeNote: "Receipts cannot be added together after the fact, and two KRW 14,000 receipts earn nothing at all."
+      };
+    }
+
+    if (m.instantCount === m.n){
+      return {
+        title: krw(m.totalRefund) + " comes off at the till",
+        why: "You pay the tax-off price and there is nothing to claim at the airport — but keep the goods sealed, because customs can still ask to see them on the way out.",
+        big: m.totalRefund, label: "off the price",
+        routeName: "Immediate refund at the register",
+        routeNote: "Show the passport before the card, one receipt per transaction, KRW " + won.format(m.totalRefund) + " off " + krw(m.gross) + "."
+      };
+    }
+
+    if (m.instantCount > 0){
+      return {
+        title: krw(m.instantRefund) + " at the till, " + krw(m.airportRefund) + " at the airport",
+        why: "Part of this purchase fits the instant refund and part does not — the small receipts come off at the register, the rest needs a voucher and a stop at Incheon.",
+        big: m.totalRefund, label: "back in total",
+        routeName: "Split: " + m.instantCount + " receipt" + (m.instantCount > 1 ? "s" : "") + " at the till, " + m.airportCount + " at the airport",
+        routeNote: "The airport portion has no upper limit, so nothing is lost — it just arrives later."
+      };
+    }
+
+    return {
+      title: krw(m.totalRefund) + " back at the airport",
+      why: (m.s.passport === "photo"
+        ? "Without the original passport the shop cannot take the tax off, so you would pay in full and claim at Incheon — but the kiosk reads the original too. This purchase only gets its refund if the passport travels with you."
+        : "This purchase sits outside the instant-refund route, so you pay the full price, take the voucher, and claim it after immigration."),
+      big: m.totalRefund, label: "at the airport",
+      routeName: "Airport refund — Incheon, after immigration",
+      routeNote: "KRW " + won.format(m.totalRefund) + " on " + krw(m.gross) + ", minus nothing further if the export is confirmed."
+    };
+  }
+
+  /* ---------- checklist ---------- */
+  function checklist(m){
+    var s = m.s, steps = [];
+
+    if (s.store === "dutyfree"){
+      steps = [
+        "Buy with the physical passport and a confirmed outbound flight. Downtown and online duty-free orders cannot be sold without them.",
+        "Take Korean-brand goods from the counter if the brand allows it; imported brands and online orders wait for you at the airport.",
+        "On departure, collect after immigration with the passport, boarding pass and order voucher. Shilla asks you to arrive 1–2 hours before the flight.",
+        "Do not expect a refund slip: this receipt never goes near a tax-refund kiosk, and claiming again at the desk is not possible.",
+        "Check your destination's duty-free allowance before you buy — that limit, not Korea's, decides what you pay on arrival."
+      ];
+      return steps;
+    }
+
+    if (m.instantCount > 0){
+      steps.push("Hand over the <b>physical passport</b> before you pay, and say \"tax refund, please\". The staff scan it and the tax comes off the total on the screen.");
+      steps.push("Keep each transaction at KRW 15,000 or more and under KRW 1,000,000. Items from the same shop on the same day can go on one receipt — ask before the card goes in.");
+      steps.push("Check the receipt shows the refund, and keep it with the goods. Both can be asked for at the airport.");
+    }
+
+    if (m.airportCount > 0){
+      steps.push("Pay the full tax-inclusive price and ask for the tax-free voucher and receipt at the till — once you walk away without one, that refund is gone.");
+      steps.push("Keep the goods unused and in their packaging. They must leave Korea within three months of the purchase date.");
+      steps.push("At Incheon, check in first and tell the airline that tax-refund goods are in your checked bag. They tag it and hand it back — do not let the bag disappear before customs has seen it.");
+      steps.push("Go to the customs kiosk in the departures hall on 3F (T1 near check-in counter E, T2 near counters F and G) with passport, voucher and the unused goods. If it flags you, the customs desk is beside it, and the bag goes on the oversized-bag belt after that.");
+      steps.push("After immigration, collect at the refund desk: T1 near gate 28 (07:00–22:00), T2 across from gate 250 beside 253 (07:00–21:30). The kiosks there run 24 hours and can pay in won, dollars or yen.");
+    }
+
+    if (m.instantCount > 0){
+      steps.push("At the airport, walk past the kiosk if you like — but customs can still select you before the gate, and the discount is clawed back if the export is not confirmed.");
+    }
+
+    return steps;
+  }
+
+  /* ---------- pitfalls ---------- */
+  function pitfalls(m){
+    var s = m.s, list = [];
+    var add = function(cond, t, d){ if (cond) list.push({ t: t, d: d }); };
+
+    add(s.store !== "dutyfree" && s.passport === "photo",
+        "A passport photo will not do",
+        "The shop must see the original to sell at the tax-off price, and the airport kiosk reads the original too. With a photo in your phone, you pay full price and still have no way to claim.");
+
+    add(s.store !== "dutyfree" && m.a < CFG.min,
+        "Under KRW 15,000 there is no refund",
+        "The minimum is per receipt, tax included. Two small receipts cannot be combined later — ask for one receipt before you pay.");
+
+    add(s.store !== "dutyfree" && m.a >= CFG.instantMax,
+        "KRW 1,000,000 on one receipt loses the instant refund",
+        "The rule is \"under KRW 1,000,000\", so exactly KRW 1,000,000 is out. Claim at the airport instead: no cap there, and the table pays KRW 75,000 against KRW 68,000 for KRW 999,999.");
+
+    add(m.instantCount > 0 && m.instantCount < m.n,
+        "The KRW 5,000,000 trip cap",
+        "Immediate refunds are counted from the day you entered Korea. Past KRW 5,000,000 the rest of the trip has to go through the airport route, which has no cap.");
+
+    add(m.instantCount === m.n && s.store === "brand" && m.a >= 900000,
+        "The tier cliff at KRW 1,000,000",
+        "Just under a million is the worst place to land: KRW 999,999 refunds KRW 68,000, while KRW 1,000,000 refunds KRW 75,000. If the item hovers there, paying a fraction more and claiming at the airport wins.");
+
+    var nb = nextBand(m.a);
+    var bandGap = nb ? nb.at - m.a : 0;
+    var bandGain = nb ? nb.refund - m.tableRefund : 0;
+    if (s.store !== "dutyfree" && nb && bandGap <= 5000 && bandGain >= 1000){
+      list.push({ t: "KRW " + won.format(bandGap) + " more would move you up a band",
+        d: "At KRW " + won.format(nb.at) + " the refund goes from KRW " + won.format(m.tableRefund) + " to KRW " + won.format(nb.refund) + ". If you were going to buy that much anyway, put it on this receipt rather than a second one." });
+    }
+
+    add(s.store !== "dutyfree",
+        "It is not 10%",
+        "The VAT inside the price is 1/11 (9.09%) and operators keep 15–34% of it as a fee. Your " + krw(m.a) + " receipt carries about KRW " + won.format(Math.round(m.vatPer)) + " of VAT and returns KRW " + won.format(m.tableRefund) + ".");
+
+    add(m.instantCount > 0,
+        "The till refund can be charged back",
+        "If the export is never confirmed, the operator can bill the discount to your card later. Keep the goods sealed, and do not post skin-care or cosmetics home from Korea.");
+
+    add(s.store === "dutyfree",
+        "Duty-free is not a refund",
+        "There is no KRW 15,000 minimum and no kiosk step, but the goods must be collected after immigration — and Korean-brand exceptions aside, downtown orders are not in your hands until the airport.");
+
+    add(s.store === "standard",
+        "No voucher, no refund",
+        "The tax-free voucher has to be issued at the till, with your passport, before you pay. Coming back after checkout or visiting another branch generally does not produce one.");
+
+    add(s.store !== "dutyfree",
+        "Three months, still sealed",
+        "The goods must leave Korea within three months of purchase and must not be used. Leaving something behind also stops the instant refund on what you buy afterwards.");
+
+    add(true,
+        "Cosmetic procedures no longer qualify",
+        "The VAT refund on cosmetic and dermatology treatment ended with services supplied up to 31 December 2025. In 2026 a clinic cannot issue the refund certificate, whatever a broker says.");
+
+    return list.slice(0, 6);
+  }
+
+  /* ---------- route comparison for this receipt ---------- */
+  function routeRows(m){
+    var s = m.s;
+    var instant = s.store === "dutyfree" ? "—" :
+      (m.instantCount > 0 ? krw(m.refundPer * m.instantCount) + (m.instantCount < m.n ? " (" + m.instantCount + " of " + m.n + ")" : "") :
+        "not available");
+    var airport = s.store === "dutyfree" ? "—" :
+      (m.airportCount > 0 ? krw(m.refundPer * m.airportCount) : "nothing left to claim");
+    var duty = "price already tax-free";
+
+    var instantNote = "duty-free shops do not run this";
+    if (s.store === "brand"){
+      if (m.a >= CFG.instantMax) instantNote = "one receipt must be under 1,000,000";
+      else if (s.passport === "photo") instantNote = "physical passport required";
+      else if (m.instantCount < m.n) instantNote = "trip cap reached";
+      else instantNote = "passport at the till, goods sealed";
+    } else if (s.store === "standard"){
+      instantNote = "this shop only issues a voucher";
+    }
+
+    var rows = [
+      ["At the till (immediate)", instant, instantNote],
+      ["At Incheon (airport)", airport, s.store === "dutyfree" ? "nothing to refund" : "voucher kept, kiosk in the hall, no cap"],
+      ["Duty-free instead", duty, s.store === "dutyfree" ? "no refund step, collect after immigration" : "no 15,000 floor, collect after immigration"]
+    ];
+    return rows;
+  }
+
+  /* ---------- render ---------- */
+  function render(){
+    var s = readForm();
+    var m = buildModel(s);
+    var v = verdict(m);
+
+    var rows = [
+      ["Receipt amount, tax included" + (m.n > 1 ? " × " + m.n : ""), krw(m.gross)],
+      ["VAT inside that price (÷ 11)", krw(m.vatPer * m.n)],
+      ["Refund table, after the operator fee" + (m.n > 1 ? " × " + m.n : ""), krw(m.refundPer * (m.n - (s.store === "dutyfree" ? m.n : 0)))]
+    ];
+    if (s.store === "dutyfree") rows = [
+      ["Duty-free price paid" + (m.n > 1 ? " × " + m.n : ""), krw(m.gross)],
+      ["VAT already excluded (≈ 10% of this price)", "−" + krw(m.gross * 0.1)],
+      ["Refund to claim", krw(0)]
+    ];
+
+    var rowsHtml = rows.map(function(r){
+      return "<tr><td>" + r[0] + "</td><td class=\"r\">" + r[1] + "</td></tr>";
+    }).join("");
+
+    var steps = checklist(m).map(function(x){ return "<li>" + x + "</li>"; }).join("");
+    var pits = pitfalls(m).map(function(p){
+      return "<li><b>" + p.t + ".</b> " + p.d + "</li>";
+    }).join("");
+
+    var routeHtml = routeRows(m).map(function(r){
+      return "<tr><td>" + r[0] + "<br><small style=\"color:#64748B\">" + r[2] + "</small></td><td class=\"r\">" + r[1] + "</td></tr>";
+    }).join("");
+
+    var tripNote = "";
+    if (s.store === "dutyfree"){
+      tripNote = "Duty-free · no refund step · collect at the airport after immigration.";
+    } else if (m.instantCount === 0){
+      tripNote = "Per receipt " + krw(m.refundPer) + " · " + m.n + " receipt" + (m.n > 1 ? "s" : "") +
+        " · the airport route has no upper limit, so the trip cap does not apply.";
+    } else if (m.other > 0){
+      tripNote = "Shopping this trip " + krw(m.trip) + " · the rest of it leaves " + krw(m.headroom) + " of the KRW 5,000,000 instant-refund cap for these receipts.";
+    } else {
+      tripNote = "Per receipt " + krw(m.refundPer) + " · " + m.n + " receipt" + (m.n > 1 ? "s" : "") + " · all inside the KRW 5,000,000 instant-refund cap.";
+    }
+
+    document.getElementById("result").innerHTML =
+      "<div class=\"pick\">" +
+        "<p class=\"eyebrow\">" + (s.store === "dutyfree" ? "Duty-free" : "Your refund") + "</p>" +
+        "<h2>" + v.title + "</h2>" +
+        "<p class=\"why\">" + v.why + "</p>" +
+        "<div class=\"total\"><span class=\"krw\"><span class=\"u\">KRW</span>" + won.format(Math.round(v.big)) + "</span>" +
+          "<span class=\"usd\">" + usd(v.big) + " " + v.label + "</span></div>" +
+        "<div class=\"stats\">" +
+          "<div class=\"stat\"><span>Per receipt</span><b>" + krw(s.store === "dutyfree" ? m.gross * 0.1 / m.n : m.refundPer) + "</b></div>" +
+          "<div class=\"stat\"><span>" + (s.store === "dutyfree" ? "Of price" : "Rate") + "</span><b>" + (s.store === "dutyfree" ? "≈10%" : pct(m.rate)) + "</b></div>" +
+          "<div class=\"stat\"><span>Receipts</span><b>" + m.n + "</b></div>" +
+        "</div>" +
+        "<p class=\"cashnote\">" + tripNote + "</p>" +
+        "<div class=\"backup\">" +
+          "<span class=\"lbl\">Where you claim it</span>" +
+          "<div class=\"row\"><span class=\"nm\">" + v.routeName + "</span>" +
+            "<span class=\"pc\">" + krw(v.big) + "</span></div>" +
+          "<p class=\"bl\">" + v.routeNote + "</p>" +
+        "</div>" +
+      "</div>" +
+      "<div class=\"detail\">" +
+        "<h3>The numbers</h3>" +
+        "<table><tbody>" + rowsHtml +
+          "<tr class=\"tr\"><td>Estimated refund</td><td class=\"r\">" + krw(m.totalRefund) + "</td></tr></tbody></table>" +
+        "<h3>Where &amp; how to claim</h3>" +
+        "<ol class=\"check\">" + steps + "</ol>" +
+        "<h3>Crucial pitfalls</h3>" +
+        "<ul class=\"pitfalls\">" + pits + "</ul>" +
+        "<h3>This receipt, three ways</h3>" +
+        "<div class=\"tbl-scroll\"><table><thead><tr><th>Route</th><th class=\"r\">Refund</th></tr></thead><tbody>" +
+          routeHtml + "</tbody></table></div>" +
+        "<p class=\"assume\">Global Tax Free table, August 2026; other operators differ by up to a couple of thousand won. " +
+          "Limits: KRW 15,000 minimum, under KRW 1,000,000 per receipt and KRW 5,000,000 per entry for the immediate refund. " +
+          "Dollar figures at " + won.format(CFG.fx) + " won per US$1. Rules checked 29 November 2026.</p>" +
+      "</div>";
+
+    document.getElementById("sticky-name").textContent = v.routeName;
+    document.getElementById("sticky-k").textContent = s.store === "dutyfree" ? "VAT off the price" : "Estimated refund";
+    var st = document.getElementById("sticky-total");
+    st.textContent = s.store === "dutyfree" ? krw(m.gross * 0.1) : krw(m.totalRefund);
+    var big = document.querySelector("#result .total .krw");
+    [st, big].forEach(function(el){
+      if(!el) return;
+      el.classList.remove("flash");
+      void el.offsetWidth;
+      el.classList.add("flash");
+    });
+
+    document.querySelectorAll(".seg").forEach(function(el){
+      var input = el.querySelector("input");
+      el.classList.toggle("on", !!input && input.checked);
+    });
+  }
+
+  /* ---------- wire up ---------- */
+  var form = document.getElementById("form");
+  var customAmount = document.getElementById("amount-custom");
+  var tripTotal = document.getElementById("trip-total");
+
+  form.addEventListener("change", function(e){
+    if (e.target && e.target.name === "amount") customAmount.value = "";
+    render();
+  });
+  customAmount.addEventListener("input", function(){
+    if (customAmount.value !== ""){
+      var radios = form.querySelectorAll('input[name="amount"]');
+      for (var i = 0; i < radios.length; i++) radios[i].checked = false;
+    }
+    render();
+  });
+  tripTotal.addEventListener("input", render);
+
+  document.getElementById("reset").addEventListener("click", function(e){
+    e.preventDefault();
+    HTMLFormElement.prototype.reset.call(form);
+    customAmount.value = "";
+    tripTotal.value = "";
+    form.querySelector('input[name="amount"][value="150000"]').checked = true;
+    form.querySelector('input[name="store"][value="brand"]').checked = true;
+    form.querySelector('input[name="count"][value="1"]').checked = true;
+    form.querySelector('input[name="passport"][value="physical"]').checked = true;
+    render();
+  });
+
+  var sticky = document.getElementById("sticky");
+  function goToResult(){
+    document.getElementById("result-col").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  sticky.addEventListener("click", goToResult);
+  sticky.addEventListener("keydown", function(e){
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goToResult(); }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

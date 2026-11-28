@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>Korea Essential Apps 2026 — What Works Without a Korean Number or ARC</title>
+<meta name="description" content="Which apps actually work on a Korea trip in 2026: Naver Map, KakaoMap, Google Maps, Papago, k.ride, Uber, CatchTable Global, Baemin, WOWPASS and Korail — sorted by the three walls visitors hit: a Korean phone number, an ARC, and a Korean card.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Essential Apps 2026 — What Works Without a Korean Number or ARC">
+<meta property="og:description" content="Filter 16 apps by trip stage and by the wall you are stuck behind. Verified against operator pages, November 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FFFFFF'/%3E%3Cpath d='M8 23V9h3v6h5V9h3v14h-3v-5h-5v5z' fill='%230F172A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- AdSense: paste the loader script here after approval, then replace the two .ad-inner blocks below with your ad units. -->
+<style>
+  :root{
+    --ink:#0F172A;
+    --body:#334155;
+    --muted:#64748B;
+    --line:#E2E8F0;
+    --line-2:#CBD5E1;
+    --blue:#2563EB;
+    --blue-ink:#1D4ED8;
+    --wash:#F8FAFC;
+    --radius:10px;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:#FFFFFF;
+    color:var(--body);
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.62;
+    letter-spacing:-0.011em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3,h4{color:var(--ink);margin:0;letter-spacing:-0.025em;font-weight:650}
+  h1{font-size:42px;line-height:1.1;font-weight:700}
+  h2{font-size:25px;line-height:1.28;margin-bottom:8px}
+  h3{font-size:16px;line-height:1.4;margin:0;letter-spacing:-0.015em}
+  h4{font-size:15px;line-height:1.45}
+  p{margin:0 0 12px}
+  a{color:var(--blue-ink);text-decoration:none;border-bottom:1px solid rgba(37,99,235,.25)}
+  a:hover{border-bottom-color:var(--blue)}
+  small{font-size:13px;line-height:1.55}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  /* ---------- header ---------- */
+  .site-header{border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:5}
+  .site-header .wrap{padding:0 24px}
+  .brand-row{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:650;font-size:15px;letter-spacing:-0.02em;border-bottom:0}
+  .brand i{display:block;width:16px;height:16px;border:2px solid var(--blue);border-radius:3px;border-right-color:transparent;transform:rotate(-12deg)}
+  .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a:hover{color:var(--ink)}
+  .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:40px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+  .kicker{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:600}
+  .hero p.lead{font-size:17.5px;line-height:1.55;color:var(--body);max-width:62ch;margin:14px 0 0}
+  .verified{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--muted);margin-top:16px;letter-spacing:0}
+
+  section{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+  section:last-of-type{border-bottom:0}
+  .sec-head{max-width:64ch;margin-bottom:22px}
+  .sec-head p{color:var(--muted);margin:0;font-size:15px}
+
+  /* ---------- filter ---------- */
+  .filter{border:1px solid var(--line);border-radius:12px;padding:18px 18px 8px;background:#fff}
+  .f-row{margin-bottom:16px}
+  .f-lab{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:8px}
+  .seg-grid{display:grid;gap:8px}
+  .seg-stage-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .seg-wall-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .seg{
+    position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;
+    min-height:56px;padding:10px 13px;border:1px solid var(--line);border-radius:var(--radius);
+    background:#fff;cursor:pointer;font-family:inherit;text-align:left;width:100%;
+    transition:border-color .12s ease,background .12s ease,color .12s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .seg:hover{border-color:var(--line-2);background:var(--wash)}
+  .seg:active{transform:scale(.985)}
+  .seg .t{font-size:14.5px;font-weight:550;color:var(--ink);line-height:1.3;letter-spacing:-0.005em}
+  .seg .s{font-size:12px;color:var(--muted);line-height:1.35;letter-spacing:0}
+  .seg.on{background:var(--ink);border-color:var(--ink)}
+  .seg.on .t{color:#fff}
+  .seg.on .s{color:#CBD5E1}
+  .seg:focus-visible{outline:2px solid rgba(37,99,235,.45);outline-offset:2px}
+  .count{margin:16px 0 18px;font-size:13.5px;color:var(--muted);letter-spacing:0}
+  .count b{color:var(--ink);font-weight:650}
+  .count .alt{color:var(--ink);border-bottom:1px solid var(--line-2);cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;padding:0;font:inherit;font-size:13.5px}
+  .count .alt:hover{border-bottom-color:var(--blue)}
+
+  /* ---------- app cards ---------- */
+  .apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .app{border:1px solid var(--line);border-radius:12px;padding:18px 20px 16px;background:#fff;display:flex;flex-direction:column}
+  .app.hide{display:none}
+  .app-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:2px}
+  .app h3{font-size:17px;letter-spacing:-0.02em}
+  .app-cat{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap}
+  .app-what{font-size:14px;line-height:1.5;color:var(--body);margin:6px 0 12px}
+  .app-fit{display:grid;grid-template-columns:1fr;gap:0;margin:0 0 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .app-fit div{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .app-fit div:last-child{border-bottom:0}
+  .app-fit dt{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0;padding-top:2px}
+  .app-fit dd{margin:0;font-size:13px;line-height:1.45;color:var(--ink)}
+  .app-note{font-size:13.2px;line-height:1.52;color:var(--body);margin:0 0 10px}
+  .app-pit{font-size:12.8px;line-height:1.5;color:var(--body);margin:0 0 12px;padding-top:10px;border-top:1px solid var(--line)}
+  .app-pit b{color:var(--ink);font-weight:650}
+  .app-link{margin-top:auto;font-size:12.5px;letter-spacing:0}
+
+  /* ---------- tables ---------- */
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;font-weight:600;color:var(--ink);background:var(--wash);border-top:1px solid var(--line)}
+  td.yes{color:var(--ink)}
+  .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+  /* ---------- rules / walls ---------- */
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  .rule{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .rule-n{font-size:11.5px;font-weight:700;color:var(--blue);padding-top:3px}
+  .rule h4{margin:0 0 3px;font-size:14.5px}
+  .rule p{margin:0;font-size:13.8px;line-height:1.5;color:var(--body)}
+  .wall{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
+  .wall > div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .wall h3{font-size:16px;margin-bottom:4px}
+  .wall p{font-size:14px;line-height:1.55;margin:0 0 6px}
+  .wall .gets{font-size:13.2px;color:var(--muted);margin:0}
+  .wall .gets b{color:var(--ink);font-weight:600}
+
+  /* ---------- ad + cta ---------- */
+  .ad{margin:28px auto;max-width:var(--max);padding:0 24px}
+  .ad-inner{border:1px dashed var(--line-2);border-radius:6px;min-height:92px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;color:#94A3B8;font-size:11.5px;letter-spacing:.02em;text-align:center;padding:10px}
+  .ad-label{display:block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#94A3B8;margin-bottom:6px}
+  .cta-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+  .cta-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;border-bottom-width:1px}
+  .cta-row:last-child{border-bottom:0}
+  .cta-title{color:var(--ink);font-weight:600;font-size:15px;letter-spacing:-0.015em}
+  .cta-sub{color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.45}
+  .cta-row .go{font-size:13.5px;white-space:nowrap;border-bottom:0;color:var(--blue-ink);font-weight:550}
+
+  .faq{max-width:72ch}
+  .faq details{border-bottom:1px solid var(--line);padding:15px 0}
+  .faq summary{cursor:pointer;font-size:15.5px;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;letter-spacing:-0.015em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--muted);font-weight:400;font-size:19px;line-height:1.1}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq details p{margin:9px 0 0;font-size:14px;line-height:1.6}
+  .sources{font-size:12.5px;color:var(--muted);line-height:1.55}
+  .sources ul{margin:6px 0 0;padding-left:18px}
+  .sources li{margin-bottom:4px}
+  .assume{font-size:12px;color:var(--muted);line-height:1.55;letter-spacing:0}
+
+  @media (max-width:900px){
+    .apps{grid-template-columns:minmax(0,1fr)}
+    .rules{grid-template-columns:1fr}
+    h1{font-size:33px}
+    .hero{padding-top:32px;padding-bottom:20px}
+    .seg-stage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .seg-wall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    body{padding-bottom:0}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .site-header .wrap{padding:0 18px}
+    .brand-row{height:52px}
+    .brand{font-size:14px}
+    .header-meta{font-size:11px}
+    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
+    .site-nav a{padding:8px 0 7px}
+    .hero{padding-top:22px;padding-bottom:18px}
+    .kicker{margin-bottom:9px;font-size:10.5px}
+    h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
+    .hero p.lead{font-size:15px;line-height:1.5;margin-top:10px}
+    .verified{font-size:11px;margin-top:12px;gap:2px 12px}
+    section{padding:30px 0}
+    h2{font-size:21px}
+    .filter{padding:14px 14px 4px}
+    .seg{min-height:54px;padding:9px 11px}
+    .seg .t{font-size:13.5px}
+    .seg .s{font-size:11px}
+    .app{padding:16px 16px 14px}
+    .app h3{font-size:16px}
+    .app-fit div{grid-template-columns:88px 1fr}
+    .tbl-scroll{margin:0 -18px;padding:0 18px}
+    .cta-row{flex-direction:column;align-items:flex-start;gap:4px}
+    .ad{padding:0 18px;margin:22px auto}
+    .ad-inner{min-height:80px}
+  }
+
+  /* stacked table on small screens */
+  @media (max-width:700px){
+    .matrix-table thead{display:none}
+    .matrix-table tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+    .matrix-table tr:last-child{border-bottom:0}
+    .matrix-table td{display:block;border:0;padding:0 0 8px;font-size:13.5px;line-height:1.5}
+    .matrix-table td::before{content:attr(data-label);display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 2px}
+    .matrix-table td.m-name{display:block;padding:0 0 10px;font-size:15px;line-height:1.35;color:var(--ink);font-weight:650}
+    .matrix-table td.m-name::before{display:none}
+    .matrix-table td b{font-size:14.5px}
+  }
+
+  .site-footer{padding:32px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-footer p{max-width:74ch;line-height:1.6}
+  .foot-nav{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 14px}
+  .foot-nav a{color:var(--muted);border-bottom:0}
+  .foot-nav a:hover{color:var(--ink)}
+
+  /* ---------- mobile sticky bar ---------- */
+  .sticky-bar{display:none}
+  @media (max-width:900px){
+    .sticky-bar{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;
+      align-items:center;justify-content:space-between;gap:12px;
+      padding:10px 18px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(255,255,255,.97);backdrop-filter:saturate(180%) blur(10px);
+      border-top:1px solid var(--line);cursor:pointer;
+    }
+    .sticky-bar .k{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+    .sticky-bar .v{display:block;font-size:13.5px;font-weight:600;color:var(--ink);white-space:nowrap;letter-spacing:-0.01em}
+    .sticky-bar .right{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;color:var(--blue-ink);font-weight:550}
+    body{padding-bottom:74px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-row">
+      <a class="brand" href="index.html"><i></i>Korea Trip Kit</a>
+      <div class="header-meta">Updated 29 Nov 2026</div>
+    </div>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="transit-card-picker.html">Transit Cards</a>
+      <a href="tax-refund-calculator.html">Tax Refund</a>
+      <a href="essential-apps-korea.html" class="on" aria-current="page">Apps</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="kicker">Essential apps &amp; verification</p>
+    <h1>Half of Korea's apps won't let you in. Here are the ones that will.</h1>
+    <p class="lead">Korean phone number. Alien registration card. Korean-issued card. Those three walls decide which apps work for a visitor — and the apps that fail look exactly like the ones that work. Filter by where you are and what you don't have.</p>
+    <div class="verified">
+      <span>Checked against operator pages, 29 November 2026</span>
+      <span>16 apps · 3 walls</span>
+    </div>
+  </div>
+
+  <section id="matrix" style="padding-top:26px">
+    <div class="wrap">
+      <div class="filter">
+        <div class="f-row">
+          <span class="f-lab" id="lab-when">When</span>
+          <div class="seg-grid seg-stage-grid" role="group" aria-labelledby="lab-when">
+            <button type="button" class="seg on" data-stage="all" aria-pressed="true"><span class="t">All stages</span><span class="s">Everything</span></button>
+            <button type="button" class="seg" data-stage="departure" aria-pressed="false"><span class="t">Before departure</span><span class="s">Do it at home</span></button>
+            <button type="button" class="seg" data-stage="airport" aria-pressed="false"><span class="t">At the airport</span><span class="s">On arrival</span></button>
+            <button type="button" class="seg" data-stage="korea" aria-pressed="false"><span class="t">In Korea</span><span class="s">Day to day</span></button>
+          </div>
+        </div>
+        <div class="f-row">
+          <span class="f-lab" id="lab-wall">What you don't have</span>
+          <div class="seg-grid seg-wall-grid" role="group" aria-labelledby="lab-wall">
+            <button type="button" class="seg on" data-wall="any" aria-pressed="true"><span class="t">Any situation</span><span class="s">No filter</span></button>
+            <button type="button" class="seg" data-wall="nokorean" aria-pressed="false"><span class="t">No Korean number</span><span class="s">Home number only</span></button>
+            <button type="button" class="seg" data-wall="noarc" aria-pressed="false"><span class="t">No ARC</span><span class="s">Tourist or short stay</span></button>
+            <button type="button" class="seg" data-wall="foreigncard" aria-pressed="false"><span class="t">Overseas card only</span><span class="s">No Korean card</span></button>
+          </div>
+        </div>
+      </div>
+
+      <p class="count" id="count" aria-live="polite"><b>16</b> apps match</p>
+      <p class="assume" id="hidden-note" hidden style="margin:-8px 0 18px"></p>
+
+      <div class="apps" id="app-list">
+
+        <article class="app" data-stage="departure airport" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>e-Arrival Card</h3><span class="app-cat">Entry paperwork</span></div>
+          <p class="app-what">The arrival card, filed online. Free, and it replaces the form you would otherwise fill in on the plane.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Free</dd></div>
+          </dl>
+          <p class="app-note">Submission opens three days before arrival, Korean time, at e-arrivalcard.go.kr. Once it is in, you do not need to print anything — immigration sees the record. A valid K-ETA or a residence card exempts you from the arrival card entirely.</p>
+          <p class="app-pit"><b>Watch out.</b> This is not K-ETA, which is a separate travel authorisation. The temporary K-ETA exemption for 22 visa-free countries, the US and UK included, was extended to 31 December 2027 — confirm your own case on the official site instead of paying a third-party "agent".</p>
+          <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
+        </article>
+
+        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>NAVER Map</h3><span class="app-cat">Maps</span></div>
+          <p class="app-what">The map Koreans actually use. Walking, driving and transit routes with live arrivals, and the only reliable way to find a small restaurant by its Korean name.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed for routes; an account, which a foreign number can open, for saved places</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Free</dd></div>
+          </dl>
+          <p class="app-note">Switch it to English once — Android: profile icon → gear → Language; iPhone: Settings → NAVER Map → Preferred Language. Since 4 June 2026 a foreign passport can verify you for Naver bookings, orders and payments, so those no longer need a Korean number either.</p>
+          <p class="app-pit"><b>Watch out.</b> English street addresses often return nothing; paste the Korean name or address instead. Accounts opened with a foreign number were suspended in 2026 and lost their saved lists, so keep your list somewhere else too.</p>
+          <p class="app-link"><a href="https://map.naver.com" target="_blank" rel="noopener">map.naver.com</a></p>
+        </article>
+
+        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>KakaoMap</h3><span class="app-cat">Maps — backup</span></div>
+          <p class="app-what">The second opinion. In a 2026 test it found an English street address that NAVER Map could not, by converting it to Korean.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed for routes; favourites need a Kakao account (email sign-up works)</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Free</dd></div>
+          </dl>
+          <p class="app-note">Useful when NAVER Map comes up empty, or for a second estimate on a walk. It also covers transit, cycling and driving routes.</p>
+          <p class="app-pit"><b>Watch out.</b> English is a listed language, but expect more Korean on screen than in NAVER Map, and in English mode some shops show only in English — which makes matching them to the Korean sign harder.</p>
+          <p class="app-link"><a href="https://map.kakao.com" target="_blank" rel="noopener">map.kakao.com</a></p>
+        </article>
+
+        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>Google Maps</h3><span class="app-cat">Maps — places only</span></div>
+          <p class="app-what">Place search, reviews and transit directions work in Korea. Walking, driving and cycling routes still do not.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Free</dd></div>
+          </dl>
+          <p class="app-note">A Seoul walking route still returned "outside our current coverage area" on 14 November 2026. Korea approved the export of 1:5,000 map data on 27 February 2026 and confirmed on 13 November 2026 that Google had met the security conditions; Google says walking and driving directions should arrive early next year. Until you see a route on your own phone, plan the walk on NAVER Map.</p>
+          <p class="app-pit"><b>Watch out.</b> A transit result can show the walking leg as a dotted line and still give you no walking route. Check the travel mode you will actually use, not just the map.</p>
+          <p class="app-link"><a href="https://www.google.com/maps" target="_blank" rel="noopener">google.com/maps</a></p>
+        </article>
+
+        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>Papago</h3><span class="app-cat">Translation</span></div>
+          <p class="app-what">The translation app that handles Korean menus, signs and short conversations better than a general chatbot — with an offline pack you install before you fly.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Free</dd></div>
+          </dl>
+          <p class="app-note">Download the Korean–English offline pack on Wi-Fi: text and voice then work with no signal (4 GB RAM; offline voice on Android needs Android 14 or later and a second voice pack).</p>
+          <p class="app-pit"><b>Watch out.</b> Offline covers only Korean, English, Japanese and Chinese, and photo, conversation and document translation are online-only. A camera pointed at a menu in a basement restaurant with no signal will not translate.</p>
+          <p class="app-link"><a href="https://papago.naver.com" target="_blank" rel="noopener">papago.naver.com</a></p>
+        </article>
+
+        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>k.ride</h3><span class="app-cat">Taxis</span></div>
+          <p class="app-what">Kakao's taxi app for visitors. It calls the same Kakao T taxis without a Kakao account, in English, and translates your chat with the driver.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Phone, email, Google or Apple account</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Foreign cards, Alipay+, WeChat Pay — automatic only</dd></div>
+          </dl>
+          <p class="app-note">The fare is the meter plus a 10% service fee, so a ₩15,000 ride bills about ₩16,500. That 10% buys the English sign-up and the card acceptance.</p>
+          <p class="app-pit"><b>Watch out.</b> It will not call a car until a card is registered, and you cannot pay the driver instead. If your card is declined, use Uber or a taxi stand.</p>
+          <p class="app-link"><a href="https://kride.kakaomobility.com/" target="_blank" rel="noopener">kride.kakaomobility.com</a></p>
+        </article>
+
+        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>Uber</h3><span class="app-cat">Taxis</span></div>
+          <p class="app-what">The account you already have, calling licensed Korean taxis. No new sign-up, no Korean number.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed — use your existing account</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>The card on your account, or pay the driver in the car</dd></div>
+          </dl>
+          <p class="app-note">Uber Taxi runs in Seoul, Busan, Incheon, Jeju, Daegu, Gyeongju, Ulsan, Bundang, Pyeongtaek and Ilsan, and at Incheon, Gimpo, Gimhae and Jeju airports. "Pay in person" is the fallback when a foreign card will not register.</p>
+          <p class="app-pit"><b>Watch out.</b> Speed Call adds ₩3,000 and the electric Green option ₩1,000, so read the fare on screen before you tap. A street hail is usually cheaper.</p>
+          <p class="app-link"><a href="https://www.uber.com/kr/en/" target="_blank" rel="noopener">uber.com</a></p>
+        </article>
+
+        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>Kakao T</h3><span class="app-cat">Taxis</span></div>
+          <p class="app-what">Korea's main taxi app, in English — but it is built around a Kakao account and a text message to your own number.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Usually your home number works, by SMS — not guaranteed</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Visa, Mastercard, JCB, Amex — or pay the driver</dd></div>
+          </dl>
+          <p class="app-note">Create the Kakao account and finish the text check at home, while your SIM can still receive messages. On the verification screen do not pick SKT, KT or LG U+ — choose the foreign-number option and your country code. Add the card in payment settings, not through Kakao Pay.</p>
+          <p class="app-pit"><b>Watch out.</b> A data-only eSIM cannot receive the code, and some country codes are rejected outright. If the card will not register, hail a taxi and pay by card in the car.</p>
+          <p class="app-link"><a href="https://www.kakaomobility.com/" target="_blank" rel="noopener">kakaomobility.com</a></p>
+        </article>
+
+        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>CatchTable Global</h3><span class="app-cat">Restaurants</span></div>
+          <p class="app-what">Bookings and waitlists at 8,000+ restaurants without a Korean number — the app that turns "fully booked" into a queue you can join remotely.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Google, Apple, LINE or email; a phone number is optional</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Deposits by an overseas card; a Korean-issued card will not work</dd></div>
+          </dl>
+          <p class="app-note">Install "CATCHTABLE: Book Restaurants" by WADcorp — its icon says GLOBAL. The Korean app, 캐치테이블, asks for a 010 number and is a dead end. Many busy places take a remote waitlist with no deposit, which is the lower-risk option; since 12 November 2026 some charge a fee for it, shown before you pay.</p>
+          <p class="app-pit"><b>Watch out.</b> Deposits come back at the restaurant's own rate, anywhere from 0 to 100%, in 3 to 10 days. Read the rule above the pay button. Many restaurants also refuse bookings for one person — try a party of two and the times may reappear.</p>
+          <p class="app-link"><a href="https://catchtable.net" target="_blank" rel="noopener">catchtable.net</a></p>
+        </article>
+
+        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>Baemin</h3><span class="app-cat">Food delivery</span></div>
+          <p class="app-what">Korea's biggest delivery app, and the one that opened its door to visitors in 2026 — guest orders without a Korean number.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Guest order after a text to your home number</dd></div>
+            <div><dt>ARC</dt><dd>Not for a guest order; a full account needs a Korean number and ARC number</dd></div>
+            <div><dt>Payment</dt><dd>Foreign cards, Alipay+, WeChat Pay, Apple Pay with a foreign Visa/Mastercard/JCB/Amex</dd></div>
+          </dl>
+          <p class="app-note">English, Chinese and Japanese screens arrived on 4 February 2026, and the language is chosen in your phone's settings, not inside the app. Guest ordering with an overseas number was announced on 5 August 2026. Menus are machine-translated, so keep Papago open.</p>
+          <p class="app-pit"><b>Watch out.</b> Keep your home number alive to receive the verification text. Translation covers food ordering only — the grocery and shopping sections are still Korean.</p>
+          <p class="app-link"><a href="https://www.baemin.com/en/global" target="_blank" rel="noopener">baemin.com/en/global</a></p>
+        </article>
+
+        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>Shuttle</h3><span class="app-cat">Food delivery</span></div>
+          <p class="app-what">Delivery built for people who do not read Korean: English app, English live chat, and email sign-up.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed; phone verification only for Shuttle credit</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>International and Korean cards, PayPal, KakaoPay</dd></div>
+          </dl>
+          <p class="app-note">The practical option if Baemin's sign-up fails. Coverage is strongest around Itaewon, Gangnam, Hongdae, Pyeongtaek and the US bases, with grocery delivery as well.</p>
+          <p class="app-pit"><b>Watch out.</b> Restaurant coverage is far smaller than Baemin's, and the menu text is English and Korean only. Check that your neighbourhood is served before you plan dinner around it.</p>
+          <p class="app-link"><a href="https://www.shuttledelivery.co.kr/en/" target="_blank" rel="noopener">shuttledelivery.co.kr</a></p>
+        </article>
+
+        <article class="app" data-stage="korea" data-fit="noarc foreigncard">
+          <div class="app-top"><h3>Coupang Eats</h3><span class="app-cat">Food delivery</span></div>
+          <p class="app-what">Fast delivery with a big restaurant list, if your card and your name cooperate.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Unconfirmed for sign-up — no official statement found</dd></div>
+            <div><dt>ARC</dt><dd>Full account needs Kupay identity verification</dd></div>
+            <div><dt>Payment</dt><dd>Up to three foreign Visa, Mastercard or JCB cards, name matching the account</dd></div>
+          </dl>
+          <p class="app-note">Foreign cards do work, but the cardholder name has to match the Coupang account name exactly, and the card has to pass Kupay's identity check. Korean and English screens are both available.</p>
+          <p class="app-pit"><b>Watch out.</b> No company statement confirms that a foreign phone number can open an account, and travellers report mixed results. Do not make it your only plan — test a small order, or use Baemin's guest order.</p>
+          <p class="app-link"><a href="https://www.coupangeats.com" target="_blank" rel="noopener">coupangeats.com</a></p>
+        </article>
+
+        <article class="app" data-stage="airport korea" data-fit="nokorean noarc">
+          <div class="app-top"><h3>T-money</h3><span class="app-cat">Transit card</span></div>
+          <p class="app-what">The card that runs the subway, buses and most taxis nationwide. Buy plastic at a convenience store, or put it in an iPhone.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed for the plastic card</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Top-ups are won cash; Mobile T-money takes Mastercard, AMEX, UnionPay, JCB — not Visa</dd></div>
+          </dl>
+          <p class="app-note">Mobile T-money added a "Foreigner" button on 18 March 2026: it skips sign-in and verification and tops up in Apple Pay with a card issued abroad (iPhone XS or later, iOS 17.2+). The plastic card is still the simplest option.</p>
+          <p class="app-pit"><b>Watch out.</b> Fare gates do not read foreign contactless cards, and convenience-store top-ups take cash only. Carry some won, or move to WOWPASS. See the <a href="transit-card-picker.html">transit card picker</a> for which card is cheapest for your trip.</p>
+          <p class="app-link"><a href="transit-card-picker.html">Compare T-money, Climate Card, WOWPASS and NAMANE →</a></p>
+        </article>
+
+        <article class="app" data-stage="korea">
+          <div class="app-top"><h3>Tmoney GO</h3><span class="app-cat">The wrong app</span></div>
+          <p class="app-what">Sounds like the tourist T-money app. It is the Korean transit app, and its sign-up is closed to visitors.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>A line in your own name, or a Korean bank account</dd></div>
+            <div><dt>ARC</dt><dd>An ARC number for the i-PIN route</dd></div>
+            <div><dt>Payment</dt><dd>Korean-issued cards only, by the operator's own policy</dd></div>
+          </dl>
+          <p class="app-note">Sign-up offers four verifications — Toss, KakaoBank, a mobile line in your own name, or i-PIN — and all four assume a Korean identity. The app is Korean-only, and Tmoney has said it will keep accepting only Korean-issued cards.</p>
+          <p class="app-pit"><b>Watch out.</b> Installing it wastes an evening you could spend eating. For transit use the plastic card, Mobile T-money's Foreigner path, or WOWPASS.</p>
+        </article>
+
+        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>WOWPASS</h3><span class="app-cat">Money &amp; transit</span></div>
+          <p class="app-what">A prepaid card with two wallets — shops and the subway — issued at a kiosk with your passport. No Korean number, no ARC, no bank account.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Cash in 16 currencies at a kiosk, or a foreign card in the app</dd></div>
+          </dl>
+          <p class="app-note">Under the card terms in force from 25 November 2026, a kiosk card holds ₩500,000 until you pass a passport scan and live face match in the app, which raises it to ₩1,000,000. App top-ups are capped at ₩200,000 per transaction and ₩1,000,000 a month. The card fee is quoted as ₩6,000 in WOWPASS's FAQ and as ₩5,000 at a kiosk in its service guide, so read the screen before you pay.</p>
+          <p class="app-pit"><b>Watch out.</b> The shop balance never pays for the subway — load the T-money wallet separately. Kiosks inside Incheon Airport take won cash only, and withdrawing leftover money costs ₩1,000 a time.</p>
+          <p class="app-link"><a href="https://www.wowpass.com" target="_blank" rel="noopener">wowpass.com</a></p>
+        </article>
+
+        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+          <div class="app-top"><h3>Korail</h3><span class="app-cat">Trains</span></div>
+          <p class="app-what">KTX and intercity trains, booked in English with no account, no Korean number and no passport number.</p>
+          <dl class="app-fit">
+            <div><dt>Korean number</dt><dd>Not needed — email address and password</dd></div>
+            <div><dt>ARC</dt><dd>Not needed</dd></div>
+            <div><dt>Payment</dt><dd>Overseas credit cards on the English site</dd></div>
+          </dl>
+          <p class="app-note">korail.com/global/eng → Ticket Reservation. Keep the email and password exactly as typed; they are how you reopen the ticket at the station (or look it up by card number). From 1 October 2026 tickets open two months ahead at 07:00, not one month.</p>
+          <p class="app-pit"><b>Watch out.</b> The Korean-language page's non-member route needs Naver or Kakao identity verification, so start on the English site. Foreign-card payments have been paused for maintenance before, and a failed payment is not a sold-out train. At the station, the passport is the ID for a foreigner's ticket.</p>
+          <p class="app-link"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener">korail.com/global/eng</a></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-top">AdSense slot — top (responsive, 1 unit)</div>
+  </div>
+
+  <section id="walls">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>The three walls, and what gets past each</h2>
+        <p>These are the checks behind the greeting screen. Knowing which one you are hitting is most of the work.</p>
+      </div>
+      <div class="wall">
+        <div>
+          <h3>1. A Korean phone number</h3>
+          <p>There are two different checks. A text message proves only that you can receive a message, and most visitor-friendly apps stop there. <b>본인인증</b> is the harder one: the app asks the carrier who owns the line and matches it to a Korean name and resident number. A data-only eSIM has no number at all, and a tourist SIM registered with a passport usually fails the second check.</p>
+          <p class="gets"><b>Gets past it:</b> k.ride, Uber, CatchTable Global, Shuttle, Korail, Baemin guest orders, Mobile T-money's Foreigner path. Keep your home SIM reachable for texts, or buy a voice SIM at the airport.</p>
+        </div>
+        <div>
+          <h3>2. An ARC — the alien registration card</h3>
+          <p>Anyone staying more than 90 days must register and gets a card with a foreign resident number. Short-stay visitors never have one, and that is fine for almost every app here. The exceptions are the ones that treat you as a resident: a full Baemin account, Coupang Eats verification, bank apps, monthly phone contracts.</p>
+          <p class="gets"><b>Gets past it:</b> guest and non-member routes, WOWPASS, prepaid cards, and every app marked "ARC: not needed" above. If your stay is long, get the ARC first, then the phone line, then the bank account.</p>
+        </div>
+        <div>
+          <h3>3. A card issued outside Korea</h3>
+          <p>Shops accept foreign Visa and Mastercard almost everywhere, and contactless tills take Apple Pay. The gaps are specific: subway gates do not read them, T-money top-ups take cash, some kiosks and apps accept only Korean-issued cards, and a card without 3-D Secure can be declined for no visible reason.</p>
+          <p class="gets"><b>Gets past it:</b> WOWPASS or NAMANE for cash-free top-ups, k.ride or Uber with in-person payment, Korail's English site, and about ₩50,000 of won cash as a buffer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="matrix-table">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>All 16 apps, side by side</h2>
+        <p>The same list as above, as a plain table — useful for printing or reading offline.</p>
+      </div>
+      <div class="tbl-scroll">
+        <table class="matrix-table">
+          <thead>
+            <tr><th>App</th><th>Use it for</th><th>Korean number</th><th>ARC</th><th>Overseas card</th><th>When</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="m-name">e-Arrival Card</td><td data-label="Use it for">Arrival paperwork</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Free</td><td data-label="When">3 days before</td></tr>
+            <tr><td class="m-name">NAVER Map</td><td data-label="Use it for">Walking, transit, finding places</td><td data-label="Korean number">Only for saved places</td><td data-label="ARC">No</td><td data-label="Overseas card">Free</td><td data-label="When">Install at home</td></tr>
+            <tr><td class="m-name">KakaoMap</td><td data-label="Use it for">Backup map</td><td data-label="Korean number">Only for favourites</td><td data-label="ARC">No</td><td data-label="Overseas card">Free</td><td data-label="When">In Korea</td></tr>
+            <tr><td class="m-name">Google Maps</td><td data-label="Use it for">Place search, transit only</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Free</td><td data-label="When">In Korea</td></tr>
+            <tr><td class="m-name">Papago</td><td data-label="Use it for">Translation, offline pack</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Free</td><td data-label="When">Download at home</td></tr>
+            <tr><td class="m-name">k.ride</td><td data-label="Use it for">Taxis, English</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Yes, +10% fee</td><td data-label="When">Install at home</td></tr>
+            <tr><td class="m-name">Uber</td><td data-label="Use it for">Taxis, existing account</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Yes, or pay driver</td><td data-label="When">Arrival and in Korea</td></tr>
+            <tr><td class="m-name">Kakao T</td><td data-label="Use it for">Taxis, main Korean app</td><td data-label="Korean number">Home number by SMS, usually</td><td data-label="ARC">No</td><td data-label="Overseas card">Yes</td><td data-label="When">Sign up at home</td></tr>
+            <tr><td class="m-name">CatchTable Global</td><td data-label="Use it for">Restaurant bookings, waitlists</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Yes, for deposits</td><td data-label="When">Install at home</td></tr>
+            <tr><td class="m-name">Baemin</td><td data-label="Use it for">Food delivery</td><td data-label="Korean number">Guest: home number text</td><td data-label="ARC">Full account only</td><td data-label="Overseas card">Yes</td><td data-label="When">In Korea</td></tr>
+            <tr><td class="m-name">Shuttle</td><td data-label="Use it for">Food delivery in English</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Yes, PayPal too</td><td data-label="When">In Korea</td></tr>
+            <tr><td class="m-name">Coupang Eats</td><td data-label="Use it for">Food delivery</td><td data-label="Korean number">Unconfirmed</td><td data-label="ARC">For verification</td><td data-label="Overseas card">Visa, MC, JCB only</td><td data-label="When">In Korea</td></tr>
+            <tr><td class="m-name">T-money</td><td data-label="Use it for">Subway, buses, taxis</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Cash top-ups; Mobile: MC/Amex/UnionPay/JCB</td><td data-label="When">At the airport</td></tr>
+            <tr><td class="m-name">Tmoney GO</td><td data-label="Use it for">Nothing, for a visitor</td><td data-label="Korean number">Required</td><td data-label="ARC">Or Korean bank</td><td data-label="Overseas card">Korean cards only</td><td data-label="When">Do not install</td></tr>
+            <tr><td class="m-name">WOWPASS</td><td data-label="Use it for">Payments and transit in one card</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Yes</td><td data-label="When">At the airport</td></tr>
+            <tr><td class="m-name">Korail</td><td data-label="Use it for">KTX and intercity trains</td><td data-label="Korean number">No</td><td data-label="ARC">No</td><td data-label="Overseas card">Yes, on the English site</td><td data-label="When">Before you fly</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="changes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What changed in 2026</h2>
+        <p>Most guides describe Korea as it worked two or three years ago. These are the changes that alter the answer.</p>
+      </div>
+      <div class="rules">
+        <div class="rule"><div class="rule-n">01</div><div><h4>Google Maps still cannot route a walk</h4><p>Korea approved the map-data export on 27 February 2026 and confirmed compliance on 13 November 2026, but walking and driving directions are expected early next year, not now. Plan every walk on NAVER Map.</p></div></div>
+        <div class="rule"><div class="rule-n">02</div><div><h4>Mobile T-money opened a Foreigner door</h4><p>Since 18 March 2026 the iPhone app has a "Foreigner" button that skips sign-in and verification, and tops up with a card issued abroad — Mastercard, AMEX, UnionPay and JCB, but not Visa.</p></div></div>
+        <div class="rule"><div class="rule-n">03</div><div><h4>Baemin began taking guests</h4><p>English, Chinese and Japanese screens since 4 February 2026; foreign cards in Apple Pay since 2 June; guest orders verified by an overseas phone number since 5 August.</p></div></div>
+        <div class="rule"><div class="rule-n">04</div><div><h4>CatchTable started charging for queues</h4><p>Since 12 November 2026 the global app may charge a service fee to join a remote waitlist or use Priority Entry at restaurants it designates. Joining on the tablet at the door is still free.</p></div></div>
+        <div class="rule"><div class="rule-n">05</div><div><h4>WOWPASS split its limit in two</h4><p>From 25 November 2026 a kiosk card holds ₩500,000. Raising it to ₩1,000,000 now needs a passport scan and a live face match in the app.</p></div></div>
+        <div class="rule"><div class="rule-n">06</div><div><h4>KTX tickets open two months ahead</h4><p>From 1 October 2026 Korail sells tickets from 07:00 two months before departure, up from one month. The English site still needs no account.</p></div></div>
+        <div class="rule"><div class="rule-n">07</div><div><h4>The K-ETA exemption was extended</h4><p>On 23 November 2026 the Ministry of Justice extended the temporary exemption for 22 visa-free countries to 31 December 2027. Check the official K-ETA site for your passport before paying anyone.</p></div></div>
+        <div class="rule"><div class="rule-n">08</div><div><h4>Naver accepts a foreign passport</h4><p>Since 4 June 2026 a foreign-issued passport can verify you for Naver bookings, orders and payments, which removes one reason visitors needed a Korean number.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Questions visitors ask before installing anything</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Can I use Korean apps without a Korean phone number?</summary>
+          <p>Yes for most of what a trip needs. Maps, Papago, k.ride, Uber, CatchTable Global, Shuttle, Korail and WOWPASS all work with no Korean number, and Baemin takes a guest order after a text to your home number. What fails is the resident layer: Tmoney GO, bank apps, a full Baemin account, Coupang Eats verification, and any site asking for 본인인증. If something asks you to choose a mobile carrier, you are on the resident path — back out and look for the foreigner or guest option.</p>
+        </details>
+        <details>
+          <summary>Is a data eSIM enough, or do I need a Korean SIM?</summary>
+          <p>A data eSIM is enough for maps, translation, taxis and email, and it is the cheapest option for a short trip. What it cannot do is receive a text message, because it has no number. That matters for Kakao T sign-up, Baemin guest orders and any verification code. Either keep your home SIM active for texts, or buy a voice SIM at the airport; a Korean tourist SIM with a 010 number will still usually fail bank and government identity checks.</p>
+        </details>
+        <details>
+          <summary>Why won't Google Maps give me a walking route in Seoul?</summary>
+          <p>Because Google still lacks the high-precision map data it needs for turn-by-turn routes in Korea. Public transit works, place search works, and the walking leg of a transit route appears as a dotted line. Korea conditionally approved the export of 1:5,000 map data in February 2026 and confirmed in November 2026 that Google met the security conditions, and Google says walking and driving directions should launch early next year. Until then, NAVER Map and KakaoMap are the walking apps.</p>
+        </details>
+        <details>
+          <summary>Is Tmoney GO the app for tourists?</summary>
+          <p>No. Tmoney GO is the app for Korean residents: sign-up requires Toss, KakaoBank, a mobile line in your own name or i-PIN, and the operator has said it will keep accepting only Korean-issued cards. The tourist route is the plastic T-money card from any convenience store, or Mobile T-money on an iPhone with its "Foreigner" button. They share a brand and nothing else.</p>
+        </details>
+        <details>
+          <summary>How do I get a table at a busy restaurant?</summary>
+          <p>Use CatchTable Global, the app with GLOBAL on the icon, not the Korean 캐치테이블. Sign up with Google, Apple, LINE or email, then look at the bottom of the restaurant page: "Reserve" means bookable slots, "Join Remote Waitlist" means you can queue from wherever you are. Deposits are paid with a card issued abroad, and cancellation terms are set by each restaurant, so read them before you pay. Many places also run a free tablet queue at the door.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-bottom">AdSense slot — below the app list (responsive, 1 unit)</div>
+  </div>
+
+  <section id="before-you-go">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Before you fly</h2>
+        <p>The three things worth arranging at home, where your own Wi-Fi and your own phone number still work.</p>
+      </div>
+      <div class="cta-strip">
+        <a class="cta-row" href="#affiliate-esim">
+          <span><span class="cta-title">A data eSIM, installed before you leave</span><div class="cta-sub">Maps, Papago and taxi apps work on data alone. Keep your home line alive for the text codes.</div></span>
+          <span class="go">Compare →</span>
+        </a>
+        <a class="cta-row" href="#affiliate-wowpass">
+          <span><span class="cta-title">WOWPASS, reserved in the app</span><div class="cta-sub">Reserving saves ₩500 on the card and skips the kiosk queue at the airport.</div></span>
+          <span class="go">Reserve →</span>
+        </a>
+        <a class="cta-row" href="#affiliate-korail">
+          <span><span class="cta-title">KTX seat, two months ahead</span><div class="cta-sub">Popular weekend trains to Busan and Gyeongju sell out. The English site takes overseas cards.</div></span>
+          <span class="go">Book →</span>
+        </a>
+      </div>
+      <p class="assume" style="margin-top:16px">Some links above are affiliate placeholders and may earn this site a commission at no extra cost to you. <a href="privacy.html#affiliate">How that works</a>.</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How this was checked</h2>
+      </div>
+      <div style="max-width:74ch">
+        <p>Each entry was checked against the operator's own pages, its app-store listing, or a dated news report — not against another travel blog. Where two official pages disagree, this page says so instead of choosing silently; the WOWPASS card fee is one example.</p>
+        <p>App screens change without notice, and a sign-up flow can differ by country, by phone and by the week. Where a step could not be confirmed, the entry says "unconfirmed" rather than guessing. If a screen asks you for something this page does not mention, follow the screen and <a href="contact.html">tell us</a>.</p>
+        <p class="sources">Sources checked 25–29 November 2026:
+          <ul>
+            <li>Ministry of Land, Infrastructure and Transport: map-data export approval (27 Feb 2026) and compliance confirmation (13 Nov 2026); Korea Herald and Korea JoongAng Daily reports on Google Maps in Korea</li>
+            <li>NAVER Map language help; Kakao Map service pages; NAVER Papago offline-translation help</li>
+            <li>Tmoney: Mobile T-money foreigner guide (18 Mar 2026 update); Tmoney login centre verification methods; Korea Herald report on Korean-issued card policy (1 Jul 2026)</li>
+            <li>Kakao Mobility: k.ride terms and app listing; Kakao T help centre card list; VisitKorea ride-hailing guide; Uber Korea taxi pages</li>
+            <li>WOWPASS service guide and FAQ; WOWPASS card terms effective 25 Nov 2026; Financial Services Commission designation (15 Jul 2026)</li>
+            <li>Korail English ticketing guide; Korail notice of 18 Sep 2026 (booking window); KORAIL+ app rename (3 Aug 2026)</li>
+            <li>Woowa Brothers announcements on Baemin (4 Feb, 31 May, 5 Aug 2026); Baemin visitor page; Shuttle app listing and FAQ; Coupang newsroom FAQ</li>
+            <li>CatchTable Global terms effective 12 Nov 2026; Korea Tourism Organization guide to CatchTable Global</li>
+            <li>Ministry of Justice K-ETA exemption extension (23 Nov 2026); e-Arrival Card guide at e-arrivalcard.go.kr</li>
+          </ul>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Korea Trip Kit is an independent guide to the practical side of visiting Korea — cards, refunds, apps and the rules that catch visitors out. Fares, fees and app behaviour change without much notice; check the operator's page on the day you travel. Some outbound links are affiliate links, which may earn this site a commission at no extra cost to you.</p>
+    <div class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="transit-card-picker.html">Transit Cards</a>
+      <a href="tax-refund-calculator.html">Tax Refund</a>
+      <a href="essential-apps-korea.html">Apps</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+    <p style="margin-top:10px">Korea Trip Kit · Updated 29 November 2026</p>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="sticky" role="button" tabindex="0" aria-label="Change the filter">
+  <span><span class="k">Showing</span><span class="v" id="sticky-count">16 apps</span></span>
+  <span class="right">Change filter ↑</span>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Korea Essential Apps & Verification Matrix 2026",
+      "url": "https://koreatripkit.github.io/essential-apps-korea.html",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "en",
+      "browserRequirements": "Works without JavaScript; the filter needs it",
+      "description": "A filterable list of the apps a visitor to Korea actually needs in 2026, sorted by trip stage and by the three verification walls: a Korean phone number, an alien registration card, and a card issued outside Korea.",
+      "dateModified": "2026-11-29",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "Filter 16 apps by trip stage: before departure, at the airport, in Korea",
+        "Filter by the wall you are stuck behind: no Korean number, no ARC, overseas card only",
+        "Per-app requirements for a Korean phone number, an ARC and a foreign card",
+        "2026 changes: Google Maps routing, Mobile T-money Foreigner mode, Baemin guest orders, CatchTable fees, WOWPASS limits, Korail booking window"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use Korean apps without a Korean phone number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes for most of what a trip needs. Maps, Papago, k.ride, Uber, CatchTable Global, Shuttle, Korail and WOWPASS all work with no Korean number, and Baemin takes a guest order after a text to your home number. What fails is the resident layer: Tmoney GO, bank apps, a full Baemin account, Coupang Eats verification, and any site asking for bonin-injeung identity verification. If something asks you to choose a mobile carrier, you are on the resident path."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a data eSIM enough, or do I need a Korean SIM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A data eSIM is enough for maps, translation, taxis and email, and it is the cheapest option for a short trip. It cannot receive a text message, because it has no number, which matters for Kakao T sign-up, Baemin guest orders and any verification code. Either keep your home SIM active for texts or buy a voice SIM at the airport. A Korean tourist SIM with a 010 number will still usually fail bank and government identity checks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why won't Google Maps give me a walking route in Seoul?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google still lacks the high-precision map data it needs for turn-by-turn routes in Korea. Public transit works, place search works, and the walking leg of a transit route appears as a dotted line. Korea conditionally approved the export of 1:5,000 map data in February 2026 and confirmed in November 2026 that Google met the security conditions, and Google says walking and driving directions should launch early next year. Until then NAVER Map and KakaoMap are the walking apps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Tmoney GO the app for tourists?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tmoney GO is the app for Korean residents: sign-up requires Toss, KakaoBank, a mobile line in your own name or i-PIN, and the operator has said it will keep accepting only Korean-issued cards. The tourist route is the plastic T-money card from any convenience store, or Mobile T-money on an iPhone with its Foreigner button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a table at a busy restaurant in Korea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use CatchTable Global, the app with GLOBAL on the icon, not the Korean app. Sign up with Google, Apple, LINE or email, then look at the bottom of the restaurant page: Reserve means bookable slots, Join Remote Waitlist means you can queue from wherever you are. Deposits are paid with a card issued abroad, and cancellation terms are set by each restaurant. Many places also run a free tablet queue at the door."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var stageBtns = document.querySelectorAll("[data-stage]");
+  var wallBtns  = document.querySelectorAll("[data-wall]");
+  var cards     = Array.prototype.slice.call(document.querySelectorAll("#app-list .app"));
+  var countEl   = document.getElementById("count");
+  var noteEl    = document.getElementById("hidden-note");
+  var sticky    = document.getElementById("sticky-count");
+
+  var stage = "all";
+  var wall  = "any";
+
+  var NOTES = {
+    nokorean: "Hidden because they need a Korean phone line to sign up: ",
+    noarc: "Hidden because they need an ARC or a Korean bank account: ",
+    foreigncard: "Hidden because an overseas card will not do the job here: "
+  };
+
+  function nameOf(card){
+    return card.querySelector("h3").textContent;
+  }
+
+  function apply(){
+    var shown = 0;
+    var hiddenNames = [];
+
+    cards.forEach(function(card){
+      var stages = (card.getAttribute("data-stage") || "").split(" ");
+      var fits     = (card.getAttribute("data-fit") || "").split(" ");
+      var stageOk = stage === "all" || stages.indexOf(stage) !== -1;
+      var wallOk  = wall === "any" || fits.indexOf(wall) !== -1;
+      var ok = stageOk && wallOk;
+      card.classList.toggle("hide", !ok);
+      if (ok) { shown++; } else if (stageOk) { hiddenNames.push(nameOf(card)); }
+    });
+
+    var n = shown + (shown === 1 ? " app" : " apps");
+    countEl.innerHTML = "<b>" + shown + "</b> " + (shown === 1 ? "app matches" : "apps match");
+
+    if (wall !== "any" && hiddenNames.length){
+      noteEl.hidden = false;
+      noteEl.textContent = NOTES[wall] + hiddenNames.join(", ") + ".";
+    } else {
+      noteEl.hidden = true;
+      noteEl.textContent = "";
+    }
+
+    sticky.textContent = n;
+  }
+
+  function wire(btns, attr, setter){
+    btns.forEach(function(btn){
+      btn.addEventListener("click", function(){
+        btns.forEach(function(b){ b.classList.remove("on"); b.setAttribute("aria-pressed","false"); });
+        btn.classList.add("on");
+        btn.setAttribute("aria-pressed","true");
+        setter(btn.getAttribute(attr));
+        apply();
+      });
+    });
+  }
+
+  wire(stageBtns, "data-stage", function(v){ stage = v; });
+  wire(wallBtns, "data-wall", function(v){ wall = v; });
+
+  document.getElementById("sticky").addEventListener("click", function(){
+    document.getElementById("matrix").scrollIntoView({ behavior:"smooth", block:"start" });
+  });
+  document.getElementById("sticky").addEventListener("keydown", function(e){
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); document.getElementById("matrix").scrollIntoView({ behavior:"smooth" }); }
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>

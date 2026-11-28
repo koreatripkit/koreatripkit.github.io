@@ -1,0 +1,11 @@
+# Korea Trip Kit — robots.txt
+# https://koreatripkit.github.io/
+
+User-agent: *
+Allow: /
+
+# Google AdSense crawler
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://koreatripkit.github.io/sitemap.xml
