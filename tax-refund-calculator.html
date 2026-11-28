@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FFFFFF'/%3E%3Cpath d='M8 23V9h3v6h5V9h3v14h-3v-5h-5v5z' fill='%230F172A'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFFFFF'/%3E%3Cg transform='translate(16 16) scale(0.62)'%3E%3Cpath d='M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z' fill='%23DC2626'/%3E%3Cpath d='M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z' fill='%232563EB'/%3E%3C/g%3E%3C/svg%3E">
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2879207392914466" crossorigin="anonymous"></script>
 <style>
@@ -66,7 +66,7 @@
   .site-header .wrap{padding:0 24px}
   .brand-row{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
   .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:650;font-size:15px;letter-spacing:-0.02em;border-bottom:0;white-space:nowrap}
-  .brand i{display:block;width:16px;height:16px;border:2px solid var(--blue);border-radius:3px;border-right-color:transparent;transform:rotate(-12deg)}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
@@ -292,6 +292,20 @@
     .wrap{padding:0 14px}
     .tbl-scroll{margin:0 -14px;padding:0 14px}
   }
+
+  /* Korean editorial accents — Gyeongbokgung hero watermark + taegeuk mark */
+  .hero{position:relative;overflow:hidden;isolation:isolate;padding-left:24px;padding-right:24px}
+  .hero > :not(.hero-wm){position:relative;z-index:1}
+  .hero-wm{position:absolute;z-index:0;right:-2px;bottom:0;width:auto;height:min(90%,220px);
+    color:#0F172A;opacity:.07;pointer-events:none;user-select:none;-webkit-user-select:none}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
+  @media (max-width:900px){
+    .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
+  }
+  @media (max-width:600px){
+    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+  }
 </style>
 </head>
 <body>
@@ -299,7 +313,7 @@
 <header class="site-header">
   <div class="wrap">
     <div class="brand-row">
-      <a class="brand" href="index.html"><i></i>Korea Trip Kit</a>
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
       <div class="header-meta">Updated 29 Nov 2026</div>
     </div>
     <nav class="site-nav" aria-label="Site">
@@ -316,6 +330,27 @@
 
 <main>
   <div class="wrap hero">
+    <svg class="hero-wm" viewBox="0 0 640 290" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M180 20 Q320 16 460 20"/>
+    <path d="M180 20 c-8 -2 -12 -5 -15 -10 M460 20 c8 -2 12 -5 15 -10"/>
+    <path d="M180 20 C150 32 100 44 52 52"/>
+    <path d="M460 20 C490 32 540 44 588 52"/>
+    <path d="M52 52 C130 72 230 78 320 78 C410 78 510 72 588 52 L588 59 C510 79 410 85 320 85 C230 85 130 79 52 59 Z"/>
+    <path d="M52 52 c-7 -1 -12 -4 -16 -9 M588 52 c7 -1 12 -4 16 -9"/>
+    <path d="M130 92 H510 M130 126 H510"/>
+    <path d="M194 92 V126 M257 92 V126 M320 92 V126 M384 92 V126 M447 92 V126"/>
+    <path d="M130 126 C112 134 74 142 30 150"/>
+    <path d="M510 126 C528 134 566 142 610 150"/>
+    <path d="M30 150 C110 174 220 182 320 182 C420 182 530 174 610 150 L610 157 C530 181 420 189 320 189 C220 189 110 181 30 157 Z"/>
+    <path d="M30 150 c-7 -1 -12 -4 -16 -9 M610 150 c7 -1 12 -4 16 -9"/>
+    <path d="M130 199 H510"/>
+    <path d="M130 199 V250 M206 199 V250 M282 199 V250 M358 199 V250 M434 199 V250 M510 199 V250"/>
+    <path d="M112 250 H528"/>
+    <path d="M290 250 V266 H350 V250"/>
+    <path d="M296 250 V260 H344 V250"/>
+    <path d="M96 266 H544"/>
+    <path d="M82 282 H558"/>
+  </svg>
     <p class="kicker">Tax refunds</p>
     <h1>How much of Korea's VAT actually comes back?</h1>
     <p class="lead">Less than the sticker suggests. Enter one receipt and see the cash, the real rate, and whether you claim it at the till or at the airport.</p>
