@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>เครื่องคำนวณการคืนภาษีเกาหลี 2026 — คืนที่ร้านหรือคืนที่สนามบิน</title>
+<meta name="description" content="ภาษีมูลค่าเพิ่มของเกาหลีได้คืนจริงเท่าไร? ใส่ใบเสร็จหนึ่งใบแล้วดูเงินคืนเป็น KRW และ USD ร้านหักให้ได้ที่แคชเชียร์หรือไม่ และต้องทำอะไรที่ศุลกากรสนามบินอินชอน">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://koreatripkit.github.io/th/tax-refund-calculator.html">
+<link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/tax-refund-calculator.html">
+<link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/tax-refund-calculator.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/tax-refund-calculator.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/tax-refund-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/tax-refund-calculator.html">
+<link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/tax-refund-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/tax-refund-calculator.html">
+<meta property="og:locale" content="th_TH">
+<meta property="og:type" content="website">
+<meta property="og:title" content="เครื่องคำนวณการคืนภาษีเกาหลี 2026 — คืนที่ร้านหรือคืนที่สนามบิน">
+<meta property="og:description" content="ใส่ใบเสร็จหนึ่งใบ ออกมาเป็นเงินคืนจริง: ยอดตามตาราง อัตราจริง และควรขอที่แคชเชียร์หรือที่สนามบินอินชอน">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFFFFF'/%3E%3Cg transform='translate(16 16) scale(0.62)'%3E%3Cpath d='M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z' fill='%23DC2626'/%3E%3Cpath d='M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z' fill='%232563EB'/%3E%3C/g%3E%3C/svg%3E">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2879207392914466" crossorigin="anonymous"></script>
+<style>
+  :root{
+    --ink:#0F172A;
+    --body:#334155;
+    --muted:#64748B;
+    --line:#E2E8F0;
+    --line-2:#CBD5E1;
+    --blue:#2563EB;
+    --blue-ink:#1D4ED8;
+    --wash:#F8FAFC;
+    --radius:10px;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  /* Inter's won sign is drawn wide and cluttered; take U+20A9 from a Korean system face instead */
+  @font-face{
+    font-family:"WonGlyph";
+    src:local("Apple SD Gothic Neo"),local("Noto Sans CJK KR"),local("Noto Sans KR"),local("Malgun Gothic"),local("Roboto"),local("Segoe UI"),local("Arial");
+    unicode-range:U+20A9;
+  }
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:#FFFFFF;
+    color:var(--body);
+    font-family:"WonGlyph","Noto Sans Thai","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.62;
+    letter-spacing:-0.011em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3,h4{color:var(--ink);margin:0;letter-spacing:-0.025em;font-weight:650}
+  h1{font-size:42px;line-height:1.1;font-weight:700}
+  h2{font-size:25px;line-height:1.28;margin-bottom:8px}
+  h3{font-size:16px;line-height:1.4;margin:30px 0 10px;letter-spacing:-0.015em}
+  h4{font-size:15px;line-height:1.45}
+  p{margin:0 0 12px}
+  a{color:var(--blue-ink);text-decoration:none;border-bottom:1px solid rgba(37,99,235,.25)}
+  a:hover{border-bottom-color:var(--blue)}
+  small{font-size:13px;line-height:1.55}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* ---------- header ---------- */
+  .site-header{border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:5}
+  .site-header .wrap{padding:0 24px}
+  .brand-row{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:650;font-size:15px;letter-spacing:-0.02em;border-bottom:0;white-space:nowrap}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
+  .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a:hover{color:var(--ink)}
+  .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:44px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+  .kicker{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:600}
+  .hero p.lead{font-size:17.5px;line-height:1.55;color:var(--body);max-width:60ch;margin:14px 0 0}
+  .verified{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--muted);margin-top:16px;letter-spacing:0}
+
+  section{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+  section:last-of-type{border-bottom:0}
+  .sec-head{max-width:62ch;margin-bottom:22px}
+  .sec-head p{color:var(--muted);margin:0;font-size:15px}
+
+  /* ---------- calculator ---------- */
+  .calc{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:start}
+  .form{margin:0}
+  .q{border:0;margin:0 0 26px;padding:0}
+  .q-legend{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0}
+  .q-n{font-size:11.5px;font-weight:700;color:var(--blue);letter-spacing:.02em}
+  .q-t{font-size:14.5px;font-weight:600;color:var(--ink);letter-spacing:-0.01em}
+  .q-hint{font-size:12.5px;color:var(--muted);margin-left:auto;letter-spacing:0}
+
+  /* segment cards */
+  .seg-grid{display:grid;gap:8px}
+  .seg-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .seg-rows{grid-template-columns:1fr}
+  .seg-amount{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .seg-count{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .seg{
+    position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;
+    min-height:52px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius);
+    background:#fff;cursor:pointer;font-family:inherit;text-align:left;
+    transition:border-color .12s ease,background .12s ease,color .12s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .seg:hover{border-color:var(--line-2);background:var(--wash)}
+  .seg:active{transform:scale(.985)}
+  .seg input{position:absolute;opacity:0;width:0;height:0;pointer-events:none}
+  .seg .t{font-size:14.5px;font-weight:550;color:var(--ink);line-height:1.3;letter-spacing:-0.005em}
+  .seg .s{font-size:12px;color:var(--muted);line-height:1.35;letter-spacing:0}
+  .seg.on{background:var(--ink);border-color:var(--ink)}
+  .seg.on .t{color:#fff}
+  .seg.on .s{color:#CBD5E1}
+  .seg:focus-within{outline:2px solid rgba(37,99,235,.4);outline-offset:2px}
+  .seg-amount .seg,.seg-count .seg{align-items:center;text-align:center;padding:9px 4px;min-height:50px}
+  .seg-amount .t{font-size:13.5px;font-weight:600}
+  .seg-amount .s{font-size:10.5px;letter-spacing:.01em}
+  .seg-count .t{font-size:15px;font-weight:600}
+  .seg-count .s{font-size:10.5px;letter-spacing:.02em}
+  .seg-rows .seg{min-height:56px}
+  .seg-rows .s{color:var(--body);font-size:12.5px}
+  .seg-rows.on .s{color:#CBD5E1}
+
+  .field{display:flex;align-items:center;gap:8px;margin-top:8px;border:1px solid var(--line);border-radius:var(--radius);padding:0 12px;height:48px;background:#fff;transition:border-color .12s ease}
+  .field:focus-within{border-color:var(--ink)}
+  .field .cur{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:-0.01em}
+  .field input{
+    border:0;outline:0;background:transparent;font:inherit;font-size:16px;font-weight:600;
+    color:var(--ink);letter-spacing:-0.01em;width:100%;min-width:0;-moz-appearance:textfield;
+  }
+  .field input::-webkit-outer-spin-button,.field input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .field .lbl{font-size:11.5px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .reset{margin-top:2px;font-size:13px;color:var(--muted);background:none;border:0;padding:6px 0;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:6px}
+  .reset:hover{color:var(--ink)}
+
+  /* ---------- result ---------- */
+  .result-col{position:sticky;top:20px}
+  .pick{border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -18px rgba(15,23,42,.25)}
+  .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:700;margin:0 0 8px}
+  .pick h2{font-size:24px;line-height:1.2;margin:0 0 6px;letter-spacing:-0.03em}
+  .why{font-size:14px;line-height:1.5;color:var(--body);margin:0 0 16px;max-width:44ch}
+  .total{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+  @keyframes tick{0%{opacity:.3}100%{opacity:1}}
+  .flash{animation:tick .4s ease}
+  .total .krw{font-size:34px;font-weight:700;color:var(--ink);letter-spacing:-0.04em;line-height:1}
+  .total .krw .u{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0;margin-right:6px}
+  .total .usd{font-size:13.5px;color:var(--muted);letter-spacing:0}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:16px}
+  .stat{background:#fff;padding:9px 10px}
+  .stat span{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .stat b{font-size:14px;color:var(--ink);font-weight:650;letter-spacing:-0.02em}
+  .cashnote{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+  .backup{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--wash)}
+  .backup .lbl{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:4px}
+  .backup .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .backup .nm{font-size:14px;font-weight:600;color:var(--ink)}
+  .backup .pc{font-size:14px;font-weight:650;color:var(--ink);white-space:nowrap}
+  .backup .bl{font-size:12.5px;color:var(--muted);line-height:1.45;margin:4px 0 0}
+
+  .detail{margin-top:26px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;font-weight:600;color:var(--ink);background:var(--wash);border-top:1px solid var(--line)}
+  .cards-table th:first-child,.cards-table td.c-name{width:168px}
+  td.r,th.r{text-align:right;white-space:nowrap}
+  tr.tr td{font-weight:650;color:var(--ink);border-top:1px solid var(--line-2);border-bottom:0;padding-top:11px}
+  .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:0 22px}
+  .tbl-scroll table{min-width:520px}
+  ol.check,ul.pitfalls{margin:0;padding-left:19px}
+  ol.check li,ul.pitfalls li{margin-bottom:9px;font-size:13.8px;line-height:1.5}
+  ol.check li::marker{color:var(--blue);font-weight:700}
+  ul.pitfalls li::marker{color:var(--ink)}
+  ul.pitfalls li b{color:var(--ink);font-weight:600}
+  .phase{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:20px 0 8px}
+  .assume{margin-top:14px;font-size:12px;color:var(--muted);line-height:1.55;letter-spacing:0}
+
+  /* ---------- ad + cta ---------- */
+  .ad{margin:28px auto;max-width:var(--max);padding:0 24px}
+  .ad-inner{border:1px dashed var(--line-2);border-radius:6px;min-height:92px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;color:#94A3B8;font-size:11.5px;letter-spacing:.02em;text-align:center;padding:10px}
+  .ad-label{display:block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#94A3B8;margin-bottom:6px}
+  .cta-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+  .cta-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;border-bottom-width:1px}
+  .cta-row:last-child{border-bottom:0}
+  .cta-title{color:var(--ink);font-weight:600;font-size:15px;letter-spacing:-0.015em}
+  .cta-sub{color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.45}
+  .cta-row .go{font-size:13.5px;white-space:nowrap;border-bottom:0;color:var(--blue-ink);font-weight:550}
+  .cta-row:hover .go{color:var(--blue)}
+
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  .rule{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .rule-n{font-size:11.5px;font-weight:700;color:var(--blue);padding-top:3px}
+  .rule h4{margin:0 0 3px;font-size:14.5px}
+  .rule p{margin:0;font-size:13.8px;line-height:1.5;color:var(--body)}
+
+  .faq{max-width:72ch}
+  .faq details{border-bottom:1px solid var(--line);padding:15px 0}
+  .faq summary{cursor:pointer;font-size:15.5px;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;letter-spacing:-0.015em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--muted);font-weight:400;font-size:19px;line-height:1.1}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq details p{margin:9px 0 0;font-size:14px;line-height:1.6}
+  .sources{font-size:12.5px;color:var(--muted);line-height:1.55}
+  .sources ul{margin:6px 0 0;padding-left:18px}
+  .sources li{margin-bottom:4px}
+  .tnote{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.55}
+
+  /* stacked card table on small screens */
+  @media (max-width:640px){
+    .cards-table thead{display:none}
+    .cards-table tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+    .cards-table tr:last-child{border-bottom:0}
+    .cards-table td{display:block;border:0;padding:0 0 9px;font-size:13.5px;line-height:1.5}
+    .cards-table td::before{content:attr(data-label);display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 2px}
+    .cards-table td.c-name{display:block;padding:0 0 10px;font-size:15px;line-height:1.35}
+    .cards-table td.c-name::before{display:none}
+    .cards-table td b{font-size:15px}
+    .cards-table small{font-size:12.5px}
+    .cards-wrap{overflow:visible;margin:0;padding:0}
+    .cards-wrap table{min-width:0}
+    .detail .tbl-scroll table{min-width:0}
+  }
+
+  .site-footer{padding:32px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-footer p{max-width:74ch;line-height:1.6}
+  .foot-nav{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+
+  /* ---------- mobile sticky bar ---------- */
+  .sticky-bar{display:none}
+  @media (max-width:900px){
+    .sticky-bar{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;
+      align-items:center;justify-content:space-between;gap:12px;
+      padding:10px 18px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(255,255,255,.97);backdrop-filter:saturate(180%) blur(10px);
+      border-top:1px solid var(--line);cursor:pointer;
+    }
+    .sticky-bar .left{min-width:0}
+    .sticky-bar .k{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+    .sticky-bar .v{display:block;font-size:13.5px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-0.01em}
+    .sticky-bar .right{display:flex;align-items:center;gap:8px;white-space:nowrap}
+    .sticky-bar .sum{font-size:17px;font-weight:700;color:var(--ink);letter-spacing:-0.03em}
+    .sticky-bar .chev{color:var(--blue);font-size:16px;line-height:1}
+    body{padding-bottom:78px}
+    .calc{grid-template-columns:minmax(0,1fr);gap:30px}
+    .form,.result-col{min-width:0}
+    .result-col{position:static}
+    .rules{grid-template-columns:1fr}
+    h1{font-size:33px}
+    .hero{padding-top:34px;padding-bottom:22px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .site-header .wrap{padding:0 18px}
+    .brand-row{height:52px}
+    .brand{font-size:14px}
+    .header-meta{font-size:11px}
+    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
+    .site-nav a{padding:8px 0 7px}
+    .hero{padding-top:22px;padding-bottom:18px}
+    .kicker{margin-bottom:9px;font-size:10.5px}
+    h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
+    .hero p.lead{font-size:15px;line-height:1.5;margin-top:10px}
+    .verified{font-size:11px;margin-top:12px;gap:2px 12px}
+    section{padding:30px 0}
+    h2{font-size:21px}
+    .q{margin-bottom:22px}
+    .q-t{font-size:14px}
+    .q-hint{font-size:11.5px}
+    .seg-amount .t{font-size:13px}
+    .seg-amount .s{font-size:9.5px}
+    .seg-rows .seg{min-height:58px}
+    .pick{padding:18px 16px 14px;border-radius:12px}
+    .pick h2{font-size:21px}
+    .why{font-size:13.5px}
+    .total .krw{font-size:31px}
+    .tbl-scroll{margin:0 -16px;padding:0 16px}
+    .cta-row{flex-direction:column;align-items:flex-start;gap:4px}
+    .ad{padding:0 18px;margin:22px auto}
+    .ad-inner{min-height:80px}
+    .stats{grid-template-columns:repeat(3,1fr)}
+    .stat{padding:8px 8px}
+    .stat b{font-size:13px}
+  }
+  @media (max-width:360px){
+    .site-header .wrap{padding:0 14px;gap:10px}
+    .brand{font-size:12.5px;gap:6px}
+    .brand i{width:14px;height:14px}
+    .wrap{padding:0 14px}
+    .tbl-scroll{margin:0 -14px;padding:0 14px}
+  }
+
+  /* Korean editorial accents — Gyeongbokgung hero watermark + taegeuk mark */
+  .hero{position:relative;overflow:hidden;isolation:isolate;padding-left:24px;padding-right:24px}
+  .hero > :not(.hero-wm){position:relative;z-index:1}
+  .hero-wm{position:absolute;z-index:0;right:-2px;bottom:0;width:auto;height:min(90%,220px);
+    color:#0F172A;opacity:.07;pointer-events:none;user-select:none;-webkit-user-select:none}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
+  @media (max-width:900px){
+    .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
+  }
+  @media (max-width:600px){
+    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+  }
+
+  /* ---------- language switch (compact dropdown, shared with zh-tw/zh-cn) ---------- */
+  .header-right{display:flex;align-items:center;gap:12px;min-width:0}
+  .lang-dd{position:relative;flex:none}
+  .lang-btn{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;
+    border:1px solid var(--line);background:#fff;border-radius:7px;color:var(--ink);
+    font:inherit;font-size:12px;line-height:1;cursor:pointer;letter-spacing:0;white-space:nowrap;
+    -webkit-tap-highlight-color:transparent}
+  .lang-btn:hover{border-color:var(--line-2);background:var(--wash)}
+  .lang-btn .globe{font-size:12px;line-height:1;opacity:.7}
+  .lang-btn .caret{font-size:10px;color:var(--muted);margin-left:1px}
+  .lang-dd.open .lang-btn{border-color:var(--line-2);background:var(--wash)}
+  .lang-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:60;min-width:158px;margin:0;
+    padding:5px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    box-shadow:0 12px 30px -18px rgba(15,23,42,.45);display:none}
+  .lang-dd.open .lang-menu{display:block}
+  .lang-menu li{margin:0}
+  .lang-menu a{display:block;padding:7px 9px;border-bottom:0;border-radius:6px;font-size:13px;
+    color:var(--body);white-space:nowrap;line-height:1.4}
+  .lang-menu a:hover{background:var(--wash);color:var(--ink)}
+  .lang-menu a.on{color:var(--ink);font-weight:650;background:var(--wash)}
+  .lang-menu a.on::after{content:"✓";float:right;color:var(--blue);font-size:11px;margin-left:10px;
+    font-family:"Noto Sans Symbols 2","Segoe UI Symbol","Apple Symbols",sans-serif}
+  @media (max-width:820px){.header-meta{display:none}.brand-row{gap:10px}}
+  @media (max-width:600px){.lang-btn{height:28px;padding:0 8px;font-size:11.5px}.lang-menu{min-width:148px}}
+  @media (max-width:360px){.lang-btn{font-size:11px;gap:4px;padding:0 7px}}
+
+  /* ---------- Thai typography ---------- */
+  body{line-height:1.78;letter-spacing:0}
+  h1,h2,h3,h4,summary,.brand,.hero p.lead,.pick h2,.tool h3,.why,.stat b,.cta-title{letter-spacing:0}
+  h1{line-height:1.34}
+  h2{line-height:1.5}
+  h3,h4{line-height:1.55}
+  p,li,dd,td,small{line-height:1.75}
+  .kicker{letter-spacing:.02em}
+  .eyebrow,.f-lab,.stat span,.backup .lbl,.phase{letter-spacing:.02em}
+  .site-nav a,.foot-nav a{line-height:1.5}
+  .lang-menu{padding:5px 5px 10px}
+  .lang-menu a{line-height:2;padding:8px 9px 10px}
+  .check li,.rule,.app{padding-top:16px;padding-bottom:16px}
+  .seg .t{line-height:1.45}
+  .seg .s{line-height:1.45}
+  .app-what,.app-note,.app-pit{line-height:1.65}
+  .total .krw{line-height:1.25}
+  @media (max-width:600px){h1{line-height:1.38}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-row">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
+            <div class="header-right">
+        <div class="header-meta">อัปเดต 29 พ.ย. 2026</div>
+        <div class="lang-dd" id="lang-dd">
+          <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="ภาษา"><span class="globe" aria-hidden="true">🌐</span><span class="cur">ภาษาไทย</span><span class="caret" aria-hidden="true">▾</span></button>
+          <ul class="lang-menu" id="lang-menu"><li><a href="../tax-refund-calculator.html">English</a></li><li><a href="../ja/tax-refund-calculator.html">日本語</a></li><li><a href="../zh-tw/tax-refund-calculator.html">繁體中文</a></li><li><a href="../zh-cn/tax-refund-calculator.html">简体中文</a></li><li><a href="../vi/tax-refund-calculator.html">Tiếng Việt</a></li><li><a href="tax-refund-calculator.html" class="on" aria-current="page">ภาษาไทย</a></li></ul>
+        </div>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="เว็บไซต์">
+      <a href="index.html">หน้าแรก</a>
+      <a href="transit-card-picker.html">บัตรโดยสาร</a>
+      <a href="tax-refund-calculator.html" class="on" aria-current="page">คืนภาษี</a>
+      <a href="essential-apps-korea.html">แอป</a>
+      <a href="about.html">เกี่ยวกับ</a>
+      <a href="contact.html">ติดต่อ</a>
+      <a href="privacy.html">ความเป็นส่วนตัว</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <svg class="hero-wm" viewBox="0 0 640 290" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M180 20 Q320 16 460 20"/>
+    <path d="M180 20 c-8 -2 -12 -5 -15 -10 M460 20 c8 -2 12 -5 15 -10"/>
+    <path d="M180 20 C150 32 100 44 52 52"/>
+    <path d="M460 20 C490 32 540 44 588 52"/>
+    <path d="M52 52 C130 72 230 78 320 78 C410 78 510 72 588 52 L588 59 C510 79 410 85 320 85 C230 85 130 79 52 59 Z"/>
+    <path d="M52 52 c-7 -1 -12 -4 -16 -9 M588 52 c7 -1 12 -4 16 -9"/>
+    <path d="M130 92 H510 M130 126 H510"/>
+    <path d="M194 92 V126 M257 92 V126 M320 92 V126 M384 92 V126 M447 92 V126"/>
+    <path d="M130 126 C112 134 74 142 30 150"/>
+    <path d="M510 126 C528 134 566 142 610 150"/>
+    <path d="M30 150 C110 174 220 182 320 182 C420 182 530 174 610 150 L610 157 C530 181 420 189 320 189 C220 189 110 181 30 157 Z"/>
+    <path d="M30 150 c-7 -1 -12 -4 -16 -9 M610 150 c7 -1 12 -4 16 -9"/>
+    <path d="M130 199 H510"/>
+    <path d="M130 199 V250 M206 199 V250 M282 199 V250 M358 199 V250 M434 199 V250 M510 199 V250"/>
+    <path d="M112 250 H528"/>
+    <path d="M290 250 V266 H350 V250"/>
+    <path d="M296 250 V260 H344 V250"/>
+    <path d="M96 266 H544"/>
+    <path d="M82 282 H558"/>
+  </svg>
+    <p class="kicker">การคืนภาษี</p>
+    <h1>VAT ของเกาหลีได้คืนจริงเท่าไร?</h1>
+    <p class="lead">น้อยกว่าที่ป้ายบอก ใส่ใบเสร็จหนึ่งใบแล้วดูเงินที่ได้คืน อัตราจริง และควรขอที่แคชเชียร์หรือที่สนามบิน</p>
+    <div class="verified">
+      <span>กฎ: ข้อบังคับกรณีพิเศษ มีผล 2 ม.ค. 2026</span>
+      <span>ตารางคืนภาษี: Global Tax Free, ส.ค. 2026</span>
+      <span>อัปเดต 29 พ.ย. 2026</span>
+    </div>
+  </div>
+
+  <section id="calculator" style="padding-top:26px">
+    <div class="wrap">
+      <noscript><p style="font-size:14px;color:#64748B;margin:0 0 18px">เครื่องคำนวณต้องใช้ JavaScript ตารางเปรียบเทียบ ขั้นบันไดการคืนภาษี และคำถามด้านล่างเป็น HTML ธรรมดา</p></noscript>
+      <div class="calc">
+        <form class="form" id="form">
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">01</span><span class="q-t">ยอดซื้อต่อใบเสร็จ</span><span class="q-hint">รวมภาษีแล้ว</span></div>
+            <div class="seg-grid seg-amount" id="amount-opts">
+              <label class="seg"><input type="radio" name="amount" value="15000" data-custom="0">
+                <span class="t">KRW 15,000</span><span class="s">ยอดขั้นต่ำ</span></label>
+              <label class="seg"><input type="radio" name="amount" value="50000" data-custom="0">
+                <span class="t">KRW 50,000</span><span class="s">หนึ่งตะกร้า</span></label>
+              <label class="seg on"><input type="radio" name="amount" value="150000" data-custom="0" checked>
+                <span class="t">KRW 150,000</span><span class="s">ซื้อหนักหนึ่งครั้ง</span></label>
+              <label class="seg"><input type="radio" name="amount" value="300000" data-custom="0">
+                <span class="t">KRW 300,000</span><span class="s">หนึ่งกระเป๋า</span></label>
+              <label class="seg"><input type="radio" name="amount" value="600000" data-custom="0">
+                <span class="t">KRW 600,000</span><span class="s">ของชิ้นใหญ่</span></label>
+            </div>
+            <div class="field">
+              <span class="cur">KRW </span>
+              <input type="number" id="amount-custom" inputmode="numeric" min="0" step="1000" placeholder="ยอดที่แน่นอน" aria-label="ยอดซื้อที่กำหนดเองเป็นวอน">
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">02</span><span class="q-t">คุณซื้อที่ไหน?</span></div>
+            <div class="seg-grid seg-rows">
+              <label class="seg on"><input type="radio" name="store" value="brand" checked>
+                <span class="t">ร้านแบรนด์ — คืนทันที</span><span class="s">Olive Young, Musinsa, เคาน์เตอร์ในห้างสรรพสินค้า</span></label>
+              <label class="seg"><input type="radio" name="store" value="standard">
+                <span class="t">ร้านปลอดภาษีทั่วไป</span><span class="s">มีป้าย Tax Free; คุณขอคืนภายหลัง</span></label>
+              <label class="seg"><input type="radio" name="store" value="dutyfree">
+                <span class="t">ร้านปลอดภาษี (ดิวตี้ฟรี)</span><span class="s">Lotte, Shilla — ราคาปลอดภาษีอยู่แล้ว</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">03</span><span class="q-t">จำนวนใบเสร็จขนาดนี้</span><span class="q-hint">และทั้งทริป</span></div>
+            <div class="seg-grid seg-count" id="count-opts">
+              <label class="seg on"><input type="radio" name="count" value="1" checked><span class="t">1</span><span class="s">ใบเสร็จ</span></label>
+              <label class="seg"><input type="radio" name="count" value="2"><span class="t">2</span><span class="s">ใบเสร็จ</span></label>
+              <label class="seg"><input type="radio" name="count" value="3"><span class="t">3</span><span class="s">ใบเสร็จ</span></label>
+              <label class="seg"><input type="radio" name="count" value="5"><span class="t">5</span><span class="s">ใบเสร็จ</span></label>
+              <label class="seg"><input type="radio" name="count" value="8"><span class="t">8</span><span class="s">ใบเสร็จ</span></label>
+            </div>
+            <div class="field">
+              <span class="cur">KRW </span>
+              <input type="number" id="trip-total" inputmode="numeric" min="0" step="10000" placeholder="ยอดทั้งทริป ทุกร้าน (ไม่บังคับ)" aria-label="ยอดช้อปปิ้งทั้งทริปเป็นวอน">
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">04</span><span class="q-t">มีหนังสือเดินทางตอนจ่ายเงินไหม?</span></div>
+            <div class="seg-grid seg-pair">
+              <label class="seg on"><input type="radio" name="passport" value="physical" checked>
+                <span class="t">มี เล่มจริง</span><span class="s">เล่มอยู่ในกระเป๋า</span></label>
+              <label class="seg"><input type="radio" name="passport" value="photo">
+                <span class="t">ไม่มี มีแต่รูป</span><span class="s">รูปถ่ายหรือสำเนา</span></label>
+            </div>
+          </fieldset>
+
+          <button type="button" class="reset" id="reset">↺ รีเซ็ตเป็นค่าเริ่มต้น</button>
+        </form>
+
+        <div class="result-col" id="result-col">
+          <div id="result" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ad unit slot, hidden until AdSense approval. Paste the ad unit here and uncomment.
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-top">AdSense slot — top (responsive, 1 unit)</div>
+  </div>
+  -->
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>สี่วิธีจ่ายภาษีน้อยลง และจุดที่แต่ละวิธีหยุด</h2>
+        <p>ใช้แทนกันไม่ได้ ยอดเงินมักเท่ากัน แต่เวลา เพดาน และคิวไม่เท่ากัน</p>
+      </div>
+      <div class="tbl-scroll cards-wrap">
+        <table class="cards-table">
+          <thead>
+            <tr><th>ทาง</th><th>ได้เงินคืนเมื่อไร</th><th>เพดานจำนวนเงิน</th><th>ตอนออกเดินทางยังต้องทำอะไร</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="c-name"><b>คืนทันที</b><br><small>ที่แคชเชียร์</small></td><td data-label="เมื่อไร">ตอนจ่ายเงิน — ภาษีถูกหักจากราคาที่คุณจ่าย</td><td data-label="เพดาน">ตั้งแต่ KRW 15,000 ต่อใบเสร็จ <b>ต่ำกว่า KRW 1,000,000</b> ต่อใบเสร็จ และรวม KRW 5,000,000 นับจากวันที่เข้าประเทศเกาหลี</td><td data-label="ตอนออกเดินทาง">ไม่ต้องขออะไร แต่การส่งออกยังต้องได้รับการยืนยัน ศุลกากรเลือกตรวจคุณได้: หนังสือเดินทางและสินค้าที่ยังไม่ใช้</td></tr>
+            <tr><td class="c-name"><b>คืนที่สนามบิน</b><br><small>หลังด่านตรวจคนเข้าเมือง</small></td><td data-label="เมื่อไร">วันเดินทางกลับ ที่ตู้และเคาน์เตอร์คืนภาษีหลังจุดตรวจความปลอดภัย</td><td data-label="เพดาน">ตั้งแต่ KRW 15,000 ต่อใบเสร็จ <b>ไม่มีเพดานบน</b> — ของที่ซื้อเกิน KRW 1 ล้านจึงไปทางนี้</td><td data-label="ตอนออกเดินทาง">ตู้ในโถงผู้โดยสารขาออกก่อนที่กระเป๋าจะหลุดจากมือคุณ เคาน์เตอร์ศุลกากรหากถูกเรียก และเคาน์เตอร์คืนภาษีหลังด่าน</td></tr>
+            <tr><td class="c-name"><b>คืนในเมือง</b><br><small>ก่อนไปสนามบิน</small></td><td data-label="เมื่อไร">รับเงินสดในเมืองก่อนขึ้นเครื่องหลายวัน — โดยมีเงินค้ำประกันบนบัตร</td><td data-label="เพดาน">ตั้งแต่ KRW 15,000 สูงสุด <b>KRW 6,000,000</b> ต่อใบเสร็จ และเฉพาะใบขอคืนของผู้ให้บริการรายนั้น</td><td data-label="ตอนออกเดินทาง">ยืนยันกับศุลกากร มิฉะนั้นเงินค้ำบนบัตรจะถูกเรียกเก็บ</td></tr>
+            <tr><td class="c-name"><b>ร้านปลอดภาษี (ดิวตี้ฟรี)</b><br><small>Lotte, Shilla</small></td><td data-label="เมื่อไร">ไม่มีการคืนภาษี เพราะราคาไม่รวมภาษีอยู่แล้ว</td><td data-label="เพดาน">ไม่มีขั้นต่ำ KRW 15,000 ปริมาณที่ซื้อจำกัดตามเที่ยวบินขาออกและสิทธิของประเทศปลายทาง</td><td data-label="ตอนออกเดินทาง">รับคำสั่งซื้อในเมืองหรือออนไลน์ที่เคาน์เตอร์รับสินค้าสนามบินหลังด่านตรวจคนเข้าเมือง</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tnote">ยอดคืนเท่ากันในสามวิธีแรก: ทุกวิธีจ่ายตามตารางของผู้ให้บริการ สิ่งที่ต่างคือคุณได้เมื่อไร เพดานอนุญาตเท่าไร และเกิดอะไรขึ้นหากเอกสารมีปัญหา</p>
+    </div>
+  </section>
+
+  <section id="tiers">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>ได้คืนจริงเท่าไร ตามขนาดใบเสร็จ</h2>
+        <p>ตารางที่ Global Tax Free เผยแพร่ ตารางที่อยู่เบื้องหลังใบเสร็จส่วนใหญ่ในเกาหลี ไม่ใช่ 10% — ไม่เคยเป็น 10%</p>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr><th>ใบเสร็จ รวมภาษี (KRW)</th><th class="r">เงินคืน (KRW)</th><th class="r">% ของราคา</th><th class="r">VAT ภายใน (KRW)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>15,000 – 29,999</td><td class="r">1,000</td><td class="r">6.7% ที่ยอดขั้นต่ำ</td><td class="r">1,364</td></tr>
+            <tr><td>30,000 – 49,999</td><td class="r">2,000</td><td class="r">6.7%</td><td class="r">2,727</td></tr>
+            <tr><td>50,000 – 74,999</td><td class="r">3,000</td><td class="r">6.0%</td><td class="r">4,545</td></tr>
+            <tr><td>75,000 – 99,999</td><td class="r">5,000</td><td class="r">6.7%</td><td class="r">6,818</td></tr>
+            <tr><td>100,000 – 124,999</td><td class="r">7,000</td><td class="r">7.0%</td><td class="r">9,091</td></tr>
+            <tr><td>200,000 – 224,999</td><td class="r">12,000</td><td class="r">6.0%</td><td class="r">18,182</td></tr>
+            <tr><td>300,000 – 324,999</td><td class="r">19,000</td><td class="r">6.3%</td><td class="r">27,273</td></tr>
+            <tr><td>500,000 – 549,999</td><td class="r">35,000</td><td class="r">7.0%</td><td class="r">45,455</td></tr>
+            <tr><td>1,000,000 – 1,099,999</td><td class="r">75,000</td><td class="r">7.5%</td><td class="r">90,909</td></tr>
+            <tr><td>2,000,000 – 2,099,999</td><td class="r">150,000</td><td class="r">7.5%</td><td class="r">181,818</td></tr>
+            <tr><td>5,000,000 – 5,099,999</td><td class="r">390,000</td><td class="r">7.8%</td><td class="r">454,545</td></tr>
+            <tr><td>6,000,000 ขึ้นไป</td><td class="r">90% ของ VAT</td><td class="r">≈8.2%</td><td class="r">ราคา ÷ 11</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tnote">ตารางนี้เป็นขั้นบันได ไม่ใช่เส้นโค้ง: ที่ KRW 29,999 ได้ KRW 1,000 ที่ KRW 30,000 ได้ KRW 2,000 ช่วงระหว่างแถวต่าง ๆ อยู่ในเครื่องคำนวณ Global Blue, CubeRefund, Easy Tax Refund และ NICE มีตารางของตัวเองและจ่ายต่างกันได้ตั้งแต่ไม่กี่ร้อยถึงสองสามพันวอนจากใบเสร็จเดียวกัน</p>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>กฎปี 2026 ที่ทำให้คำตอบเปลี่ยน</h2>
+        <p>คู่มือออนไลน์ส่วนใหญ่ยังอธิบายระบบก่อนปี 2024: ขั้นต่ำ KRW 30,000, KRW 500,000 ต่อการซื้อ นี่คือสิ่งที่มีผลอยู่ตอนนี้</p>
+      </div>
+      <div class="rules">
+        <div class="rule"><div class="rule-n">01</div><div><h4>ขั้นต่ำคือ KRW 15,000</h4><p>ต่อใบเสร็จรวมภาษี ตั้งแต่ 1 มกราคม 2024 — ไม่ใช่ KRW 30,000 ใบเสร็จสองใบจากร้านต่างกันไม่เคยถูกนำมารวมกัน และใบเสร็จ KRW 14,000 สองใบไม่ได้อะไรเลย</p></div></div>
+        <div class="rule"><div class="rule-n">02</div><div><h4>คืนทันที: ต่ำกว่า KRW 1 ล้านต่อใบ, KRW 5 ล้านต่อทริป</h4><p>เพดานทั้งสองเพิ่มเป็นสองเท่าเมื่อ 1 มกราคม 2024 ยอด KRW 1,000,000 พอดีไม่เข้าเกณฑ์ที่แคชเชียร์ เพราะกฎเขียนว่า "ต่ำกว่า" ไม่ใช่ "ไม่เกิน"</p></div></div>
+        <div class="rule"><div class="rule-n">03</div><div><h4>แคชเชียร์เรียกคืนได้เช่นกัน</h4><p>การคืนทันทีก็ยังต้องยืนยันการส่งออกตอนออกเดินทาง ข้ามขั้นตอนศุลกากรแล้ว ผู้ให้บริการเรียกเก็บส่วนลดคืนจากบัตรคุณภายหลังได้</p></div></div>
+        <div class="rule"><div class="rule-n">04</div><div><h4>สามเดือน ยังปิดผนึก</h4><p>สินค้าต้องออกจากเกาหลีภายในสามเดือนนับจากซื้อและยังไม่ถูกใช้ ทิ้งอะไรไว้ การซื้อครั้งหลังจะเสียสิทธิ์คืนทันทีจนกว่าจะแก้เสร็จ</p></div></div>
+        <div class="rule"><div class="rule-n">05</div><div><h4>ไม่ใช่ 10% — แต่ 6 ถึง 8%</h4><p>VAT ในราคาเกาหลีคือ 1/11 หรือ 9.09% ผู้ให้บริการเก็บ 15–34% ของส่วนนั้นเป็นค่าดำเนินการที่ได้รับอนุมัติ สิ่งที่ถึงมือคุณคือประมาณ 6–8% ของราคา</p></div></div>
+        <div class="rule"><div class="rule-n">06</div><div><h4>การคืนภาษีศัลยกรรมความงามสิ้นสุดแล้ว</h4><p>การคืน VAT สำหรับหัตถการความงามและผิวหนังสิ้นสุดเมื่อสิ้นวัน 31 ธันวาคม 2025 บริการที่ให้ในปี 2026 ขอคืนไม่ได้ ร่างกฎหมายสองฉบับที่เสนอให้นำกลับมายังอยู่ในคณะกรรมาธิการเมื่อพฤศจิกายน 2026 ยังไม่เป็นกฎหมาย</p></div></div>
+        <div class="rule"><div class="rule-n">07</div><div><h4>ผู้โดยสารเรือสำราญเข้าร่วมเมื่อเมษายน 2026</h4><p>ตั้งแต่ 6 เมษายน 2026 ผู้โดยสารเรือสำราญใช้การคืนทันทีและการคืนในเมืองได้ด้วย ระบบเคยผูกกับข้อมูลตรวจคนเข้าเมืองที่การขึ้นฝั่งเรือสำราญไม่ได้สร้างขึ้น กลุ่มนี้จึงถูกทิ้งไว้จนศุลกากรเชื่อมรายชื่อผู้โดยสาร</p></div></div>
+        <div class="rule"><div class="rule-n">08</div><div><h4>คืนในเมืองคือการค้ำประกันบนบัตร</h4><p>เงินสดสูงสุด KRW 6,000,000 ต่อใบเสร็จ เทียบกับเงินค้ำบนบัตรเครดิตประมาณ 110% หากไม่ยืนยันกับศุลกากรตอนออกเดินทาง เงินค้ำจะถูกเรียกเก็บ</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>คำถามที่นักท่องเที่ยวถามที่แคชเชียร์</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>การคืนภาษีคือ 10% ของเงินที่จ่ายจริงหรือ?</summary>
+          <p>ไม่ใช่ ราคาในเกาหลีรวม VAT ภาษีในใบเสร็จ KRW 100,000 จึงเป็น KRW 9,091 (ราคา ÷ 11) ไม่ใช่ KRW 10,000 ผู้ให้บริการคืนภาษีเก็บค่าดำเนินการที่อนุมัติประมาณ 15–34% ของส่วนนั้น ตามตาราง Global Tax Free ใบเสร็จส่วนใหญ่ได้คืน 6–8% ของราคา: KRW 7,000 จาก KRW 100,000, KRW 35,000 จาก KRW 500,000, KRW 75,000 จาก KRW 1,000,000 มีแต่ใบเสร็จตั้งแต่ KRW 6,000,000 ขึ้นไปที่ถึง 90% ของ VAT</p>
+        </details>
+        <details>
+          <summary>ใช้รูปหนังสือเดินทางแทนเล่มจริงได้ไหม?</summary>
+          <p>ไม่ได้ สำหรับการคืนทันที ร้านต้องยืนยันหนังสือเดินทางเมื่อขายในราคาที่หักภาษี และประกาศภาษาอังกฤษของ Olive Young ขอเล่มจริง — รูป สำเนา หรือบัตรประชาชนในมือถือใช้ไม่ได้ ให้จ่ายเต็มราคาและรับใบปลอดภาษีแทน แต่ควรพกเล่มจริงไว้อยู่ดี: ตู้ที่สนามบินอ่านเล่มจริง และศุลกากรขอดูพร้อมสินค้าได้</p>
+        </details>
+        <details>
+          <summary>ถ้าใบเสร็จใบหนึ่งตั้งแต่ KRW 1,000,000 ขึ้นไปจะเกิดอะไร?</summary>
+          <p>คุณเสียสิทธิ์คืนทันที ไม่ใช่เสียเงินคืน ช่องทางแคชเชียร์ครอบคลุมเฉพาะรายการเดียวที่ต่ำกว่า KRW 1,000,000 จ่ายราคาเต็ม รับใบขอคืน และขอที่สนามบิน ซึ่งไม่มีเพดานบน บางครั้งได้มากกว่าด้วย: ตามตาราง KRW 999,999 ได้คืน KRW 68,000 ขณะที่ KRW 1,000,000 ได้ KRW 75,000</p>
+        </details>
+        <details>
+          <summary>ได้รับเงินคืนที่แคชเชียร์แล้ว ยังต้องพบศุลกากรไหม?</summary>
+          <p>การส่งออกยังต้องได้รับการยืนยัน ร้านส่งข้อมูลการซื้อของคุณทางอิเล็กทรอนิกส์ นักท่องเที่ยวส่วนใหญ่จึงเดินผ่านไปได้เลย แต่ศุลกากรเลือกตรวจคุณและขอหนังสือเดินทางกับสินค้าที่ยังไม่ใช้ได้ เก็บสินค้าให้ปิดผนึกและถ้าเป็นไปได้ใส่ไว้ในกระเป๋าถือขึ้นเครื่อง หากการส่งออกไม่เคยได้รับการยืนยัน เงินคืนอาจถูกเรียกคืนจากบัตร</p>
+        </details>
+        <details>
+          <summary>สินค้าปลอดภาษีถูกกว่าการขอคืนภาษีไหม?</summary>
+          <p>เทียบราคาสุดท้าย ไม่ใช่เทียบป้าย ราคาปลอดภาษีไม่รวม VAT และภาษีศุลกากร จึงไม่มีอะไรถูกคืนภายหลังและไม่มีขั้นต่ำ KRW 15,000 — แต่คำสั่งซื้อในเมืองและออนไลน์ต้องรับที่สนามบินหลังด่านตรวจคนเข้าเมือง ร้านในประเทศที่มีการคืน 6–8% ยังชนะได้ในช่วงลดราคา และคุณได้ของกลับบ้านทันทีพร้อมโอกาสคืนสินค้า</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ad unit slot, hidden until AdSense approval. Paste the ad unit here and uncomment.
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-bottom">AdSense slot — below the calculator result (responsive, 1 unit)</div>
+  </div>
+  -->
+
+  <section id="before-you-go">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>ก่อนช้อปปิ้ง</h2>
+        <p>สามสิ่งที่กำหนดว่าคุณเก็บเงินคืนนี้ได้จริงเท่าไร แต่ละอย่างซื้อตรงจากผู้ให้บริการ เว็บนี้ไม่ได้ขายหรือจองให้</p>
+      </div>
+      <div class="cta-strip">
+        <div class="cta-row">
+          <span><span class="cta-title">Olive Young — สาขาที่คืนเงินทันที</span><div class="cta-sub">ภาษีถูกหักที่แคชเชียร์ตั้งแต่ KRW 15,000 ถือหนังสือเดินทางไปด้วย ไม่ใช่ทุกสาขาที่เข้าร่วม</div></span>
+        </div>
+        <div class="cta-row">
+          <span><span class="cta-title">eSIM พร้อมข้อมูลสำหรับสนามบิน</span><div class="cta-sub">เคาน์เตอร์คืนภาษีอยู่หลังด่านและคิวเคลื่อนตลอด มือถือที่ใช้งานได้ช่วยให้เปิดแอปของตู้และใบขอคืนได้</div></span>
+        </div>
+        <div class="cta-row">
+          <span><span class="cta-title">ตั๋ว AREX ไปสนามบินอินชอน</span><div class="cta-sub">เผื่อเวลาในวันเดินทางกลับ: เคาน์เตอร์ศุลกากรอยู่ก่อนเช็คอิน และคิวนั้นคือคิวที่ทำให้เสียเงินคืน</div></span>
+        </div>
+      </div>
+      <p class="assume" style="margin-top:16px">ตอนต่อไปในชุดนี้: <a href="transit-card-picker.html">ตัวช่วยเลือกบัตรโดยสารเกาหลี</a> — T-money, Climate Card, WOWPASS และ NAMANE ในปี 2026</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>วิธีคำนวณ</h2>
+      </div>
+      <div style="max-width:74ch">
+        <p>แต่ละใบเสร็จคิดด้วยตารางคืนภาษีที่ Global Tax Free เผยแพร่ (สิงหาคม 2026) — ผู้ให้บริการที่อยู่เบื้องหลังใบเสร็จปลอดภาษีจำนวนมากในเกาหลี — โดยใบเสร็จตั้งแต่ KRW 6,000,000 ขึ้นไปจ่าย 90% ของ VAT ปัดลงเป็นหลักพันวอน ผู้ให้บริการรายอื่นจ่ายต่างออกไปเล็กน้อย จึงควรถือว่าตัวเลขนี้เป็นประมาณการที่คลาดเคลื่อนไม่กี่พันวอน ร้านอาจหักค่าดำเนินการที่อนุมัติออกจากยอด ซึ่งตารางได้สะท้อนไว้แล้ว</p>
+        <p>เครื่องคำนวณถือว่าใบเสร็จที่คุณระบุคือการซื้อตั้งแต่เข้าประเทศเกาหลี และนับรวมกับเพดาน KRW 5,000,000 สำหรับการคืนทันที ช่อง "ยอดช้อปปิ้งทั้งทริป" ถูกอ่านเป็นกรณีเลวร้ายที่สุด: ทุกอย่างที่คุณซื้ออาจใช้การคืนทันทีไปแล้ว ซึ่งสำคัญเมื่อทริปเกิน KRW 5,000,000 พ้นเส้นนั้น เครื่องคำนวณจะย้ายใบเสร็จส่วนเกินไปทางสนามบิน ซึ่งไม่มีเพดาน</p>
+        <p>ร้านปลอดภาษีไม่ใช่การคืนภาษีเลย: ราคาไม่รวม VAT และภาษีศุลกากรอยู่แล้ว ยอดคืนจึงเป็นศูนย์และส่วนที่ประหยัดอยู่ในป้ายราคา การเทียบกับราคาในประเทศในผลลัพธ์เป็นเฉพาะ VAT — สินค้านำเข้ายังไม่ต้องเสียภาษีศุลกากรซึ่งขึ้นกับชนิดสินค้า</p>
+        <p>ตัวเลขดอลลาร์ใช้ KRW 1,340 ต่อ US$1 อัตราอ้างอิงของธนาคารแห่งเกาหลีเมื่อ 28 พฤศจิกายน 2026 อัตราธนาคารของคุณจะต่างออกไป และเงินคืนที่จ่ายสดที่สนามบินเป็นวอน (T1 จ่ายดอลลาร์และเยนด้วย)</p>
+        <p class="sources">แหล่งข้อมูลที่ตรวจเมื่อ 29 พฤศจิกายน 2026:
+          <ul>
+            <li>「ข้อกำหนดพิเศษว่าด้วยภาษีมูลค่าเพิ่มและภาษีบริโภคเฉพาะสำหรับนักท่องเที่ยวต่างชาติ」 มีผล 2 มกราคม 2026 — มาตรา 6, 8, 9 และ 10-2 พร้อมกฎกระทรวง มาตรา 2</li>
+            <li>องค์การการท่องเที่ยวเกาหลี คู่มือคืนภาษี VisitKorea (อัปเดต 20 ตุลาคม 2025)</li>
+            <li>บริษัทท่าอากาศยานนานาชาติอินชอน ขั้นตอนคืนภาษีในประเทศและเวลาเคาน์เตอร์, airport.kr</li>
+            <li>ตารางอัตราคืนภาษี Global Tax Free (คู่มือร้านค้าและหนังสือ IR, 2026); ตารางที่ CubeRefund เผยแพร่เพื่อเทียบ</li>
+            <li>แถลงของกระทรวงกิจการทหารผ่านศึก / ศุลกากรเกาหลี 3 เมษายน 2026 — ผู้โดยสารเรือสำราญและช่องทางคืนภาษี</li>
+            <li>ร่างกฎหมายรัฐสภา 2218234 (10 เมษายน 2026) และ 2220579 (13 สิงหาคม 2026) เรื่องการคืน VAT สำหรับหัตถการความงาม — ทั้งสองยังอยู่ในคณะกรรมาธิการ</li>
+          </ul>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Korea Trip Kit เป็นไกด์อิสระที่อธิบายด้านปฏิบัติของการมาเที่ยวเกาหลี — บัตรโดยสาร การคืนภาษี แอป และกฎที่ทำให้นักท่องเที่ยวพลาดได้ง่าย ค่าโดยสาร ค่าธรรมเนียม และพฤติกรรมของแอปอาจเปลี่ยนโดยไม่แจ้งล่วงหน้า ควรตรวจหน้าของผู้ให้บริการในวันที่คุณเดินทาง ลิงก์ขาออกบางลิงก์เป็นลิงก์พันธมิตร ซึ่งอาจทำให้เว็บไซต์นี้ได้รับค่าคอมมิชชันโดยที่คุณไม่ต้องจ่ายเพิ่ม</p>
+    <div class="foot-nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="transit-card-picker.html">บัตรโดยสาร</a>
+      <a href="tax-refund-calculator.html">คืนภาษี</a>
+      <a href="essential-apps-korea.html">แอป</a>
+      <a href="about.html">เกี่ยวกับ</a>
+      <a href="contact.html">ติดต่อ</a>
+      <a href="privacy.html">ความเป็นส่วนตัว</a>
+    </div>
+    <p style="margin-top:10px">Korea Trip Kit · อัปเดต 29 พฤศจิกายน 2026</p>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="sticky" role="button" tabindex="0" aria-label="ดูผลลัพธ์ทั้งหมด">
+  <span class="left"><span class="k" id="sticky-k">เงินคืนประมาณ</span><span class="v" id="sticky-name">—</span></span>
+  <span class="right"><span class="sum" id="sticky-total">—</span><span class="chev">↓</span></span>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "เครื่องคำนวณการคืนภาษีเกาหลี 2026",
+      "url": "https://koreatripkit.github.io/th/tax-refund-calculator.html",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "th",
+      "browserRequirements": "ต้องใช้ JavaScript",
+      "description": "เครื่องมือประมาณการเงินคืน VAT จากใบเสร็จช้อปปิ้งในเกาหลี อัตราคืนจริง และการซื้อนั้นขอคืนที่แคชเชียร์ ที่สนามบิน หรือเป็นสินค้าปลอดภาษี",
+      "dateModified": "2026-11-29",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "ยอดเงินคืนเป็น KRW และ USD สำหรับใบเสร็จที่กำหนด",
+        "อัตราคืนจริงเทียบกับ VAT 9.09% ที่อยู่ในราคา",
+        "สรุปว่าคืนทันทีหรือคืนที่สนามบิน พร้อมเพดานที่เพิ่มเป็นสองเท่าในปี 2024",
+        "ข้อควรระวังเรื่องหนังสือเดินทาง สามเดือน และการเช็คอินที่ทำให้เสียเงินคืน",
+        "จุดและวิธีขอคืนที่สนามบินอินชอน T1 และ T2"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "การคืนภาษีคือ 10% ของเงินที่จ่ายจริงหรือ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ใช่ ราคาในเกาหลีรวม VAT ภาษีในใบเสร็จ KRW 100,000 จึงเป็น KRW 9,091 (ราคา ÷ 11) ไม่ใช่ KRW 10,000 ผู้ให้บริการคืนภาษีเก็บค่าดำเนินการที่อนุมัติประมาณ 15–34% ของส่วนนั้น ตามตาราง Global Tax Free ใบเสร็จส่วนใหญ่ได้คืน 6–8% ของราคา: KRW 7,000 จาก KRW 100,000, KRW 35,000 จาก KRW 500,000, KRW 75,000 จาก KRW 1,000,000 มีแต่ใบเสร็จตั้งแต่ KRW 6,000,000 ขึ้นไปที่ถึง 90% ของ VAT"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ใช้รูปหนังสือเดินทางแทนเล่มจริงได้ไหม?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ได้ สำหรับการคืนทันที ร้านต้องยืนยันหนังสือเดินทางเมื่อขายในราคาที่หักภาษี และประกาศภาษาอังกฤษของ Olive Young ขอเล่มจริง — รูป สำเนา หรือบัตรประชาชนในมือถือใช้ไม่ได้ ให้จ่ายเต็มราคาและรับใบปลอดภาษีแทน แต่ควรพกเล่มจริงไว้อยู่ดี: ตู้ที่สนามบินอ่านเล่มจริง และศุลกากรขอดูพร้อมสินค้าได้"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ถ้าใบเสร็จใบหนึ่งตั้งแต่ KRW 1,000,000 ขึ้นไปจะเกิดอะไร?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "คุณเสียสิทธิ์คืนทันที ไม่ใช่เสียเงินคืน ช่องทางแคชเชียร์ครอบคลุมเฉพาะรายการเดียวที่ต่ำกว่า KRW 1,000,000 จ่ายราคาเต็ม รับใบขอคืน และขอที่สนามบิน ซึ่งไม่มีเพดานบน บางครั้งได้มากกว่าด้วย: ตามตาราง KRW 999,999 ได้คืน KRW 68,000 ขณะที่ KRW 1,000,000 ได้ KRW 75,000"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ได้รับเงินคืนที่แคชเชียร์แล้ว ยังต้องพบศุลกากรไหม?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "การส่งออกยังต้องได้รับการยืนยัน ร้านส่งข้อมูลการซื้อของคุณทางอิเล็กทรอนิกส์ นักท่องเที่ยวส่วนใหญ่จึงเดินผ่านไปได้เลย แต่ศุลกากรเลือกตรวจคุณและขอหนังสือเดินทางกับสินค้าที่ยังไม่ใช้ได้ เก็บสินค้าให้ปิดผนึกและถ้าเป็นไปได้ใส่ไว้ในกระเป๋าถือขึ้นเครื่อง หากการส่งออกไม่เคยได้รับการยืนยัน เงินคืนอาจถูกเรียกคืนจากบัตร"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "สินค้าปลอดภาษีถูกกว่าการขอคืนภาษีไหม?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "เทียบราคาสุดท้าย ไม่ใช่เทียบป้าย ราคาปลอดภาษีไม่รวม VAT และภาษีศุลกากร จึงไม่มีอะไรถูกคืนภายหลังและไม่มีขั้นต่ำ KRW 15,000 — แต่คำสั่งซื้อในเมืองและออนไลน์ต้องรับที่สนามบินหลังด่านตรวจคนเข้าเมือง ร้านในประเทศที่มีการคืน 6–8% ยังชนะได้ในช่วงลดราคา และคุณได้ของกลับบ้านทันทีพร้อมโอกาสคืนสินค้า"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var CFG = {
+    min: 15000,
+    instantMax: 1000000,      /* a single receipt must be under this */
+    tripCap: 5000000,         /* total immediate refunds since entry */
+    downtownMax: 6000000,
+    fx: 1340
+  };
+
+  /* Global Tax Free published table: [band start, refund] */
+  var BANDS = [
+    [15000,1000],[30000,2000],[50000,3000],[75000,5000],[100000,7000],
+    [125000,8000],[150000,9000],[175000,10000],[200000,12000],[225000,13000],
+    [250000,15000],[275000,17000],[300000,19000],[325000,21000],[350000,23000],
+    [375000,25000],[400000,27000],[425000,28000],[450000,30000],[475000,32000],
+    [500000,35000],[550000,37000],[600000,41000],[650000,45000],[700000,50000],
+    [750000,53000],[800000,57000],[850000,60000],[900000,65000],[950000,68000],
+    [1000000,75000],[1100000,80000],[1200000,90000],[1300000,95000],[1400000,105000],
+    [1500000,110000],[1600000,115000],[1700000,127000],[1800000,135000],[1900000,140000],
+    [2000000,150000],[2100000,155000],[2200000,160000],[2300000,170000],[2400000,177000],
+    [2500000,185000],[2600000,190000],[2700000,200000],[2800000,210000],[2900000,215000],
+    [3000000,225000],[3100000,230000],[3200000,235000],[3300000,240000],[3400000,250000],
+    [3500000,260000],[3600000,270000],[3700000,280000],[3800000,285000],[3900000,290000],
+    [4000000,300000],[4100000,310000],[4200000,315000],[4300000,320000],[4400000,333000],
+    [4500000,340000],[4600000,350000],[4700000,360000],[4800000,370000],[4900000,380000],
+    [5000000,390000],[5100000,400000],[5200000,410000],[5300000,420000],[5400000,430000],
+    [5500000,440000],[5600000,450000],[5700000,460000],[5800000,470000],[5900000,480000]
+  ];
+
+  var won = new Intl.NumberFormat("en-US");
+  function krw(n){ return "KRW " + won.format(Math.round(n)); }
+  function usd(n){
+    var d = n / CFG.fx;
+    return "≈ $" + (d >= 100 ? Math.round(d).toLocaleString("en-US") : d.toFixed(1));
+  }
+  function pct(n){ return (Math.round(n * 10) / 10).toFixed(1).replace(".0","") + "%"; }
+
+  function refundFor(a){
+    if (!(a >= CFG.min)) return 0;
+    if (a >= 6000000) return Math.floor(a * 9 / 110 / 1000) * 1000;
+    var out = 0;
+    for (var i = 0; i < BANDS.length; i++){
+      if (a >= BANDS[i][0]) out = BANDS[i][1];
+      else break;
+    }
+    return out;
+  }
+
+  function nextBand(a){
+    for (var i = 0; i < BANDS.length; i++){
+      if (BANDS[i][0] > a) return { at: BANDS[i][0], refund: BANDS[i][1] };
+    }
+    return null;
+  }
+
+  /* ---------- read form ---------- */
+  function readForm(){
+    var f = document.getElementById("form");
+    function val(name){
+      var el = f.querySelector('input[name="' + name + '"]:checked');
+      return el ? el.value : null;
+    }
+    var rawCustom = document.getElementById("amount-custom").value.trim();
+    var custom = parseInt(rawCustom, 10);
+    var amount = (rawCustom !== "" && !isNaN(custom)) ? custom : (parseInt(val("amount"), 10) || 150000);
+    var trip = parseInt(document.getElementById("trip-total").value, 10);
+    return {
+      amount: amount,
+      store: val("store") || "brand",
+      count: parseInt(val("count"), 10) || 1,
+      passport: val("passport") || "physical",
+      trip: (!isNaN(trip) && trip > 0) ? trip : 0
+    };
+  }
+
+  /* ---------- model ---------- */
+  function buildModel(s){
+    var a = s.amount, n = s.count;
+    var gross = a * n;
+    var trip = s.trip || gross;
+    var other = Math.max(0, trip - gross);
+    var refundPer = s.store === "dutyfree" ? 0 : refundFor(a);
+    var tableRefund = refundFor(a);
+    var vatPer = a / 11;
+
+    var instantCapable = s.store === "brand";
+    var headroom = Math.max(0, CFG.tripCap - other);
+    var instantCount = 0;
+
+    if (instantCapable && s.passport === "physical" && a < CFG.instantMax && a >= CFG.min){
+      instantCount = Math.min(n, Math.floor(headroom / a));
+    }
+    var airportCount = s.store === "dutyfree" ? 0 : n - instantCount;
+
+    var instantRefund = instantCount * refundPer;
+    var airportRefund = airportCount * refundPer;
+    var totalRefund = instantRefund + airportRefund;
+    var rate = gross > 0 ? totalRefund / gross * 100 : 0;
+
+    return {
+      s: s, a: a, n: n, gross: gross, trip: trip, other: other,
+      refundPer: refundPer, tableRefund: tableRefund, vatPer: vatPer,
+      instantCount: instantCount, airportCount: airportCount,
+      instantRefund: instantRefund, airportRefund: airportRefund,
+      totalRefund: totalRefund, rate: rate,
+      headroom: headroom, capHit: (s.store !== "dutyfree" && (a * n) > CFG.tripCap) || trip > CFG.tripCap
+    };
+  }
+
+  /* ---------- headline + verdict ---------- */
+  function verdict(m){
+    var s = m.s;
+
+    if (s.store === "dutyfree"){
+      return {
+        title: "ไม่มีการคืน — ราคาปลอดภาษีอยู่แล้ว",
+        why: "ราคาสินค้าปลอดภาษีหัก VAT และภาษีศุลกากรออกก่อนคุณเห็น จึงไม่มีอะไรให้ขอคืนที่สนามบิน สิ่งที่คุณประหยัดอยู่ในป้ายราคา ไม่ได้อยู่ในคิวขอคืนภาษี",
+        big: m.gross * 0.1,
+        label: "VAT ที่หักจากราคาแล้ว",
+        routeName: "ปลอดภาษี — รับสินค้าที่สนามบิน",
+        routeNote: "ไม่มีขั้นตอนใดผ่านตู้ขอคืนภาษี คำสั่งซื้อปลอดภาษีรับที่เคาน์เตอร์หลังด่านตรวจคนเข้าเมือง พร้อมหนังสือเดินทางและบอร์ดดิ้งพาส"
+      };
+    }
+
+    if (m.a < CFG.min){
+      var need = CFG.min - m.a;
+      return {
+        title: "ใบเสร็จเล็กขนาดนี้ไม่มีอะไรให้คืน",
+        why: "ใบเสร็จต้องถึง KRW 15,000 รวมภาษี จึงจะมีการคืนภาษี ใบนี้ยังขาดอีก KRW " + won.format(need) + " — เพิ่มสินค้าอีกชิ้น หรือรวมทั้งตะกร้าไว้ในใบเสร็จเดียว",
+        big: 0, label: "เงินสดที่ได้คืน",
+        routeName: "ไม่มีรายการที่เข้าเกณฑ์",
+        routeNote: "รวมใบเสร็จย้อนหลังไม่ได้ และใบเสร็จ KRW 14,000 สองใบไม่ได้อะไรเลย"
+      };
+    }
+
+    if (m.instantCount === m.n){
+      return {
+        title: krw(m.totalRefund) + " หักที่แคชเชียร์",
+        why: "คุณจ่ายราคาที่หักภาษีแล้วและไม่ต้องขออะไรที่สนามบิน — แต่เก็บสินค้าไว้ในสภาพปิดผนึก เพราะศุลกากรยังขอดูตอนออกเดินทางได้",
+        big: m.totalRefund, label: "หักจากราคา",
+        routeName: "คืนภาษีทันทีที่แคชเชียร์",
+        routeNote: "ยื่นหนังสือเดินทางก่อนรูดบัตร หนึ่งใบเสร็จต่อหนึ่งรายการ ลด KRW " + won.format(m.totalRefund) + " จาก " + krw(m.gross) + ""
+      };
+    }
+
+    if (m.instantCount > 0){
+      return {
+        title: krw(m.instantRefund) + " ที่แคชเชียร์, " + krw(m.airportRefund) + " ที่สนามบิน",
+        why: "ส่วนหนึ่งของการซื้อนี้เข้าเกณฑ์คืนทันที อีกส่วนไม่ — ใบเสร็จเล็กหักที่แคชเชียร์ ส่วนที่เหลือต้องมีใบขอคืนและแวะที่อินชอน",
+        big: m.totalRefund, label: "ได้คืนรวม",
+        routeName: "แบ่งครึ่ง: " + m.instantCount + " ใบเสร็จที่แคชเชียร์, " + m.airportCount + " ที่สนามบิน",
+        routeNote: "ส่วนที่สนามบินไม่มีเพดานบน จึงไม่เสียอะไร — แค่ได้ช้ากว่า"
+      };
+    }
+
+    return {
+      title: krw(m.totalRefund) + " ได้คืนที่สนามบิน",
+      why: (m.s.passport === "photo"
+        ? "ถ้าไม่มีหนังสือเดินทางเล่มจริง ร้านหักภาษีให้ไม่ได้ คุณจึงต้องจ่ายเต็มและไปขอที่อินชอน — แต่ตู้ที่สนามบินก็อ่านเล่มจริงเช่นกัน การซื้อนี้จะได้คืนก็ต่อเมื่อหนังสือเดินทางไปกับคุณ"
+        : "การซื้อนี้อยู่นอกช่องทางคืนทันที คุณจึงจ่ายเต็มราคา รับใบขอคืน แล้วไปขอหลังด่านตรวจคนเข้าเมือง"),
+      big: m.totalRefund, label: "ที่สนามบิน",
+      routeName: "คืนภาษีที่สนามบิน — อินชอน หลังด่านตรวจคนเข้าเมือง",
+      routeNote: "KRW " + won.format(m.totalRefund) + " จาก " + krw(m.gross) + " ไม่หักเพิ่มหากการส่งออกได้รับการยืนยัน"
+    };
+  }
+
+  /* ---------- checklist ---------- */
+  function checklist(m){
+    var s = m.s, steps = [];
+
+    if (s.store === "dutyfree"){
+      steps = [
+        "ซื้อด้วยหนังสือเดินทางเล่มจริงและเที่ยวบินขาออกที่ยืนยันแล้ว คำสั่งซื้อปลอดภาษีในเมืองและออนไลน์ขายให้ไม่ได้หากไม่มีสองอย่างนี้",
+        "รับสินค้าแบรนด์เกาหลีที่เคาน์เตอร์ได้หากแบรนด์อนุญาต แบรนด์นำเข้าและคำสั่งซื้อออนไลน์จะรอคุณที่สนามบิน",
+        "ตอนออกเดินทาง รับสินค้าหลังด่านตรวจคนเข้าเมืองด้วยหนังสือเดินทาง บอร์ดดิ้งพาส และใบสั่งซื้อ ชิลลาขอให้มาถึงก่อนเที่ยวบิน 1–2 ชั่วโมง",
+        "อย่าคาดใบขอคืนภาษี: ใบเสร็จนี้ไม่ผ่านตู้ขอคืนภาษี และขอซ้ำที่เคาน์เตอร์ไม่ได้",
+        "ตรวจสิทธิปลอดภาษีของประเทศปลายทางก่อนซื้อ — เพดานนั้น ไม่ใช่ของเกาหลี เป็นตัวกำหนดว่าคุณจ่ายเท่าไรเมื่อถึง"
+      ];
+      return steps;
+    }
+
+    if (m.instantCount > 0){
+      steps.push("ยื่น <b>หนังสือเดินทางเล่มจริง</b> ก่อนจ่ายเงิน และพูดว่า \"tax refund\" พนักงานจะสแกนและภาษีถูกหักจากยอดรวมบนหน้าจอ");
+      steps.push("ให้แต่ละรายการอยู่ที่ KRW 15,000 ขึ้นไปและต่ำกว่า KRW 1,000,000 สินค้าจากร้านเดียวกันในวันเดียวกันรวมในใบเสร็จเดียวได้ — ถามก่อนรูดบัตร");
+      steps.push("ตรวจว่าใบเสร็จแสดงยอดคืน และเก็บไว้กับสินค้า ทั้งสองอย่างอาจถูกขอดูที่สนามบิน");
+    }
+
+    if (m.airportCount > 0){
+      steps.push("จ่ายราคาเต็มที่รวมภาษี และขอใบปลอดภาษีพร้อมใบเสร็จที่เคาน์เตอร์ — เดินออกไปโดยไม่มีใบแล้ว เงินคืนนั้นหายไป");
+      steps.push("เก็บสินค้าไว้ไม่ใช้และอยู่ในบรรจุภัณฑ์ สินค้าต้องออกจากเกาหลีภายในสามเดือนนับจากวันซื้อ");
+      steps.push("ที่อินชอน เช็คอินก่อนและบอกสายการบินว่ามีสินค้าขอคืนภาษีในกระเป๋าโหลด พวกเขาจะติดป้ายและคืนกระเป๋าให้ — อย่าให้กระเป๋าหายไปก่อนศุลกากรเห็น");
+      steps.push("ไปที่ตู้ศุลกากรในโถงผู้โดยสารขาออกชั้น 3 (T1 ใกล้เคาน์เตอร์เช็คอิน E, T2 ใกล้เคาน์เตอร์ F และ G) พร้อมหนังสือเดินทาง ใบขอคืน และสินค้าที่ยังไม่ใช้ หากตู้แจ้ง ให้ไปที่เคาน์เตอร์ศุลกากรข้าง ๆ แล้วกระเป๋าจะขึ้นสายพานสัมภาระขนาดใหญ่");
+      steps.push("หลังด่านตรวจคนเข้าเมือง รับเงินที่เคาน์เตอร์ขอคืนภาษี: T1 ใกล้ประตู 28 (07:00–22:00), T2 ตรงข้ามประตู 250 ข้างประตู 253 (07:00–21:30) ตู้ที่นั่นเปิด 24 ชั่วโมงและจ่ายเป็นวอน ดอลลาร์ หรือเยน");
+    }
+
+    if (m.instantCount > 0){
+      steps.push("ที่สนามบิน คุณเดินผ่านตู้ไปได้ — แต่ศุลกากรยังเลือกตรวจคุณก่อนขึ้นเครื่องได้ และส่วนลดจะถูกเรียกคืนหากการส่งออกไม่ได้รับการยืนยัน");
+    }
+
+    return steps;
+  }
+
+  /* ---------- pitfalls ---------- */
+  function pitfalls(m){
+    var s = m.s, list = [];
+    var add = function(cond, t, d){ if (cond) list.push({ t: t, d: d }); };
+
+    add(s.store !== "dutyfree" && s.passport === "photo",
+        "รูปหนังสือเดินทางใช้ไม่ได้",
+        "ร้านต้องเห็นเล่มจริงจึงจะขายในราคาที่หักภาษี และตู้ที่สนามบินก็อ่านเล่มจริง ถ้ามีแต่รูปในมือถือ คุณจ่ายเต็มและยังไม่มีทางขอคืน");
+
+    add(s.store !== "dutyfree" && m.a < CFG.min,
+        "ต่ำกว่า KRW 15,000 ไม่มีการคืนภาษี",
+        "ขั้นต่ำคิดต่อใบเสร็จรวมภาษี ใบเสร็จเล็กสองใบรวมย้อนหลังไม่ได้ — ขอใบเดียวตอนจ่ายเงิน");
+
+    add(s.store !== "dutyfree" && m.a >= CFG.instantMax,
+        "ใบเสร็จ KRW 1,000,000 เสียสิทธิ์คืนทันที",
+        "กฎเขียนว่า \"ต่ำกว่า KRW 1,000,000\" ดังนั้น KRW 1,000,000 พอดีไม่เข้าเกณฑ์ ให้ขอที่สนามบินแทน: ที่นั่นไม่มีเพดาน และตารางจ่าย KRW 75,000 เทียบกับ KRW 68,000 สำหรับ KRW 999,999");
+
+    add(m.instantCount > 0 && m.instantCount < m.n,
+        "เพดานทริป KRW 5,000,000",
+        "การคืนทันทีถูกนับตั้งแต่วันที่คุณเข้าประเทศเกาหลี พ้น KRW 5,000,000 ส่วนที่เหลือของทริปต้องไปทางสนามบิน ซึ่งไม่มีเพดาน");
+
+    add(m.instantCount === m.n && s.store === "brand" && m.a >= 900000,
+        "หน้าผาขั้นบันไดที่ KRW 1,000,000",
+        "ต่ำกว่าล้านนิดหน่อยคือจุดที่แย่ที่สุด: KRW 999,999 ได้คืน KRW 68,000 ขณะที่ KRW 1,000,000 ได้ KRW 75,000 หากสินค้าราคาใกล้จุดนั้น จ่ายเพิ่มอีกนิดแล้วไปขอที่สนามบินจะดีกว่า");
+
+    var nb = nextBand(m.a);
+    var bandGap = nb ? nb.at - m.a : 0;
+    var bandGain = nb ? nb.refund - m.tableRefund : 0;
+    if (s.store !== "dutyfree" && nb && bandGap <= 5000 && bandGain >= 1000){
+      list.push({ t: "เพิ่มอีก KRW " + won.format(bandGap) + " จะขึ้นไปอีกขั้น",
+        d: "ที่ KRW " + won.format(nb.at) + " ยอดคืนจะเพิ่มจาก KRW " + won.format(m.tableRefund) + " เป็น KRW " + won.format(nb.refund) + " หากคุณตั้งใจจะซื้อมากขนาดนั้นอยู่แล้ว ให้รวมในใบเสร็จนี้แทนการแยกใบที่สอง" });
+    }
+
+    add(s.store !== "dutyfree",
+        "ไม่ใช่ 10%",
+        "VAT ในราคาคือ 1/11 (9.09%) และผู้ให้บริการเก็บ 15–34% เป็นค่าดำเนินการ ใบเสร็จ " + krw(m.a) + " ของคุณมี VAT ประมาณ KRW " + won.format(Math.round(m.vatPer)) + " และคืนให้ KRW " + won.format(m.tableRefund) + "");
+
+    add(m.instantCount > 0,
+        "ยอดคืนที่แคชเชียร์ถูกเรียกคืนได้",
+        "หากการส่งออกไม่เคยได้รับการยืนยัน ผู้ให้บริการเรียกเก็บส่วนลดคืนจากบัตรคุณภายหลังได้ เก็บสินค้าให้ปิดผนึก และอย่าส่งสกินแคร์หรือเครื่องสำอางกลับบ้านจากเกาหลี");
+
+    add(s.store === "dutyfree",
+        "ปลอดภาษีไม่ใช่การคืนภาษี",
+        "ไม่มีขั้นต่ำ KRW 15,000 และไม่มีขั้นตอนที่ตู้ แต่สินค้าต้องรับหลังด่านตรวจคนเข้าเมือง — และยกเว้นข้อยกเว้นแบรนด์เกาหลี คำสั่งซื้อในเมืองจะยังไม่ถึงมือคุณจนถึงสนามบิน");
+
+    add(s.store === "standard",
+        "ไม่มีใบขอคืน ไม่มีเงินคืน",
+        "ใบปลอดภาษีต้องออกที่เคาน์เตอร์พร้อมหนังสือเดินทางก่อนคุณจ่าย กลับมาหลังจ่ายเงินหรือไปสาขาอื่นมักขอไม่ได้");
+
+    add(s.store !== "dutyfree",
+        "สามเดือน ยังปิดผนึก",
+        "สินค้าต้องออกจากเกาหลีภายในสามเดือนนับจากซื้อและต้องไม่ถูกใช้ การทิ้งอะไรไว้ยังทำให้การซื้อครั้งหลังเสียสิทธิ์คืนทันที");
+
+    add(true,
+        "ศัลยกรรมความงามไม่เข้าเกณฑ์แล้ว",
+        "การคืน VAT สำหรับการรักษาความงามและผิวหนังสิ้นสุดกับบริการที่ให้ถึง 31 ธันวาคม 2025 ในปี 2026 คลินิกออกใบรับรองการคืนภาษีไม่ได้ ไม่ว่านายหน้าจะว่าอย่างไร");
+
+    return list.slice(0, 6);
+  }
+
+  /* ---------- route comparison for this receipt ---------- */
+  function routeRows(m){
+    var s = m.s;
+    var instant = s.store === "dutyfree" ? "—" :
+      (m.instantCount > 0 ? krw(m.refundPer * m.instantCount) + (m.instantCount < m.n ? " (" + m.instantCount + " จาก " + m.n + ")" : "") :
+        "ไม่พร้อมใช้");
+    var airport = s.store === "dutyfree" ? "—" :
+      (m.airportCount > 0 ? krw(m.refundPer * m.airportCount) : "ไม่มีอะไรเหลือให้ขอ");
+    var duty = "ราคาปลอดภาษีอยู่แล้ว";
+
+    var instantNote = "ร้านปลอดภาษีไม่ใช้ช่องทางนี้";
+    if (s.store === "brand"){
+      if (m.a >= CFG.instantMax) instantNote = "ใบเสร็จต้องต่ำกว่า 1,000,000";
+      else if (s.passport === "photo") instantNote = "ต้องมีหนังสือเดินทางเล่มจริง";
+      else if (m.instantCount < m.n) instantNote = "ถึงเพดานทริปแล้ว";
+      else instantNote = "หนังสือเดินทางที่แคชเชียร์ สินค้าปิดผนึก";
+    } else if (s.store === "standard"){
+      instantNote = "ร้านนี้ให้ได้แค่ใบขอคืน";
+    }
+
+    var rows = [
+      ["ที่แคชเชียร์ (คืนทันที)", instant, instantNote],
+      ["ที่อินชอน (สนามบิน)", airport, s.store === "dutyfree" ? "ไม่มีอะไรให้คืน" : "เก็บใบขอคืน ตู้ในโถง ไม่มีเพดาน"],
+      ["ใช้ปลอดภาษีแทน", duty, s.store === "dutyfree" ? "ไม่มีขั้นตอนคืนภาษี รับหลังด่านตรวจคนเข้าเมือง" : "ไม่มีขั้นต่ำ 15,000 รับหลังด่านตรวจคนเข้าเมือง"]
+    ];
+    return rows;
+  }
+
+  /* ---------- render ---------- */
+  function render(){
+    var s = readForm();
+    var m = buildModel(s);
+    var v = verdict(m);
+
+    var rows = [
+      ["ยอดในใบเสร็จ รวมภาษี" + (m.n > 1 ? " × " + m.n : ""), krw(m.gross)],
+      ["VAT ในราคานั้น (÷ 11)", krw(m.vatPer * m.n)],
+      ["ตามตารางคืนภาษี หลังหักค่าดำเนินการ" + (m.n > 1 ? " × " + m.n : ""), krw(m.refundPer * (m.n - (s.store === "dutyfree" ? m.n : 0)))]
+    ];
+    if (s.store === "dutyfree") rows = [
+      ["ราคาปลอดภาษีที่จ่าย" + (m.n > 1 ? " × " + m.n : ""), krw(m.gross)],
+      ["VAT ที่หักออกแล้ว (≈ 10% ของราคานี้)", "−" + krw(m.gross * 0.1)],
+      ["เงินคืนที่ขอได้", krw(0)]
+    ];
+
+    var rowsHtml = rows.map(function(r){
+      return "<tr><td>" + r[0] + "</td><td class=\"r\">" + r[1] + "</td></tr>";
+    }).join("");
+
+    var steps = checklist(m).map(function(x){ return "<li>" + x + "</li>"; }).join("");
+    var pits = pitfalls(m).map(function(p){
+      return "<li><b>" + p.t + "</b> " + p.d + "</li>";
+    }).join("");
+
+    var routeHtml = routeRows(m).map(function(r){
+      return "<tr><td>" + r[0] + "<br><small style=\"color:#64748B\">" + r[2] + "</small></td><td class=\"r\">" + r[1] + "</td></tr>";
+    }).join("");
+
+    var tripNote = "";
+    if (s.store === "dutyfree"){
+      tripNote = "ปลอดภาษี · ไม่มีขั้นตอนคืนภาษี · รับที่สนามบินหลังด่านตรวจคนเข้าเมือง";
+    } else if (m.instantCount === 0){
+      tripNote = "ต่อใบ " + krw(m.refundPer) + " · " + m.n + " ใบเสร็จ" +
+        " · ช่องทางสนามบินไม่มีเพดานบน เพดานทริปจึงไม่ใช้";
+    } else if (m.other > 0){
+      tripNote = "ช้อปปิ้งทริปนี้ " + krw(m.trip) + " · ส่วนที่เหลือเหลือพื้นที่ " + krw(m.headroom) + " ในเพดานคืนทันที KRW 5,000,000 สำหรับใบเสร็จเหล่านี้";
+    } else {
+      tripNote = "ต่อใบ " + krw(m.refundPer) + " · " + m.n + " ใบเสร็จ · อยู่ในเพดานคืนทันที KRW 5,000,000 ทั้งหมด";
+    }
+
+    document.getElementById("result").innerHTML =
+      "<div class=\"pick\">" +
+        "<p class=\"eyebrow\">" + (s.store === "dutyfree" ? "ปลอดภาษี" : "เงินคืนของคุณ") + "</p>" +
+        "<h2>" + v.title + "</h2>" +
+        "<p class=\"why\">" + v.why + "</p>" +
+        "<div class=\"total\"><span class=\"krw\"><span class=\"u\">KRW</span>" + won.format(Math.round(v.big)) + "</span>" +
+          "<span class=\"usd\">" + usd(v.big) + " " + v.label + "</span></div>" +
+        "<div class=\"stats\">" +
+          "<div class=\"stat\"><span>ต่อใบ</span><b>" + krw(s.store === "dutyfree" ? m.gross * 0.1 / m.n : m.refundPer) + "</b></div>" +
+          "<div class=\"stat\"><span>" + (s.store === "dutyfree" ? "ของราคา" : "อัตรา") + "</span><b>" + (s.store === "dutyfree" ? "≈10%" : pct(m.rate)) + "</b></div>" +
+          "<div class=\"stat\"><span>จำนวนใบเสร็จ</span><b>" + m.n + "</b></div>" +
+        "</div>" +
+        "<p class=\"cashnote\">" + tripNote + "</p>" +
+        "<div class=\"backup\">" +
+          "<span class=\"lbl\">จุดขอรับเงินคืน</span>" +
+          "<div class=\"row\"><span class=\"nm\">" + v.routeName + "</span>" +
+            "<span class=\"pc\">" + krw(v.big) + "</span></div>" +
+          "<p class=\"bl\">" + v.routeNote + "</p>" +
+        "</div>" +
+      "</div>" +
+      "<div class=\"detail\">" +
+        "<h3>ตัวเลข</h3>" +
+        "<table><tbody>" + rowsHtml +
+          "<tr class=\"tr\"><td>เงินคืนประมาณ</td><td class=\"r\">" + krw(m.totalRefund) + "</td></tr></tbody></table>" +
+        "<h3>ขอที่ไหน &amp; อย่างไร</h3>" +
+        "<ol class=\"check\">" + steps + "</ol>" +
+        "<h3>ข้อควรระวังสำคัญ</h3>" +
+        "<ul class=\"pitfalls\">" + pits + "</ul>" +
+        "<h3>ใบเสร็จนี้ สามทาง</h3>" +
+        "<div class=\"tbl-scroll\"><table><thead><tr><th>ทาง</th><th class=\"r\">เงินคืน</th></tr></thead><tbody>" +
+          routeHtml + "</tbody></table></div>" +
+        "<p class=\"assume\">ตาราง Global Tax Free สิงหาคม 2026; ผู้ให้บริการรายอื่นต่างกันได้ถึงสองสามพันวอน " +
+          "ขีดจำกัด: ขั้นต่ำ KRW 15,000 ต่ำกว่า KRW 1,000,000 ต่อใบเสร็จ และ KRW 5,000,000 ต่อการเข้าประเทศสำหรับการคืนทันที " +
+          "ตัวเลขดอลลาร์ที่ " + won.format(CFG.fx) + " วอนต่อ US$1 ตรวจกฎเมื่อ 29 พฤศจิกายน 2026</p>" +
+      "</div>";
+
+    document.getElementById("sticky-name").textContent = v.routeName;
+    document.getElementById("sticky-k").textContent = s.store === "dutyfree" ? "VAT ที่หักจากราคา" : "เงินคืนประมาณ";
+    var st = document.getElementById("sticky-total");
+    st.textContent = s.store === "dutyfree" ? krw(m.gross * 0.1) : krw(m.totalRefund);
+    var big = document.querySelector("#result .total .krw");
+    [st, big].forEach(function(el){
+      if(!el) return;
+      el.classList.remove("flash");
+      void el.offsetWidth;
+      el.classList.add("flash");
+    });
+
+    document.querySelectorAll(".seg").forEach(function(el){
+      var input = el.querySelector("input");
+      el.classList.toggle("on", !!input && input.checked);
+    });
+  }
+
+  /* ---------- wire up ---------- */
+  var form = document.getElementById("form");
+  var customAmount = document.getElementById("amount-custom");
+  var tripTotal = document.getElementById("trip-total");
+
+  form.addEventListener("change", function(e){
+    if (e.target && e.target.name === "amount") customAmount.value = "";
+    render();
+  });
+  customAmount.addEventListener("input", function(){
+    if (customAmount.value !== ""){
+      var radios = form.querySelectorAll('input[name="amount"]');
+      for (var i = 0; i < radios.length; i++) radios[i].checked = false;
+    }
+    render();
+  });
+  tripTotal.addEventListener("input", render);
+
+  document.getElementById("reset").addEventListener("click", function(e){
+    e.preventDefault();
+    HTMLFormElement.prototype.reset.call(form);
+    customAmount.value = "";
+    tripTotal.value = "";
+    form.querySelector('input[name="amount"][value="150000"]').checked = true;
+    form.querySelector('input[name="store"][value="brand"]').checked = true;
+    form.querySelector('input[name="count"][value="1"]').checked = true;
+    form.querySelector('input[name="passport"][value="physical"]').checked = true;
+    render();
+  });
+
+  var sticky = document.getElementById("sticky");
+  function goToResult(){
+    document.getElementById("result-col").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  sticky.addEventListener("click", goToResult);
+  sticky.addEventListener("keydown", function(e){
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goToResult(); }
+  });
+
+  render();
+})();
+</script>
+
+<script>
+(function(){var d=document.getElementById("lang-dd");if(!d)return;var b=document.getElementById("lang-btn");function c(){d.classList.remove("open");b.setAttribute("aria-expanded","false");}b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});document.addEventListener("click",function(e){if(!d.contains(e.target))c();});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c();b.focus();}});})();
+</script>
+</body>
+</html>

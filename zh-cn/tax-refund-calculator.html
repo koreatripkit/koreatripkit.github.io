@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>韩国退税计算器 2026 — 现场退税与机场退税</title>
+<meta name="description" content="韩国的增值税实际会退回多少？输入一张收据，换算成韩元与美元，并判断能不能在结账柜台直接扣掉、还是得到仁川机场海关办理。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://koreatripkit.github.io/zh-cn/tax-refund-calculator.html">
+<link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/tax-refund-calculator.html">
+<link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/tax-refund-calculator.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/tax-refund-calculator.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/tax-refund-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/tax-refund-calculator.html">
+<link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/tax-refund-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/tax-refund-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="韩国退税计算器 2026 — 现场退税与机场退税">
+<meta property="og:description" content="一张收据换算真正退回的金额、实际退税率，以及在柜台退或在仁川机场退。">
+<meta property="og:url" content="https://koreatripkit.github.io/zh-cn/tax-refund-calculator.html">
+<meta property="og:site_name" content="Korea Trip Kit">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFFFFF'/%3E%3Cg transform='translate(16 16) scale(0.62)'%3E%3Cpath d='M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z' fill='%23DC2626'/%3E%3Cpath d='M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z' fill='%232563EB'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2879207392914466" crossorigin="anonymous"></script>
+<style>
+  :root{
+    --ink:#0F172A;
+    --body:#334155;
+    --muted:#64748B;
+    --line:#E2E8F0;
+    --line-2:#CBD5E1;
+    --blue:#2563EB;
+    --blue-ink:#1D4ED8;
+    --wash:#F8FAFC;
+    --radius:10px;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  /* Inter's won sign is drawn wide and cluttered; take U+20A9 from a Korean system face instead */
+  @font-face{
+    font-family:"WonGlyph";
+    src:local("Apple SD Gothic Neo"),local("Noto Sans CJK KR"),local("Noto Sans KR"),local("Malgun Gothic"),local("Roboto"),local("Segoe UI"),local("Arial");
+    unicode-range:U+20A9;
+  }
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:#FFFFFF;
+    color:var(--body);
+    font-family:"WonGlyph","Noto Sans SC","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.62;
+    letter-spacing:-0.011em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3,h4{color:var(--ink);margin:0;letter-spacing:-0.025em;font-weight:650}
+  h1{font-size:42px;line-height:1.1;font-weight:700}
+  h2{font-size:25px;line-height:1.28;margin-bottom:8px}
+  h3{font-size:16px;line-height:1.4;margin:30px 0 10px;letter-spacing:-0.015em}
+  h4{font-size:15px;line-height:1.45}
+  p{margin:0 0 12px}
+  a{color:var(--blue-ink);text-decoration:none;border-bottom:1px solid rgba(37,99,235,.25)}
+  a:hover{border-bottom-color:var(--blue)}
+  small{font-size:13px;line-height:1.55}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* ---------- header ---------- */
+  .site-header{border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:5}
+  .site-header .wrap{padding:0 24px}
+  .brand-row{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:650;font-size:15px;letter-spacing:-0.02em;border-bottom:0;white-space:nowrap}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
+  .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a:hover{color:var(--ink)}
+  .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:44px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+  .kicker{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:600}
+  .hero p.lead{font-size:17.5px;line-height:1.55;color:var(--body);max-width:60ch;margin:14px 0 0}
+  .verified{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--muted);margin-top:16px;letter-spacing:0}
+
+  section{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+  section:last-of-type{border-bottom:0}
+  .sec-head{max-width:62ch;margin-bottom:22px}
+  .sec-head p{color:var(--muted);margin:0;font-size:15px}
+
+  /* ---------- calculator ---------- */
+  .calc{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:start}
+  .form{margin:0}
+  .q{border:0;margin:0 0 26px;padding:0}
+  .q-legend{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0}
+  .q-n{font-size:11.5px;font-weight:700;color:var(--blue);letter-spacing:.02em}
+  .q-t{font-size:14.5px;font-weight:600;color:var(--ink);letter-spacing:-0.01em}
+  .q-hint{font-size:12.5px;color:var(--muted);margin-left:auto;letter-spacing:0}
+
+  /* segment cards */
+  .seg-grid{display:grid;gap:8px}
+  .seg-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .seg-rows{grid-template-columns:1fr}
+  .seg-amount{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .seg-count{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .seg{
+    position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;
+    min-height:52px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius);
+    background:#fff;cursor:pointer;font-family:inherit;text-align:left;
+    transition:border-color .12s ease,background .12s ease,color .12s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .seg:hover{border-color:var(--line-2);background:var(--wash)}
+  .seg:active{transform:scale(.985)}
+  .seg input{position:absolute;opacity:0;width:0;height:0;pointer-events:none}
+  .seg .t{font-size:14.5px;font-weight:550;color:var(--ink);line-height:1.3;letter-spacing:-0.005em}
+  .seg .s{font-size:12px;color:var(--muted);line-height:1.35;letter-spacing:0}
+  .seg.on{background:var(--ink);border-color:var(--ink)}
+  .seg.on .t{color:#fff}
+  .seg.on .s{color:#CBD5E1}
+  .seg:focus-within{outline:2px solid rgba(37,99,235,.4);outline-offset:2px}
+  .seg-amount .seg,.seg-count .seg{align-items:center;text-align:center;padding:9px 4px;min-height:50px}
+  .seg-amount .t{font-size:13.5px;font-weight:600}
+  .seg-amount .s{font-size:10.5px;letter-spacing:.01em}
+  .seg-count .t{font-size:15px;font-weight:600}
+  .seg-count .s{font-size:10.5px;letter-spacing:.02em}
+  .seg-rows .seg{min-height:56px}
+  .seg-rows .s{color:var(--body);font-size:12.5px}
+  .seg-rows.on .s{color:#CBD5E1}
+
+  .field{display:flex;align-items:center;gap:8px;margin-top:8px;border:1px solid var(--line);border-radius:var(--radius);padding:0 12px;height:48px;background:#fff;transition:border-color .12s ease}
+  .field:focus-within{border-color:var(--ink)}
+  .field .cur{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:-0.01em}
+  .field input{
+    border:0;outline:0;background:transparent;font:inherit;font-size:16px;font-weight:600;
+    color:var(--ink);letter-spacing:-0.01em;width:100%;min-width:0;-moz-appearance:textfield;
+  }
+  .field input::-webkit-outer-spin-button,.field input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .field .lbl{font-size:11.5px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .reset{margin-top:2px;font-size:13px;color:var(--muted);background:none;border:0;padding:6px 0;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:6px}
+  .reset:hover{color:var(--ink)}
+
+  /* ---------- result ---------- */
+  .result-col{position:sticky;top:20px}
+  .pick{border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -18px rgba(15,23,42,.25)}
+  .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:700;margin:0 0 8px}
+  .pick h2{font-size:24px;line-height:1.2;margin:0 0 6px;letter-spacing:-0.03em}
+  .why{font-size:14px;line-height:1.5;color:var(--body);margin:0 0 16px;max-width:44ch}
+  .total{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+  @keyframes tick{0%{opacity:.3}100%{opacity:1}}
+  .flash{animation:tick .4s ease}
+  .total .krw{font-size:34px;font-weight:700;color:var(--ink);letter-spacing:-0.04em;line-height:1}
+  .total .krw .u{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0;margin-right:6px}
+  .total .usd{font-size:13.5px;color:var(--muted);letter-spacing:0}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:16px}
+  .stat{background:#fff;padding:9px 10px}
+  .stat span{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .stat b{font-size:14px;color:var(--ink);font-weight:650;letter-spacing:-0.02em}
+  .cashnote{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+  .backup{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--wash)}
+  .backup .lbl{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:4px}
+  .backup .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .backup .nm{font-size:14px;font-weight:600;color:var(--ink)}
+  .backup .pc{font-size:14px;font-weight:650;color:var(--ink);white-space:nowrap}
+  .backup .bl{font-size:12.5px;color:var(--muted);line-height:1.45;margin:4px 0 0}
+
+  .detail{margin-top:26px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;font-weight:600;color:var(--ink);background:var(--wash);border-top:1px solid var(--line)}
+  .cards-table th:first-child,.cards-table td.c-name{width:168px}
+  td.r,th.r{text-align:right;white-space:nowrap}
+  tr.tr td{font-weight:650;color:var(--ink);border-top:1px solid var(--line-2);border-bottom:0;padding-top:11px}
+  .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:0 22px}
+  .tbl-scroll table{min-width:520px}
+  ol.check,ul.pitfalls{margin:0;padding-left:19px}
+  ol.check li,ul.pitfalls li{margin-bottom:9px;font-size:13.8px;line-height:1.5}
+  ol.check li::marker{color:var(--blue);font-weight:700}
+  ul.pitfalls li::marker{color:var(--ink)}
+  ul.pitfalls li b{color:var(--ink);font-weight:600}
+  .phase{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:20px 0 8px}
+  .assume{margin-top:14px;font-size:12px;color:var(--muted);line-height:1.55;letter-spacing:0}
+
+  /* ---------- ad + cta ---------- */
+  .ad{margin:28px auto;max-width:var(--max);padding:0 24px}
+  .ad-inner{border:1px dashed var(--line-2);border-radius:6px;min-height:92px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;color:#94A3B8;font-size:11.5px;letter-spacing:.02em;text-align:center;padding:10px}
+  .ad-label{display:block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#94A3B8;margin-bottom:6px}
+  .cta-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+  .cta-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;border-bottom-width:1px}
+  .cta-row:last-child{border-bottom:0}
+  .cta-title{color:var(--ink);font-weight:600;font-size:15px;letter-spacing:-0.015em}
+  .cta-sub{color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.45}
+  .cta-row .go{font-size:13.5px;white-space:nowrap;border-bottom:0;color:var(--blue-ink);font-weight:550}
+  .cta-row:hover .go{color:var(--blue)}
+
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+  .rule{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .rule-n{font-size:11.5px;font-weight:700;color:var(--blue);padding-top:3px}
+  .rule h4{margin:0 0 3px;font-size:14.5px}
+  .rule p{margin:0;font-size:13.8px;line-height:1.5;color:var(--body)}
+
+  .faq{max-width:72ch}
+  .faq details{border-bottom:1px solid var(--line);padding:15px 0}
+  .faq summary{cursor:pointer;font-size:15.5px;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;letter-spacing:-0.015em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--muted);font-weight:400;font-size:19px;line-height:1.1}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq details p{margin:9px 0 0;font-size:14px;line-height:1.6}
+  .sources{font-size:12.5px;color:var(--muted);line-height:1.55}
+  .sources ul{margin:6px 0 0;padding-left:18px}
+  .sources li{margin-bottom:4px}
+  .tnote{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.55}
+
+  /* stacked card table on small screens */
+  @media (max-width:640px){
+    .cards-table thead{display:none}
+    .cards-table tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+    .cards-table tr:last-child{border-bottom:0}
+    .cards-table td{display:block;border:0;padding:0 0 9px;font-size:13.5px;line-height:1.5}
+    .cards-table td::before{content:attr(data-label);display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 2px}
+    .cards-table td.c-name{display:block;padding:0 0 10px;font-size:15px;line-height:1.35}
+    .cards-table td.c-name::before{display:none}
+    .cards-table td b{font-size:15px}
+    .cards-table small{font-size:12.5px}
+    .cards-wrap{overflow:visible;margin:0;padding:0}
+    .cards-wrap table{min-width:0}
+    .detail .tbl-scroll table{min-width:0}
+  }
+
+  .site-footer{padding:32px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-footer p{max-width:74ch;line-height:1.6}
+  .foot-nav{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+
+  /* ---------- mobile sticky bar ---------- */
+  .sticky-bar{display:none}
+  @media (max-width:900px){
+    .sticky-bar{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;
+      align-items:center;justify-content:space-between;gap:12px;
+      padding:10px 18px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(255,255,255,.97);backdrop-filter:saturate(180%) blur(10px);
+      border-top:1px solid var(--line);cursor:pointer;
+    }
+    .sticky-bar .left{min-width:0}
+    .sticky-bar .k{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+    .sticky-bar .v{display:block;font-size:13.5px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-0.01em}
+    .sticky-bar .right{display:flex;align-items:center;gap:8px;white-space:nowrap}
+    .sticky-bar .sum{font-size:17px;font-weight:700;color:var(--ink);letter-spacing:-0.03em}
+    .sticky-bar .chev{color:var(--blue);font-size:16px;line-height:1}
+    body{padding-bottom:78px}
+    .calc{grid-template-columns:minmax(0,1fr);gap:30px}
+    .form,.result-col{min-width:0}
+    .result-col{position:static}
+    .rules{grid-template-columns:1fr}
+    h1{font-size:33px}
+    .hero{padding-top:34px;padding-bottom:22px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .site-header .wrap{padding:0 18px}
+    .brand-row{height:52px}
+    .brand{font-size:14px}
+    .header-meta{font-size:11px}
+    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
+    .site-nav a{padding:8px 0 7px}
+    .hero{padding-top:22px;padding-bottom:18px}
+    .kicker{margin-bottom:9px;font-size:10.5px}
+    h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
+    .hero p.lead{font-size:15px;line-height:1.5;margin-top:10px}
+    .verified{font-size:11px;margin-top:12px;gap:2px 12px}
+    section{padding:30px 0}
+    h2{font-size:21px}
+    .q{margin-bottom:22px}
+    .q-t{font-size:14px}
+    .q-hint{font-size:11.5px}
+    .seg-amount .t{font-size:13px}
+    .seg-amount .s{font-size:9.5px}
+    .seg-rows .seg{min-height:58px}
+    .pick{padding:18px 16px 14px;border-radius:12px}
+    .pick h2{font-size:21px}
+    .why{font-size:13.5px}
+    .total .krw{font-size:31px}
+    .tbl-scroll{margin:0 -16px;padding:0 16px}
+    .cta-row{flex-direction:column;align-items:flex-start;gap:4px}
+    .ad{padding:0 18px;margin:22px auto}
+    .ad-inner{min-height:80px}
+    .stats{grid-template-columns:repeat(3,1fr)}
+    .stat{padding:8px 8px}
+    .stat b{font-size:13px}
+  }
+  @media (max-width:360px){
+    .site-header .wrap{padding:0 14px;gap:10px}
+    .brand{font-size:12.5px;gap:6px}
+    .brand i{width:14px;height:14px}
+    .wrap{padding:0 14px}
+    .tbl-scroll{margin:0 -14px;padding:0 14px}
+  }
+
+  /* Korean editorial accents — Gyeongbokgung hero watermark + taegeuk mark */
+  .hero{position:relative;overflow:hidden;isolation:isolate;padding-left:24px;padding-right:24px}
+  .hero > :not(.hero-wm){position:relative;z-index:1}
+  .hero-wm{position:absolute;z-index:0;right:-2px;bottom:0;width:auto;height:min(90%,220px);
+    color:#0F172A;opacity:.07;pointer-events:none;user-select:none;-webkit-user-select:none}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
+  @media (max-width:900px){
+    .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
+  }
+  @media (max-width:600px){
+    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+  }
+
+  /* ---------- CJK typography (localized editions) ---------- */
+  body{letter-spacing:0}
+  h1,h2,h3,h4,summary,.brand,.hero p.lead,.pick h2,.tool h3,.why{letter-spacing:0}
+  h1,h2,h3,h4,summary{word-break:keep-all;overflow-wrap:break-word}
+  h1{line-height:1.26}
+  h2{line-height:1.42}
+  .kicker{letter-spacing:.12em}
+  .tool h3,.pick h2{line-height:1.4}
+  thead th,.f-lab,.eyebrow,.stat span,.backup .lbl{letter-spacing:.04em}
+  p,li,dd,td{overflow-wrap:break-word}
+  .total .krw .u{margin-right:1px}
+  @media (max-width:900px){h1{line-height:1.3}}
+  @media (max-width:600px){h1{line-height:1.34}}
+
+  /* ---------- language switch (compact dropdown) ---------- */
+  .header-right{display:flex;align-items:center;gap:12px;min-width:0}
+  .lang-dd{position:relative;flex:none}
+  .lang-btn{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;
+    border:1px solid var(--line);background:#fff;border-radius:7px;color:var(--ink);
+    font:inherit;font-size:12px;line-height:1;cursor:pointer;letter-spacing:0;white-space:nowrap;
+    -webkit-tap-highlight-color:transparent}
+  .lang-btn:hover{border-color:var(--line-2);background:var(--wash)}
+  .lang-btn .globe{font-size:12px;line-height:1;opacity:.7}
+  .lang-btn .caret{font-size:10px;color:var(--muted);margin-left:1px}
+  .lang-dd.open .lang-btn{border-color:var(--line-2);background:var(--wash)}
+  .lang-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:60;min-width:158px;margin:0;
+    padding:5px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    box-shadow:0 12px 30px -18px rgba(15,23,42,.45);display:none}
+  .lang-dd.open .lang-menu{display:block}
+  .lang-menu li{margin:0}
+  .lang-menu a{display:block;padding:7px 9px;border-bottom:0;border-radius:6px;font-size:13px;
+    color:var(--body);white-space:nowrap;line-height:1.4}
+  .lang-menu a:hover{background:var(--wash);color:var(--ink)}
+  .lang-menu a.on{color:var(--ink);font-weight:650;background:var(--wash)}
+  .lang-menu a.on::after{content:"✓";float:right;color:var(--blue);font-size:11px;margin-left:10px}
+  @media (max-width:820px){.header-meta{display:none}.brand-row{gap:10px}}
+  @media (max-width:600px){.lang-btn{height:28px;padding:0 8px;font-size:11.5px}.lang-menu{min-width:148px}}
+  @media (max-width:360px){.lang-btn{font-size:11px;gap:4px;padding:0 7px}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-row">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
+      <div class="header-right">
+        <div class="header-meta">2026年11月29日更新</div>
+        <div class="lang-dd" id="lang-dd">
+          <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="语言"><span class="globe" aria-hidden="true">🌐</span><span class="cur">简体中文</span><span class="caret" aria-hidden="true">▾</span></button>
+          <ul class="lang-menu" id="lang-menu"><li><a href="../tax-refund-calculator.html">English</a></li><li><a href="../ja/tax-refund-calculator.html">日本語</a></li><li><a href="../zh-tw/tax-refund-calculator.html">繁體中文</a></li><li><a href="tax-refund-calculator.html" class="on" aria-current="page">简体中文</a></li><li><a href="../vi/tax-refund-calculator.html">Tiếng Việt</a></li><li><a href="../th/tax-refund-calculator.html">ภาษาไทย</a></li></ul>
+        </div>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="网站导览"><a href="index.html">首页</a><a href="transit-card-picker.html">交通卡</a><a href="tax-refund-calculator.html" class="on" aria-current="page">退税</a><a href="essential-apps-korea.html">App</a><a href="about.html">关于</a><a href="contact.html">联系</a><a href="privacy.html">隐私</a></nav>
+  </div>
+</header>
+<script>
+(function(){var d=document.getElementById("lang-dd");if(!d)return;var b=document.getElementById("lang-btn"),m=document.getElementById("lang-menu");function c(){d.classList.remove("open");b.setAttribute("aria-expanded","false");}b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});document.addEventListener("click",function(e){if(!d.contains(e.target))c();});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c();b.focus();}});})();
+</script>
+
+<main>
+  <div class="wrap hero">
+    <svg class="hero-wm" viewBox="0 0 640 290" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M180 20 Q320 16 460 20"/>
+    <path d="M180 20 c-8 -2 -12 -5 -15 -10 M460 20 c8 -2 12 -5 15 -10"/>
+    <path d="M180 20 C150 32 100 44 52 52"/>
+    <path d="M460 20 C490 32 540 44 588 52"/>
+    <path d="M52 52 C130 72 230 78 320 78 C410 78 510 72 588 52 L588 59 C510 79 410 85 320 85 C230 85 130 79 52 59 Z"/>
+    <path d="M52 52 c-7 -1 -12 -4 -16 -9 M588 52 c7 -1 12 -4 16 -9"/>
+    <path d="M130 92 H510 M130 126 H510"/>
+    <path d="M194 92 V126 M257 92 V126 M320 92 V126 M384 92 V126 M447 92 V126"/>
+    <path d="M130 126 C112 134 74 142 30 150"/>
+    <path d="M510 126 C528 134 566 142 610 150"/>
+    <path d="M30 150 C110 174 220 182 320 182 C420 182 530 174 610 150 L610 157 C530 181 420 189 320 189 C220 189 110 181 30 157 Z"/>
+    <path d="M30 150 c-7 -1 -12 -4 -16 -9 M610 150 c7 -1 12 -4 16 -9"/>
+    <path d="M130 199 H510"/>
+    <path d="M130 199 V250 M206 199 V250 M282 199 V250 M358 199 V250 M434 199 V250 M510 199 V250"/>
+    <path d="M112 250 H528"/>
+    <path d="M290 250 V266 H350 V250"/>
+    <path d="M296 250 V260 H344 V250"/>
+    <path d="M96 266 H544"/>
+    <path d="M82 282 H558"/>
+  </svg>
+    <p class="kicker">退税</p>
+    <h1>韩国的增值税，实际会退回多少？</h1>
+    <p class="lead">比标价上暗示的少。输入一张收据，看看实际拿到多少现金、真正的退税率，以及该在柜台退还是在机场退。</p>
+    <div class="verified">
+      <span>规则：特殊案例规定，2026 年 1 月 2 日生效</span>
+      <span>退税表：Global Tax Free，2026 年 8 月</span>
+      <span>2026 年 11 月 29 日更新</span>
+    </div>
+  </div>
+
+  <section id="calculator" style="padding-top:26px">
+    <div class="wrap">
+      <noscript><p style="font-size:14px;color:#64748B;margin:0 0 18px">这个计算器需要 JavaScript。下方的比较表、退税档位与常见问题都是纯 HTML。</p></noscript>
+      <div class="calc">
+        <form class="form" id="form">
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">01</span><span class="q-t">每张收据的消费金额</span><span class="q-hint">含税</span></div>
+            <div class="seg-grid seg-amount" id="amount-opts">
+              <label class="seg"><input type="radio" name="amount" value="15000" data-custom="0">
+                <span class="t">15,000 韩元</span><span class="s">最低门槛</span></label>
+              <label class="seg"><input type="radio" name="amount" value="50000" data-custom="0">
+                <span class="t">50,000 韩元</span><span class="s">一篮商品</span></label>
+              <label class="seg on"><input type="radio" name="amount" value="150000" data-custom="0" checked>
+                <span class="t">150,000 韩元</span><span class="s">一次大采购</span></label>
+              <label class="seg"><input type="radio" name="amount" value="300000" data-custom="0">
+                <span class="t">300,000 韩元</span><span class="s">一个包</span></label>
+              <label class="seg"><input type="radio" name="amount" value="600000" data-custom="0">
+                <span class="t">600,000 韩元</span><span class="s">大笔消费</span></label>
+            </div>
+            <div class="field">
+              <span class="cur">₩</span>
+              <input type="number" id="amount-custom" inputmode="numeric" min="0" step="1000" placeholder="输入实际金额" aria-label="自订消费金额（韩元）">
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">02</span><span class="q-t">在哪里买？</span></div>
+            <div class="seg-grid seg-rows">
+              <label class="seg on"><input type="radio" name="store" value="brand" checked>
+                <span class="t">品牌店——现场退税</span><span class="s">Olive Young、Musinsa、百货专柜</span></label>
+              <label class="seg"><input type="radio" name="store" value="standard">
+                <span class="t">一般退税店</span><span class="s">贴有 Tax Free 标志，之后再申请</span></label>
+              <label class="seg"><input type="radio" name="store" value="dutyfree">
+                <span class="t">免税店</span><span class="s">乐天、新罗——价格本身已免税</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">03</span><span class="q-t">这个金额的收据</span><span class="q-hint">以及整趟旅程</span></div>
+            <div class="seg-grid seg-count" id="count-opts">
+              <label class="seg on"><input type="radio" name="count" value="1" checked><span class="t">1</span><span class="s">张</span></label>
+              <label class="seg"><input type="radio" name="count" value="2"><span class="t">2</span><span class="s">张</span></label>
+              <label class="seg"><input type="radio" name="count" value="3"><span class="t">3</span><span class="s">张</span></label>
+              <label class="seg"><input type="radio" name="count" value="5"><span class="t">5</span><span class="s">张</span></label>
+              <label class="seg"><input type="radio" name="count" value="8"><span class="t">8</span><span class="s">张</span></label>
+            </div>
+            <div class="field">
+              <span class="cur">₩</span>
+              <input type="number" id="trip-total" inputmode="numeric" min="0" step="10000" placeholder="整趟购物总额，所有店家（选填）" aria-label="这趟旅程的购物总额（韩元）">
+            </div>
+          </fieldset>
+
+          <fieldset class="q">
+            <div class="q-legend"><span class="q-n">04</span><span class="q-t">结账时有护照吗？</span></div>
+            <div class="seg-grid seg-pair">
+              <label class="seg on"><input type="radio" name="passport" value="physical" checked>
+                <span class="t">有，带正本护照</span><span class="s">护照本体在包包里</span></label>
+              <label class="seg"><input type="radio" name="passport" value="photo">
+                <span class="t">没有，只有照片</span><span class="s">手机照片或复印件</span></label>
+            </div>
+          </fieldset>
+
+          <button type="button" class="reset" id="reset">↺ 回复默认值</button>
+        </form>
+
+        <div class="result-col" id="result-col">
+          <div id="result" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ad unit slot, hidden until AdSense approval. Paste the ad unit here and uncomment.
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-top">AdSense slot — top (responsive, 1 unit)</div>
+  </div>
+  -->
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>四种少付税的方式，各自在哪里止步</h2>
+        <p>它们不能互换。金额通常一样，时间、上限与排队方式则不同。</p>
+      </div>
+      <div class="tbl-scroll cards-wrap">
+        <table class="cards-table">
+          <thead>
+            <tr><th>方式</th><th>什么时候拿到钱</th><th>金额上限</th><th>出境时还要做什么</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="c-name"><b>现场退税</b><br><small>结账时</small></td><td data-label="什么时候拿到钱">结账时——税直接从你要付的价格扣掉。</td><td data-label="金额上限">每张收据 15,000 韩元以上、<b>未满 1,000,000 韩元</b>，且入境韩国以来累计 5,000,000 韩元。</td><td data-label="出境时">不用申请，但出口仍须确认。海关可以指定查验：护照与未使用的商品。</td></tr>
+            <tr><td class="c-name"><b>机场退税</b><br><small>入境审查后</small></td><td data-label="什么时候拿到钱">出境当天，在管制区内的自助机与退税柜台。</td><td data-label="金额上限">每张收据 15,000 韩元以上。<b>没有上限</b>——百万韩元以上的消费就是走这里。</td><td data-label="出境时">行李交给航空公司前，先在出发大厅的自助机办理；被标记就到海关柜台；过了审查再到退税柜台领钱。</td></tr>
+            <tr><td class="c-name"><b>市区退税</b><br><small>去机场之前</small></td><td data-label="什么时候拿到钱">在市区先拿现金，出发前几天——以信用卡预先授权作担保。</td><td data-label="金额上限">15,000 韩元以上，每张收据最高 <b>6,000,000 韩元</b>，且仅限该运营商自己的单据。</td><td data-label="出境时">要完成海关确认，否则信用卡上的授权就会被请款。</td></tr>
+            <tr><td class="c-name"><b>免税店</b><br><small>乐天、新罗</small></td><td data-label="什么时候拿到钱">不会有退款，因为价格本身已经不含税。</td><td data-label="金额上限">没有 15,000 韩元门槛。可买多少取决于你的出境航班与目的地免税额。</td><td data-label="出境时">市区店或网络订单，在入境审查后的机场取货柜台领取。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tnote">前三种方式的退款金额是一样的：都按运营商的退税表给付。差别在于什么时候拿到、上限允许多少，以及文件没办好时会怎样。</p>
+    </div>
+  </section>
+
+  <section id="tiers">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>按收据金额，实际会退回多少</h2>
+        <p>Global Tax Free 公布的退税表，也是多数韩国收据背后的算法。不是 10%——从来不是 10%。</p>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr><th>收据金额，含税（韩元）</th><th class="r">退税额（韩元）</th><th class="r">占价格</th><th class="r">内含增值税（韩元）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>15,000 – 29,999</td><td class="r">1,000</td><td class="r">最低门槛时 6.7%</td><td class="r">1,364</td></tr>
+            <tr><td>30,000 – 49,999</td><td class="r">2,000</td><td class="r">6.7%</td><td class="r">2,727</td></tr>
+            <tr><td>50,000 – 74,999</td><td class="r">3,000</td><td class="r">6.0%</td><td class="r">4,545</td></tr>
+            <tr><td>75,000 – 99,999</td><td class="r">5,000</td><td class="r">6.7%</td><td class="r">6,818</td></tr>
+            <tr><td>100,000 – 124,999</td><td class="r">7,000</td><td class="r">7.0%</td><td class="r">9,091</td></tr>
+            <tr><td>200,000 – 224,999</td><td class="r">12,000</td><td class="r">6.0%</td><td class="r">18,182</td></tr>
+            <tr><td>300,000 – 324,999</td><td class="r">19,000</td><td class="r">6.3%</td><td class="r">27,273</td></tr>
+            <tr><td>500,000 – 549,999</td><td class="r">35,000</td><td class="r">7.0%</td><td class="r">45,455</td></tr>
+            <tr><td>1,000,000 – 1,099,999</td><td class="r">75,000</td><td class="r">7.5%</td><td class="r">90,909</td></tr>
+            <tr><td>2,000,000 – 2,099,999</td><td class="r">150,000</td><td class="r">7.5%</td><td class="r">181,818</td></tr>
+            <tr><td>5,000,000 – 5,099,999</td><td class="r">390,000</td><td class="r">7.8%</td><td class="r">454,545</td></tr>
+            <tr><td>6,000,000 以上</td><td class="r">增值税的 90%</td><td class="r">≈8.2%</td><td class="r">价格 ÷ 11</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tnote">这张表是阶梯，不是曲线：29,999 韩元退 1,000 韩元，30,000 韩元退 2,000 韩元。上表没列出的档位都在计算器里。Global Blue、CubeRefund、Easy Tax Refund 与 NICE 各自有退税表，同一张收据可能多退或少退几百到几千韩元。</p>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>2026 年改了答案的规则</h2>
+        <p>网络上多数指南写的还是 2024 年以前的制度：30,000 韩元门槛、每笔 500,000 韩元。以下是现在生效的规定。</p>
+      </div>
+      <div class="rules">
+        <div class="rule"><div class="rule-n">01</div><div><h4>门槛是 15,000 韩元</h4><p>自 2024 年 1 月 1 日起，每张收据含税 15,000 韩元——不是 30,000 韩元。不同店家的两张收据永远不合并计算，两张 14,000 韩元的收据什么都退不到。</p></div></div>
+        <div class="rule"><div class="rule-n">02</div><div><h4>现场退税：每张未满 100 万，整趟 500 万</h4><p>两个上限都在 2024 年 1 月 1 日加倍。刚好 1,000,000 韩元在柜台不能用，因为条文写的是“未满”，不是“以下”。</p></div></div>
+        <div class="rule"><div class="rule-n">03</div><div><h4>柜台退的钱也可能被收回</h4><p>现场退税仍须在出境时确认出口。跳过海关这一步，运营商可以在几周后把折扣请款回你的信用卡。</p></div></div>
+        <div class="rule"><div class="rule-n">04</div><div><h4>三个月、原包装</h4><p>商品必须在购买后三个月内、未使用的情况下离开韩国。有东西留下未带走，之后的消费在问题解决前会失去现场退税资格。</p></div></div>
+        <div class="rule"><div class="rule-n">05</div><div><h4>不是 10%，是 6 到 8%</h4><p>韩国价格内含的增值税是 1/11，也就是 9.09%。运营商从中保留 15–34% 作为核准的手续费。真正到你手上的是价格的 6–8% 左右。</p></div></div>
+        <div class="rule"><div class="rule-n">06</div><div><h4>医美退税已经结束</h4><p>整形与皮肤科疗程的增值税退税，在 2025 年 12 月 31 日服务结束后停止。2026 年提供的服务不能退税；2026 年 11 月仍有两项法案在委员会审查，尚未成为法律。</p></div></div>
+        <div class="rule"><div class="rule-n">07</div><div><h4>邮轮游客 2026 年 4 月纳入</h4><p>2026 年 4 月 6 日起，邮轮游客也能使用现场与市区退税。这套系统原本绑定入境纪录，而邮轮登岸不会产生纪录，直到海关串接游客名单，这个族群才被纳入。</p></div></div>
+        <div class="rule"><div class="rule-n">08</div><div><h4>市区退税是信用卡授权</h4><p>每张收据最高 6,000,000 韩元现金，对应约 110% 的信用卡授权。出境时没有完成海关确认，授权就会被请款。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>在柜台最常被问的问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>退税真的会退我付的 10% 吗？</summary>
+          <p>不会。韩国价格已含增值税，所以 100,000 韩元收据里的税是 9,091 韩元（价格 ÷ 11），不是 10,000 韩元。退税运营商再从中保留约 15–34% 的核准手续费。按 Global Tax Free 的退税表，多数收据退回价格的 6–8%：100,000 韩元退 7,000、500,000 韩元退 35,000、1,000,000 韩元退 75,000。只有 6,000,000 韩元以上的收据才会到增值税的 90%。</p>
+        </details>
+        <details>
+          <summary>可以用护照照片代替正本吗？</summary>
+          <p>现场退税不行。店家以不含税价出售时必须确认护照，Olive Young 的英文公告要求实体护照——照片、复印件或电子身份证都不行。你也可以付全额、拿退税单据，但还是要带著正本：机场自助机会读取正本，海关也可能连同商品一起查验。</p>
+        </details>
+        <details>
+          <summary>如果一张收据超过 1,000,000 韩元会怎样？</summary>
+          <p>失去的是现场退税，不是退税本身。柜台那条路只涵盖单笔未满 1,000,000 韩元的交易。付全额、拿单据，到机场申请，那里没有上限。甚至可能更划算：按退税表，999,999 韩元退 68,000，而 1,000,000 韩元退 75,000。</p>
+        </details>
+        <details>
+          <summary>已经在柜台退了，还要过海关吗？</summary>
+          <p>出口仍须确认。店家会以电子方式申报你的消费，所以多数游客可以直接通关，但海关可以指定查验，要求看护照与未使用的商品。请保持包装完整，情况允许就放在手提行李。若出口一直没有确认，退税款可以从你的信用卡扣回。</p>
+        </details>
+        <details>
+          <summary>免税店比申请退税便宜吗？</summary>
+          <p>要比最终价格，而不是看标签。免税店价格不含增值税与关税，所以之后不会退任何东西，也没有 15,000 韩元门槛——但市区店与网络订单必须在入境审查后到机场取货。遇到折扣时，国内店家加上 6–8% 退税仍可能更便宜，而且商品当场就在你包里，也还能退换。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ad unit slot, hidden until AdSense approval. Paste the ad unit here and uncomment.
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-bottom">AdSense slot — below the calculator result (responsive, 1 unit)</div>
+  </div>
+  -->
+
+  <section id="before-you-go">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>采购之前</h2>
+        <p>三件决定你最后能留住多少退税款的事。都直接向运营单位购买；本站不贩售也不代订。</p>
+      </div>
+      <div class="cta-strip">
+        <div class="cta-row">
+          <span><span class="cta-title">Olive Young——可现场退税的门市</span><div class="cta-sub">15,000 韩元起，带著护照在柜台直接扣税。不是每间分店都有。</div></span>
+        </div>
+        <div class="cta-row">
+          <span><span class="cta-title">在机场也能上网的 eSIM</span><div class="cta-sub">退税柜台在管制区内、队伍会动；手机能上网，才拿得到自助机 App 与你的单据。</div></span>
+        </div>
+        <div class="cta-row">
+          <span><span class="cta-title">往仁川机场的 AREX 车票</span><div class="cta-sub">出境日多留一点缓冲：海关柜台在值机之前，排的那条队就是吃掉退税的原因。</div></span>
+        </div>
+      </div>
+      <p class="assume" style="margin-top:16px">同系列另一篇：<a href="transit-card-picker.html">韩国交通卡选择器</a>——2026 年的 T-money、气候同行卡、WOWPASS 与 NAMANE。</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>怎么算出来的</h2>
+      </div>
+      <div style="max-width:74ch">
+        <p>每张收据都按 Global Tax Free 公布的退税表（2026 年 8 月）计算——这家运营商经手韩国相当比例的退税单——6,000,000 韩元以上的收据以增值税的 90% 计算，并舍去至 1,000 韩元。其他运营商给付略有不同，所以请把数字视为误差几千韩元以内的估计。店家可能会先从中扣掉运营商的核准手续费，退税表已经反映这一点。</p>
+        <p>计算器把你描述的收据视为入境韩国以来的消费，并计入现场退税的 5,000,000 韩元整趟上限。“整趟购物总额”一栏以最坏情况解读：其他消费可能也用了现场退税，一旦整趟超过 5,000,000 韩元就会有影响。超过这条线之后，计算器会把多出来的收据移到机场退税，那里没有上限。</p>
+        <p>免税店根本不是退税：价格已不含增值税与关税，所以退税额是零，省下的钱显示在标价上。结果里与国内价格的比较只算增值税——进口商品还免关税，关税按品类而异。</p>
+        <p>美元数字以 1 美元 = 1,340 韩元计算，为韩国银行 2026 年 11 月 28 日的参考汇率。你的发卡银行汇率会不同，机场以现金退款时给的是韩元（1号航站楼也给美元与日元）。</p>
+        <p class="sources">资料核对时间 2026 年 11 月 29 日：
+          <ul>
+            <li>“외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정”（外国旅游客增值税及个别消费税特例规定），2026 年 1 月 2 日生效——第 6、8、9、10-2 条及施行规则第 2 条</li>
+            <li>韩国旅游发展局 VisitKorea 退税指南（2025 年 10 月 20 日更新）</li>
+            <li>仁川国际机场公社，国内税退税流程与柜台时间，airport.kr</li>
+            <li>Global Tax Free 退税率表（商家指南与 IR 资料，2026 年）；CubeRefund 公布的表作为对照</li>
+            <li>国家报勋部／关税厅 2026 年 4 月 3 日发布——邮轮游客与退税方式</li>
+            <li>国会法案 2218234（2026 年 4 月 10 日）与 2220579（2026 年 8 月 13 日），关于医美疗程增值税退税——两案均在委员会</li>
+          </ul>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Korea Trip Kit 是一份独立指南，讲的是访问韩国时真正会用到的东西——交通卡、退税、App，以及游客最容易踩到的规则。票价、手续费和 App 的行为随时可能变动，出发当天请再确认运营方的公告。部分外部链接为联盟链接，你通过链接购买时本站可能获得佣金，你支付的价格不会因此改变。</p>
+    <div class="foot-nav">
+      <a href="index.html">首页</a><a href="transit-card-picker.html">交通卡</a><a href="tax-refund-calculator.html" class="on" aria-current="page">退税</a><a href="essential-apps-korea.html">App</a><a href="about.html">关于</a><a href="contact.html">联系</a><a href="privacy.html">隐私</a>
+    </div>
+    <p style="margin-top:10px">Korea Trip Kit · 2026年11月29日更新</p>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="sticky" role="button" tabindex="0" aria-label="查看完整结果">
+  <span class="left"><span class="k" id="sticky-k">预估退税额</span><span class="v" id="sticky-name">—</span></span>
+  <span class="right"><span class="sum" id="sticky-total">—</span><span class="chev">↓</span></span>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var CFG = {
+    min: 15000,
+    instantMax: 1000000,      /* a single receipt must be under this */
+    tripCap: 5000000,         /* total immediate refunds since entry */
+    downtownMax: 6000000,
+    fx: 1340
+  };
+
+  /* Global Tax Free published table: [band start, refund] */
+  var BANDS = [
+    [15000,1000],[30000,2000],[50000,3000],[75000,5000],[100000,7000],
+    [125000,8000],[150000,9000],[175000,10000],[200000,12000],[225000,13000],
+    [250000,15000],[275000,17000],[300000,19000],[325000,21000],[350000,23000],
+    [375000,25000],[400000,27000],[425000,28000],[450000,30000],[475000,32000],
+    [500000,35000],[550000,37000],[600000,41000],[650000,45000],[700000,50000],
+    [750000,53000],[800000,57000],[850000,60000],[900000,65000],[950000,68000],
+    [1000000,75000],[1100000,80000],[1200000,90000],[1300000,95000],[1400000,105000],
+    [1500000,110000],[1600000,115000],[1700000,127000],[1800000,135000],[1900000,140000],
+    [2000000,150000],[2100000,155000],[2200000,160000],[2300000,170000],[2400000,177000],
+    [2500000,185000],[2600000,190000],[2700000,200000],[2800000,210000],[2900000,215000],
+    [3000000,225000],[3100000,230000],[3200000,235000],[3300000,240000],[3400000,250000],
+    [3500000,260000],[3600000,270000],[3700000,280000],[3800000,285000],[3900000,290000],
+    [4000000,300000],[4100000,310000],[4200000,315000],[4300000,320000],[4400000,333000],
+    [4500000,340000],[4600000,350000],[4700000,360000],[4800000,370000],[4900000,380000],
+    [5000000,390000],[5100000,400000],[5200000,410000],[5300000,420000],[5400000,430000],
+    [5500000,440000],[5600000,450000],[5700000,460000],[5800000,470000],[5900000,480000]
+  ];
+
+  var won = new Intl.NumberFormat("en-US");
+  function krw(n){ return "₩" + won.format(Math.round(n)); }
+  function usd(n){
+    var d = n / CFG.fx;
+    return "≈ US$" + (d >= 100 ? Math.round(d).toLocaleString("en-US") : d.toFixed(1));
+  }
+  function pct(n){ return (Math.round(n * 10) / 10).toFixed(1).replace(".0","") + "%"; }
+
+  function refundFor(a){
+    if (!(a >= CFG.min)) return 0;
+    if (a >= 6000000) return Math.floor(a * 9 / 110 / 1000) * 1000;
+    var out = 0;
+    for (var i = 0; i < BANDS.length; i++){
+      if (a >= BANDS[i][0]) out = BANDS[i][1];
+      else break;
+    }
+    return out;
+  }
+
+  function nextBand(a){
+    for (var i = 0; i < BANDS.length; i++){
+      if (BANDS[i][0] > a) return { at: BANDS[i][0], refund: BANDS[i][1] };
+    }
+    return null;
+  }
+
+  /* ---------- read form ---------- */
+  function readForm(){
+    var f = document.getElementById("form");
+    function val(name){
+      var el = f.querySelector('input[name="' + name + '"]:checked');
+      return el ? el.value : null;
+    }
+    var rawCustom = document.getElementById("amount-custom").value.trim();
+    var custom = parseInt(rawCustom, 10);
+    var amount = (rawCustom !== "" && !isNaN(custom)) ? custom : (parseInt(val("amount"), 10) || 150000);
+    var trip = parseInt(document.getElementById("trip-total").value, 10);
+    return {
+      amount: amount,
+      store: val("store") || "brand",
+      count: parseInt(val("count"), 10) || 1,
+      passport: val("passport") || "physical",
+      trip: (!isNaN(trip) && trip > 0) ? trip : 0
+    };
+  }
+
+  /* ---------- model ---------- */
+  function buildModel(s){
+    var a = s.amount, n = s.count;
+    var gross = a * n;
+    var trip = s.trip || gross;
+    var other = Math.max(0, trip - gross);
+    var refundPer = s.store === "dutyfree" ? 0 : refundFor(a);
+    var tableRefund = refundFor(a);
+    var vatPer = a / 11;
+
+    var instantCapable = s.store === "brand";
+    var headroom = Math.max(0, CFG.tripCap - other);
+    var instantCount = 0;
+
+    if (instantCapable && s.passport === "physical" && a < CFG.instantMax && a >= CFG.min){
+      instantCount = Math.min(n, Math.floor(headroom / a));
+    }
+    var airportCount = s.store === "dutyfree" ? 0 : n - instantCount;
+
+    var instantRefund = instantCount * refundPer;
+    var airportRefund = airportCount * refundPer;
+    var totalRefund = instantRefund + airportRefund;
+    var rate = gross > 0 ? totalRefund / gross * 100 : 0;
+
+    return {
+      s: s, a: a, n: n, gross: gross, trip: trip, other: other,
+      refundPer: refundPer, tableRefund: tableRefund, vatPer: vatPer,
+      instantCount: instantCount, airportCount: airportCount,
+      instantRefund: instantRefund, airportRefund: airportRefund,
+      totalRefund: totalRefund, rate: rate,
+      headroom: headroom, capHit: (s.store !== "dutyfree" && (a * n) > CFG.tripCap) || trip > CFG.tripCap
+    };
+  }
+
+  /* ---------- headline + verdict ---------- */
+  function verdict(m){
+    var s = m.s;
+
+    if (s.store === "dutyfree"){
+      return {
+        title: "没有退税——价格本身已免税",
+        why: "免税店的价格在你看到之前，就已经把增值税与关税拿掉了，所以机场没有东西可申请。你省下的钱在标价上，不在退税队伍里。",
+        big: m.gross * 0.1,
+        label: "的增值税已从价格扣除",
+        routeName: "免税店——在机场取货",
+        routeNote: "不会经过任何退税自助机。免税订单要在入境审查后的取货柜台，凭护照与登机证领取。"
+      };
+    }
+
+    if (m.a < CFG.min){
+      var need = CFG.min - m.a;
+      return {
+        title: "这个金额的收据退不到钱",
+        why: "收据含税要达到 15,000 韩元才有退税。这一张还差 " + won.format(need) + " 韩元——加一件商品，或把整篮东西开在同一张收据上。",
+        big: 0, label: "可退现金",
+        routeName: "没有符合门槛的消费",
+        routeNote: "收据事后不能合并，两张 14,000 韩元的收据什么都退不到。"
+      };
+    }
+
+    if (m.instantCount === m.n){
+      return {
+        title: krw(m.totalRefund) + " 在柜台直接扣掉",
+        why: "你付的是不含税价，机场没有东西要申请——但商品要保持未拆封，因为出境时海关还是可以要求查看。",
+        big: m.totalRefund, label: "从价格扣除",
+        routeName: "结账时现场退税",
+        routeNote: "先出示护照再刷卡，一笔交易一张收据，" + krw(m.gross) + " 中扣掉 " + won.format(m.totalRefund) + " 韩元。"
+      };
+    }
+
+    if (m.instantCount > 0){
+      return {
+        title: krw(m.instantRefund) + " 在柜台，" + krw(m.airportRefund) + " 在机场",
+        why: "这笔消费有一部分符合现场退税，有一部分不符合——小额的收据在柜台扣掉，其余需要单据，并在仁川停一下。",
+        big: m.totalRefund, label: "合计退回",
+        routeName: "分开处理：" + m.instantCount + " 张在柜台，" + m.airportCount + " 张在机场",
+        routeNote: "机场那部分没有上限，所以不会少拿——只是比较晚到手。"
+      };
+    }
+
+    return {
+      title: krw(m.totalRefund) + " 在机场退回",
+      why: (m.s.passport === "photo"
+        ? "没有护照正本，店家无法以不含税价出售，所以你会付全额、到仁川申请——但那里的自助机也要读正本。这笔消费只有在护照跟著你走的时候才退得到。"
+        : "这笔消费不在现场退税的范围内，所以付全额、拿单据，过了入境审查再申请。"),
+      big: m.totalRefund, label: "在机场",
+      routeName: "机场退税——仁川，入境审查后",
+      routeNote: krw(m.gross) + " 中可退 " + won.format(m.totalRefund) + " 韩元，出口确认后不会再被扣任何费用。"
+    };
+  }
+
+  /* ---------- checklist ---------- */
+  function checklist(m){
+    var s = m.s, steps = [];
+
+    if (s.store === "dutyfree"){
+      steps = [
+        "用实体护照与已确认的出境航班购买。市区店与网络订单没有这两样不能卖。",
+        "韩国品牌的商品若品牌允许，可在柜台直接带走；进口品牌与网络订单则在机场等你。",
+        "出境时，在入境审查后凭护照、登机证与订单单据取货。新罗建议起飞前 1–2 小时抵达。",
+        "不要期待退税单：这张收据不会靠近任何退税自助机，也不能到柜台再申请一次。",
+        "购买前先确认目的地的免税额——决定你入境要付多少的是那个上限，不是韩国的。"
+      ];
+      return steps;
+    }
+
+    if (m.instantCount > 0){
+      steps.push("付款前先交出<b>实体护照</b>，并说“tax refund”。店员会扫描，税就从屏幕上的总额扣掉。");
+      steps.push("每笔交易维持 15,000 韩元以上、未满 1,000,000 韩元。同一家店同一天的商品可以开在同一张收据——刷卡前先问。");
+      steps.push("确认收据上有退税字样，并和商品放在一起。机场两者都可能被要求出示。");
+    }
+
+    if (m.airportCount > 0){
+      steps.push("付含税全额，并在柜台索取退税单据与收据——一旦没拿就走，那笔退税就没了。");
+      steps.push("商品保持未使用、原包装。必须在购买日起三个月内离开韩国。");
+      steps.push("在仁川先值机，并告知航空公司退税商品在托运行李里。他们会挂牌后把行李还给你——不要让行李在海关看到之前就消失。");
+      steps.push("带著护照、单据与未使用商品，到三楼出发大厅的海关自助机（1号航站楼在 E 值机柜台附近，2号航站楼在 F、G 柜台附近）。被标记就到旁边的海关柜台，之后行李走大型行李传送带。");
+      steps.push("过入境审查后到退税柜台领钱：1号航站楼在 28 号登机口附近（07:00–22:00），2号航站楼在 250 号门对面、253 号旁（07:00–21:30）。那里的自助机 24 小时开放，可退韩元、美元或日元。");
+    }
+
+    if (m.instantCount > 0){
+      steps.push("到机场可以直接走过自助机——但海关仍可能在登机前指定查验，出口没确认的话折扣会被收回。");
+    }
+
+    return steps;
+  }
+
+  /* ---------- pitfalls ---------- */
+  function pitfalls(m){
+    var s = m.s, list = [];
+    var add = function(cond, t, d){ if (cond) list.push({ t: t, d: d }); };
+
+    add(s.store !== "dutyfree" && s.passport === "photo",
+        "护照照片不行",
+        "店家必须看到正本才能以不含税价出售，机场自助机读的也是正本。手机里只有照片，你付了全额，却也没有办法申请。");
+
+    add(s.store !== "dutyfree" && m.a < CFG.min,
+        "未满 15,000 韩元没有退税",
+        "门槛是每张收据含税计算。小额收据事后不能合并——付款前先要求开成一张。");
+
+    add(s.store !== "dutyfree" && m.a >= CFG.instantMax,
+        "一张 1,000,000 韩元就失去现场退税",
+        "条文写的是“未满 1,000,000 韩元”，所以刚好 1,000,000 就不行。改到机场申请：那里没有上限，而且按表可退 75,000 韩元，999,999 韩元只退 68,000。");
+
+    add(m.instantCount > 0 && m.instantCount < m.n,
+        "整趟 5,000,000 韩元的上限",
+        "现场退税从你入境韩国那天起累计。超过 5,000,000 韩元之后，旅程剩下的部分要走机场退税，那里没有上限。");
+
+    add(m.instantCount === m.n && s.store === "brand" && m.a >= 900000,
+        "1,000,000 韩元的档位断崖",
+        "差一点点不到百万是最糟的落点：999,999 韩元退 68,000，1,000,000 韩元退 75,000。如果商品刚好卡在那里，多付一点、改到机场申请反而划算。");
+
+    var nb = nextBand(m.a);
+    var bandGap = nb ? nb.at - m.a : 0;
+    var bandGain = nb ? nb.refund - m.tableRefund : 0;
+    if (s.store !== "dutyfree" && nb && bandGap <= 5000 && bandGain >= 1000){
+      list.push({ t: "多买 " + won.format(bandGap) + " 韩元就跳到下一级",
+        d: "到了 " + won.format(nb.at) + " 韩元，退税从 " + won.format(m.tableRefund) + " 韩元变成 " + won.format(nb.refund) + " 韩元。反正都要买那么多，就开在同一张收据上，而不是另外开一张。" });
+    }
+
+    add(s.store !== "dutyfree",
+        "不是 10%",
+        "价格内含的增值税是 1/11（9.09%），运营商再从中保留 15–34% 手续费。你这张 " + krw(m.a) + " 的收据含约 " + won.format(Math.round(m.vatPer)) + " 韩元增值税，退回 " + won.format(m.tableRefund) + " 韩元。");
+
+    add(m.instantCount > 0,
+        "柜台退的钱可能被收回",
+        "出口一直没有确认，运营商之后可以把折扣请款到你的信用卡。请保持商品未拆封，也不要把保养品或化妆品从韩国寄回家。");
+
+    add(s.store === "dutyfree",
+        "免税店不是退税",
+        "没有 15,000 韩元门槛，也没有自助机这一步，但商品必须在入境审查后领取——除了韩国品牌的例外，市区订单到机场之前都不在你手上。");
+
+    add(s.store === "standard",
+        "没有单据就没有退税",
+        "退税单据必须在付款前、凭护照在柜台开立。结完帐再回头，或换一家分店，通常都开不出来。");
+
+    add(s.store !== "dutyfree",
+        "三个月，而且仍未拆封",
+        "商品必须在购买后三个月内离境，且不能使用。有东西留下没带走，之后买的东西也会失去现场退税。");
+
+    add(true,
+        "医美疗程已不适用",
+        "整形与皮肤科疗程的增值税退税，随 2025 年 12 月 31 日以前提供的服务结束。2026 年诊所开不出退税证明，不管仲介怎么说。");
+
+    return list.slice(0, 6);
+  }
+
+  /* ---------- route comparison for this receipt ---------- */
+  function routeRows(m){
+    var s = m.s;
+    var instant = s.store === "dutyfree" ? "—" :
+      (m.instantCount > 0 ? krw(m.refundPer * m.instantCount) + (m.instantCount < m.n ? "（" + m.instantCount + "／" + m.n + " 张）" : "") :
+        "不适用");
+    var airport = s.store === "dutyfree" ? "—" :
+      (m.airportCount > 0 ? krw(m.refundPer * m.airportCount) : "没有可申请的部分");
+    var duty = "价格已免税";
+
+    var instantNote = "免税店不走这条路";
+    if (s.store === "brand"){
+      if (m.a >= CFG.instantMax) instantNote = "单张收据须未满 1,000,000";
+      else if (s.passport === "photo") instantNote = "需要实体护照";
+      else if (m.instantCount < m.n) instantNote = "已达整趟上限";
+      else instantNote = "护照交柜台，商品保持未拆封";
+    } else if (s.store === "standard"){
+      instantNote = "这家店只开退税单据";
+    }
+
+    var rows = [
+      ["柜台（现场退税）", instant, instantNote],
+      ["仁川（机场退税）", airport, s.store === "dutyfree" ? "没有可退的金额" : "保留单据，大厅自助机，无上限"],
+      ["改买免税店", duty, s.store === "dutyfree" ? "没有退税步骤，入境审查后取货" : "没有 15,000 门槛，入境审查后取货"]
+    ];
+    return rows;
+  }
+
+  /* ---------- render ---------- */
+  function render(){
+    var s = readForm();
+    var m = buildModel(s);
+    var v = verdict(m);
+
+    var rows = [
+      ["收据金额，含税" + (m.n > 1 ? " × " + m.n : ""), krw(m.gross)],
+      ["其中内含的增值税（÷ 11）", krw(m.vatPer * m.n)],
+      ["退税表金额，已扣运营商手续费" + (m.n > 1 ? " × " + m.n : ""), krw(m.refundPer * (m.n - (s.store === "dutyfree" ? m.n : 0)))]
+    ];
+    if (s.store === "dutyfree") rows = [
+      ["支付的免税价" + (m.n > 1 ? " × " + m.n : ""), krw(m.gross)],
+      ["已扣除的增值税（约为此价格的 10%）", "−" + krw(m.gross * 0.1)],
+      ["可申请的退税", krw(0)]
+    ];
+
+    var rowsHtml = rows.map(function(r){
+      return "<tr><td>" + r[0] + "</td><td class=\"r\">" + r[1] + "</td></tr>";
+    }).join("");
+
+    var steps = checklist(m).map(function(x){ return "<li>" + x + "</li>"; }).join("");
+    var pits = pitfalls(m).map(function(p){
+      return "<li><b>" + p.t + "。</b> " + p.d + "</li>";
+    }).join("");
+
+    var routeHtml = routeRows(m).map(function(r){
+      return "<tr><td>" + r[0] + "<br><small style=\"color:#64748B\">" + r[2] + "</small></td><td class=\"r\">" + r[1] + "</td></tr>";
+    }).join("");
+
+    var tripNote = "";
+    if (s.store === "dutyfree"){
+      tripNote = "免税店 · 没有退税步骤 · 入境审查后在机场取货。";
+    } else if (m.instantCount === 0){
+      tripNote = "每张 " + krw(m.refundPer) + " · " + m.n + " 张收据" +
+        " · 机场退税没有上限，所以整趟上限不适用。";
+    } else if (m.other > 0){
+      tripNote = "这趟购物 " + krw(m.trip) + " · 其余消费让这几张收据还有 " + krw(m.headroom) + " 的 5,000,000 韩元现场退税额度。";
+    } else {
+      tripNote = "每张 " + krw(m.refundPer) + " · " + m.n + " 张收据 · 全部在 5,000,000 韩元现场退税上限内。";
+    }
+
+    document.getElementById("result").innerHTML =
+      "<div class=\"pick\">" +
+        "<p class=\"eyebrow\">" + (s.store === "dutyfree" ? "免税店" : "你的退税") + "</p>" +
+        "<h2>" + v.title + "</h2>" +
+        "<p class=\"why\">" + v.why + "</p>" +
+        "<div class=\"total\"><span class=\"krw\"><span class=\"u\">₩</span>" + won.format(Math.round(v.big)) + "</span>" +
+          "<span class=\"usd\">" + usd(v.big) + " " + v.label + "</span></div>" +
+        "<div class=\"stats\">" +
+          "<div class=\"stat\"><span>每张收据</span><b>" + krw(s.store === "dutyfree" ? m.gross * 0.1 / m.n : m.refundPer) + "</b></div>" +
+          "<div class=\"stat\"><span>" + (s.store === "dutyfree" ? "占价格" : "退税率") + "</span><b>" + (s.store === "dutyfree" ? "≈10%" : pct(m.rate)) + "</b></div>" +
+          "<div class=\"stat\"><span>收据张数</span><b>" + m.n + "</b></div>" +
+        "</div>" +
+        "<p class=\"cashnote\">" + tripNote + "</p>" +
+        "<div class=\"backup\">" +
+          "<span class=\"lbl\">在哪里申请</span>" +
+          "<div class=\"row\"><span class=\"nm\">" + v.routeName + "</span>" +
+            "<span class=\"pc\">" + krw(v.big) + "</span></div>" +
+          "<p class=\"bl\">" + v.routeNote + "</p>" +
+        "</div>" +
+      "</div>" +
+      "<div class=\"detail\">" +
+        "<h3>数字怎么来的</h3>" +
+        "<table><tbody>" + rowsHtml +
+          "<tr class=\"tr\"><td>预估退税额</td><td class=\"r\">" + krw(m.totalRefund) + "</td></tr></tbody></table>" +
+        "<h3>在哪里、怎么申请</h3>" +
+        "<ol class=\"check\">" + steps + "</ol>" +
+        "<h3>关键陷阱</h3>" +
+        "<ul class=\"pitfalls\">" + pits + "</ul>" +
+        "<h3>同一张收据，三种走法</h3>" +
+        "<div class=\"tbl-scroll\"><table><thead><tr><th>方式</th><th class=\"r\">退税</th></tr></thead><tbody>" +
+          routeHtml + "</tbody></table></div>" +
+        "<p class=\"assume\">Global Tax Free 退税表，2026 年 8 月；其他运营商可能差上几千韩元。" +
+          "上限：现场退税每张 15,000 韩元起、未满 1,000,000 韩元，每次入境合计 5,000,000 韩元。" +
+          "美元以 1 美元 = " + won.format(CFG.fx) + " 韩元计算。规则核对时间 2026 年 11 月 29 日。</p>" +
+      "</div>";
+
+    document.getElementById("sticky-name").textContent = v.routeName;
+    document.getElementById("sticky-k").textContent = s.store === "dutyfree" ? "价格已免税" : "预估退税额";
+    var st = document.getElementById("sticky-total");
+    st.textContent = s.store === "dutyfree" ? krw(m.gross * 0.1) : krw(m.totalRefund);
+    var big = document.querySelector("#result .total .krw");
+    [st, big].forEach(function(el){
+      if(!el) return;
+      el.classList.remove("flash");
+      void el.offsetWidth;
+      el.classList.add("flash");
+    });
+
+    document.querySelectorAll(".seg").forEach(function(el){
+      var input = el.querySelector("input");
+      el.classList.toggle("on", !!input && input.checked);
+    });
+  }
+
+  /* ---------- wire up ---------- */
+  var form = document.getElementById("form");
+  var customAmount = document.getElementById("amount-custom");
+  var tripTotal = document.getElementById("trip-total");
+
+  form.addEventListener("change", function(e){
+    if (e.target && e.target.name === "amount") customAmount.value = "";
+    render();
+  });
+  customAmount.addEventListener("input", function(){
+    if (customAmount.value !== ""){
+      var radios = form.querySelectorAll('input[name="amount"]');
+      for (var i = 0; i < radios.length; i++) radios[i].checked = false;
+    }
+    render();
+  });
+  tripTotal.addEventListener("input", render);
+
+  document.getElementById("reset").addEventListener("click", function(e){
+    e.preventDefault();
+    HTMLFormElement.prototype.reset.call(form);
+    customAmount.value = "";
+    tripTotal.value = "";
+    form.querySelector('input[name="amount"][value="150000"]').checked = true;
+    form.querySelector('input[name="store"][value="brand"]').checked = true;
+    form.querySelector('input[name="count"][value="1"]').checked = true;
+    form.querySelector('input[name="passport"][value="physical"]').checked = true;
+    render();
+  });
+
+  var sticky = document.getElementById("sticky");
+  function goToResult(){
+    document.getElementById("result-col").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  sticky.addEventListener("click", goToResult);
+  sticky.addEventListener("keydown", function(e){
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goToResult(); }
+  });
+
+  render();
+})();
+
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "韩国退税计算器 2026",
+      "url": "https://koreatripkit.github.io/zh-tw/tax-refund-calculator.html",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "zh-Hant",
+      "browserRequirements": "需要 JavaScript",
+      "description": "估算韩国购物收据的增值税退税金额、实际退税率，以及这笔消费能在结账柜台直接退、到机场退，还是属于免税店。",
+      "dateModified": "2026-11-29",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "按收据金额算出韩元与美元退税额",
+        "对照价格内含 9.09% 增值税的实际退税率",
+        "现场退税与机场退税的判断，含 2024 年放宽后的上限",
+        "护照、三个月期限与值机顺序等会让退税失效的陷阱",
+        "仁川机场第一、2号航站楼的退税位置与流程"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "退税真的会退我付的 10% 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。韩国价格已含增值税，所以 100,000 韩元收据里的税是 9,091 韩元（价格 ÷ 11），不是 10,000 韩元。退税运营商再从中保留约 15–34% 的核准手续费。按 Global Tax Free 的退税表，多数收据退回价格的 6–8%：100,000 韩元退 7,000、500,000 韩元退 35,000、1,000,000 韩元退 75,000。只有 6,000,000 韩元以上的收据才会到增值税的 90%。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以用护照照片代替正本吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "现场退税不行。店家以不含税价出售时必须确认护照，Olive Young 的英文公告要求实体护照——照片、复印件或电子身份证都不行。你也可以付全额、拿退税单据，但还是要带著正本：机场自助机会读取正本，海关也可能连同商品一起查验。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如果一张收据超过 1,000,000 韩元会怎样？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "失去的是现场退税，不是退税本身。柜台那条路只涵盖单笔未满 1,000,000 韩元的交易。付全额、拿单据，到机场申请，那里没有上限。甚至可能更划算：按退税表，999,999 韩元退 68,000，而 1,000,000 韩元退 75,000。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "已经在柜台退了，还要过海关吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "出口仍须确认。店家会以电子方式申报你的消费，所以多数游客可以直接通关，但海关可以指定查验，要求看护照与未使用的商品。请保持包装完整，情况允许就放在手提行李。若出口一直没有确认，退税款可以从你的信用卡扣回。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "免税店比申请退税便宜吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "要比最终价格，而不是看标签。免税店价格不含增值税与关税，所以之后不会退任何东西，也没有 15,000 韩元门槛——但市区店与网络订单必须在入境审查后到机场取货。遇到折扣时，国内店家加上 6–8% 退税仍可能更便宜，而且商品当场就在你包里，也还能退换。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

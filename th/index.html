@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>Korea Trip Kit 2026 — บัตรโดยสาร การคืนภาษี และแอปที่ใช้ได้จริง</title>
+<meta name="description" content="เครื่องมือฟรีสามอย่างสำหรับการมาเกาหลีครั้งแรก: ตัวช่วยเลือกบัตรโดยสารและการชำระเงิน เครื่องคำนวณการคืนภาษี และรายการแอปที่ตรวจสอบแล้วว่ายังใช้ได้แม้ไม่มีเบอร์โทรเกาหลีหรือบัตร ARC สร้างจากค่าโดยสาร กฎ และพฤติกรรมของแอปในปี 2026">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://koreatripkit.github.io/th/">
+<link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/">
+<link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/">
+<link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/">
+<link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/">
+<link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/">
+<link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/">
+<meta property="og:locale" content="th_TH">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Korea Trip Kit 2026 — บัตรโดยสาร การคืนภาษี และแอปที่ใช้ได้จริง">
+<meta property="og:description" content="เครื่องมือฟรีสามอย่างสำหรับการมาเกาหลีครั้งแรก ตรวจเทียบกับหน้าของผู้ให้บริการเมื่อพฤศจิกายน 2026">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFFFFF'/%3E%3Cg transform='translate(16 16) scale(0.62)'%3E%3Cpath d='M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z' fill='%23DC2626'/%3E%3Cpath d='M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z' fill='%232563EB'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2879207392914466" crossorigin="anonymous"></script>
+<style>
+  :root{
+    --ink:#0F172A;
+    --body:#334155;
+    --muted:#64748B;
+    --line:#E2E8F0;
+    --line-2:#CBD5E1;
+    --blue:#2563EB;
+    --blue-ink:#1D4ED8;
+    --wash:#F8FAFC;
+    --radius:10px;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:#FFFFFF;color:var(--body);
+    font-family:"Noto Sans Thai","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;line-height:1.62;letter-spacing:-0.011em;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3,h4{color:var(--ink);margin:0;letter-spacing:-0.025em;font-weight:650}
+  h1{font-size:46px;line-height:1.08;font-weight:700}
+  h2{font-size:25px;line-height:1.28;margin-bottom:8px}
+  h3{font-size:18px;line-height:1.35;margin:0}
+  p{margin:0 0 12px}
+  a{color:var(--blue-ink);text-decoration:none;border-bottom:1px solid rgba(37,99,235,.25)}
+  a:hover{border-bottom-color:var(--blue)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  .site-header{border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:5}
+  .site-header .wrap{padding:0 24px}
+  .brand-row{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:650;font-size:15px;letter-spacing:-0.02em;border-bottom:0}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
+  .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
+  .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a:hover{color:var(--ink)}
+  .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
+
+  .hero{padding-top:56px;padding-bottom:40px}
+  .kicker{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:600}
+  .hero p.lead{font-size:18px;line-height:1.55;color:var(--body);max-width:60ch;margin:18px 0 0}
+  .hero .verified{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--muted);margin-top:18px;letter-spacing:0}
+
+  .tools{border-top:1px solid var(--line);padding-top:32px;padding-bottom:14px}
+  .tools-head h2{margin:0}
+  .tools-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
+  .tools-head p{color:var(--muted);font-size:14px;margin:0}
+  .tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .tool{
+    display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:22px 20px 18px;
+    background:#fff;color:var(--body);border-bottom-width:1px;text-decoration:none;min-height:232px;
+    transition:border-color .14s ease,box-shadow .14s ease,transform .14s ease;
+  }
+  .tool:hover{border-color:var(--line-2);box-shadow:0 10px 28px -20px rgba(15,23,42,.45);transform:translateY(-1px)}
+  .tool-n{font-size:11.5px;font-weight:700;color:var(--blue);letter-spacing:.04em}
+  .tool h3{margin:10px 0 8px;font-size:19px;letter-spacing:-0.025em;color:var(--ink)}
+  .tool p{font-size:13.8px;line-height:1.5;color:var(--body);margin:0 0 14px}
+  .tool .go{margin-top:auto;font-size:13.5px;color:var(--blue-ink);font-weight:550;border-bottom:0}
+
+  section{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+  section:last-of-type{border-bottom:0}
+  .sec-head{max-width:66ch;margin-bottom:22px}
+  .sec-head p{color:var(--muted);margin:0;font-size:15px}
+
+  .check{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin:0;padding:0;list-style:none}
+  .check li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .check .n{font-size:11.5px;font-weight:700;color:var(--blue);padding-top:3px}
+  .check h4{font-size:14.8px;margin:0 0 3px;letter-spacing:-0.015em}
+  .check p{margin:0;font-size:13.8px;line-height:1.5;color:var(--body)}
+  .check b{color:var(--ink);font-weight:650}
+
+  .ad{margin:30px auto;max-width:var(--max);padding:0 24px}
+  .ad-inner{border:1px dashed var(--line-2);border-radius:6px;min-height:92px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;color:#94A3B8;font-size:11.5px;letter-spacing:.02em;text-align:center;padding:10px}
+  .ad-label{display:block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#94A3B8;margin-bottom:6px}
+
+  .about-strip{display:grid;grid-template-columns:1.4fr 1fr;gap:44px;align-items:start}
+  .about-strip p{font-size:14.5px;line-height:1.6;max-width:64ch}
+  .side{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--wash)}
+  .side h4{font-size:13px;margin:0 0 6px}
+  .side p{font-size:13px;line-height:1.55;margin:0 0 8px}
+  .side p:last-child{margin-bottom:0}
+
+  .site-footer{padding:32px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-footer p{max-width:74ch;line-height:1.6}
+  .foot-nav{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 14px}
+  .foot-nav a{color:var(--muted);border-bottom:0}
+  .foot-nav a:hover{color:var(--ink)}
+
+  @media (max-width:900px){
+    .tool-grid{grid-template-columns:minmax(0,1fr)}
+    .tool{min-height:0;padding:18px 18px 16px}
+    .tools-head{display:block}
+    .tools-head p{margin-top:2px}
+    .check{grid-template-columns:1fr}
+    .about-strip{grid-template-columns:1fr;gap:22px}
+    h1{font-size:34px}
+    .hero{padding-top:36px;padding-bottom:26px}
+    .hero p.lead{font-size:16px}
+    .hero p.lead{font-size:16px}
+  }
+  @media (max-width:600px){
+    .wrap{padding:0 18px}
+    .site-header .wrap{padding:0 18px}
+    .brand-row{height:52px}
+    .brand{font-size:14px}
+    .header-meta{font-size:11px}
+    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
+    .site-nav a{padding:8px 0 7px}
+    .hero{padding-top:26px;padding-bottom:22px}
+    .kicker{margin-bottom:10px;font-size:10.5px}
+    h1{font-size:27px;line-height:1.16;letter-spacing:-0.03em}
+    .hero p.lead{font-size:15px;line-height:1.5;margin-top:12px}
+    .hero .verified{font-size:11px;margin-top:12px;gap:2px 12px}
+    section{padding:30px 0}
+    h2{font-size:21px}
+    .check li{padding:13px 0}
+    .ad{padding:0 18px;margin:22px auto}
+    .ad-inner{min-height:80px}
+  }
+
+  /* Korean editorial accents — Gyeongbokgung hero watermark + taegeuk mark */
+  .hero{position:relative;overflow:hidden;isolation:isolate;padding-left:24px;padding-right:24px}
+  .hero > :not(.hero-wm){position:relative;z-index:1}
+  .hero-wm{position:absolute;z-index:0;right:-2px;bottom:0;width:auto;height:min(90%,220px);
+    color:#0F172A;opacity:.07;pointer-events:none;user-select:none;-webkit-user-select:none}
+  .brand-mark{width:17px;height:17px;flex:none;display:block}
+  @media (max-width:900px){
+    .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
+  }
+  @media (max-width:600px){
+    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+  }
+
+  /* Home: one restrained taegeuk accent rule, blue then red */
+  .tools-head h2::before,.sec-head h2::before{
+    content:"";display:block;width:38px;height:2px;border-radius:2px;margin-bottom:12px;
+    background:linear-gradient(90deg,#2563EB 0 50%,#DC2626 50% 100%);
+  }
+
+  /* ---------- language switch (compact dropdown, shared with zh-tw/zh-cn) ---------- */
+  .header-right{display:flex;align-items:center;gap:12px;min-width:0}
+  .lang-dd{position:relative;flex:none}
+  .lang-btn{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;
+    border:1px solid var(--line);background:#fff;border-radius:7px;color:var(--ink);
+    font:inherit;font-size:12px;line-height:1;cursor:pointer;letter-spacing:0;white-space:nowrap;
+    -webkit-tap-highlight-color:transparent}
+  .lang-btn:hover{border-color:var(--line-2);background:var(--wash)}
+  .lang-btn .globe{font-size:12px;line-height:1;opacity:.7}
+  .lang-btn .caret{font-size:10px;color:var(--muted);margin-left:1px}
+  .lang-dd.open .lang-btn{border-color:var(--line-2);background:var(--wash)}
+  .lang-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:60;min-width:158px;margin:0;
+    padding:5px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    box-shadow:0 12px 30px -18px rgba(15,23,42,.45);display:none}
+  .lang-dd.open .lang-menu{display:block}
+  .lang-menu li{margin:0}
+  .lang-menu a{display:block;padding:7px 9px;border-bottom:0;border-radius:6px;font-size:13px;
+    color:var(--body);white-space:nowrap;line-height:1.4}
+  .lang-menu a:hover{background:var(--wash);color:var(--ink)}
+  .lang-menu a.on{color:var(--ink);font-weight:650;background:var(--wash)}
+  .lang-menu a.on::after{content:"✓";float:right;color:var(--blue);font-size:11px;margin-left:10px;
+    font-family:"Noto Sans Symbols 2","Segoe UI Symbol","Apple Symbols",sans-serif}
+  @media (max-width:820px){.header-meta{display:none}.brand-row{gap:10px}}
+  @media (max-width:600px){.lang-btn{height:28px;padding:0 8px;font-size:11.5px}.lang-menu{min-width:148px}}
+  @media (max-width:360px){.lang-btn{font-size:11px;gap:4px;padding:0 7px}}
+
+  /* ---------- Thai typography ---------- */
+  body{line-height:1.78;letter-spacing:0}
+  h1,h2,h3,h4,summary,.brand,.hero p.lead,.pick h2,.tool h3,.why,.stat b,.cta-title{letter-spacing:0}
+  h1{line-height:1.34}
+  h2{line-height:1.5}
+  h3,h4{line-height:1.55}
+  p,li,dd,td,small{line-height:1.75}
+  .kicker{letter-spacing:.02em}
+  .eyebrow,.f-lab,.stat span,.backup .lbl,.phase{letter-spacing:.02em}
+  .site-nav a,.foot-nav a{line-height:1.5}
+  .lang-menu{padding:5px 5px 10px}
+  .lang-menu a{line-height:2;padding:8px 9px 10px}
+  .check li,.rule,.app{padding-top:16px;padding-bottom:16px}
+  .seg .t{line-height:1.45}
+  .seg .s{line-height:1.45}
+  .app-what,.app-note,.app-pit{line-height:1.65}
+  .total .krw{line-height:1.25}
+  @media (max-width:600px){h1{line-height:1.38}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-row">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
+            <div class="header-right">
+        <div class="header-meta">อัปเดต 29 พ.ย. 2026</div>
+        <div class="lang-dd" id="lang-dd">
+          <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="ภาษา"><span class="globe" aria-hidden="true">🌐</span><span class="cur">ภาษาไทย</span><span class="caret" aria-hidden="true">▾</span></button>
+          <ul class="lang-menu" id="lang-menu"><li><a href="../index.html">English</a></li><li><a href="../ja/index.html">日本語</a></li><li><a href="../zh-tw/index.html">繁體中文</a></li><li><a href="../zh-cn/index.html">简体中文</a></li><li><a href="../vi/index.html">Tiếng Việt</a></li><li><a href="index.html" class="on" aria-current="page">ภาษาไทย</a></li></ul>
+        </div>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="เว็บไซต์">
+      <a href="index.html" class="on" aria-current="page">หน้าแรก</a>
+      <a href="transit-card-picker.html">บัตรโดยสาร</a>
+      <a href="tax-refund-calculator.html">คืนภาษี</a>
+      <a href="essential-apps-korea.html">แอป</a>
+      <a href="about.html">เกี่ยวกับ</a>
+      <a href="contact.html">ติดต่อ</a>
+      <a href="privacy.html">ความเป็นส่วนตัว</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <svg class="hero-wm" viewBox="0 0 640 290" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M180 20 Q320 16 460 20"/>
+    <path d="M180 20 c-8 -2 -12 -5 -15 -10 M460 20 c8 -2 12 -5 15 -10"/>
+    <path d="M180 20 C150 32 100 44 52 52"/>
+    <path d="M460 20 C490 32 540 44 588 52"/>
+    <path d="M52 52 C130 72 230 78 320 78 C410 78 510 72 588 52 L588 59 C510 79 410 85 320 85 C230 85 130 79 52 59 Z"/>
+    <path d="M52 52 c-7 -1 -12 -4 -16 -9 M588 52 c7 -1 12 -4 16 -9"/>
+    <path d="M130 92 H510 M130 126 H510"/>
+    <path d="M194 92 V126 M257 92 V126 M320 92 V126 M384 92 V126 M447 92 V126"/>
+    <path d="M130 126 C112 134 74 142 30 150"/>
+    <path d="M510 126 C528 134 566 142 610 150"/>
+    <path d="M30 150 C110 174 220 182 320 182 C420 182 530 174 610 150 L610 157 C530 181 420 189 320 189 C220 189 110 181 30 157 Z"/>
+    <path d="M30 150 c-7 -1 -12 -4 -16 -9 M610 150 c7 -1 12 -4 16 -9"/>
+    <path d="M130 199 H510"/>
+    <path d="M130 199 V250 M206 199 V250 M282 199 V250 M358 199 V250 M434 199 V250 M510 199 V250"/>
+    <path d="M112 250 H528"/>
+    <path d="M290 250 V266 H350 V250"/>
+    <path d="M296 250 V260 H344 V250"/>
+    <path d="M96 266 H544"/>
+    <path d="M82 282 H558"/>
+  </svg>
+    <p class="kicker">สำหรับผู้มาเกาหลีครั้งแรก</p>
+    <h1>เกาหลี โดยไม่ต้องเดา</h1>
+    <p class="lead">เครื่องมือสามอย่างสำหรับเรื่องที่ทำให้นักท่องเที่ยวเสียเงินและเวลาจริง ๆ: ควรซื้อบัตรโดยสารแบบไหน เงินช้อปปิ้งได้คืนเท่าไรที่สนามบิน และแอปไหนที่ให้คุณเข้าใช้งานได้ สร้างจากค่าโดยสารและกฎปี 2026 ไม่ใช่คู่มือที่เขียนไว้ปี 2019</p>
+    <div class="verified">
+      <span>ตรวจราคาและกฎเมื่อ 25–29 พฤศจิกายน 2026</span>
+      <span>โซลและทั่วประเทศ</span>
+      <span>ฟรี ไม่ต้องสมัคร</span>
+    </div>
+  </div>
+
+  <div class="wrap tools" id="tools">
+    <div class="tools-head">
+      <h2 style="font-size:20px">เลือกเครื่องมือ</h2>
+      <p>แต่ละอย่างเปิดด้วยการแตะครั้งเดียว ใช้บนมือถือ และไม่ต้องมีบัญชี</p>
+    </div>
+    <div class="tool-grid">
+      <a class="tool" href="transit-card-picker.html">
+        <span class="tool-n">01</span>
+        <h3>ตัวช่วยเลือกบัตรโดยสาร</h3>
+        <p>T-money, บัตร Climate Card, WOWPASS หรือ NAMANE — แตะห้าครั้งก็เห็นชุดที่ถูกที่สุดสำหรับจำนวนวัน จำนวนเที่ยว และการไปสนามบินของคุณ</p>
+        <span class="go">เปิดตัวช่วย →</span>
+      </a>
+      <a class="tool" href="tax-refund-calculator.html">
+        <span class="tool-n">02</span>
+        <h3>เครื่องคำนวณการคืนภาษี</h3>
+        <p>คุณได้เงินคืนจริงเท่าไรจากการซื้อหนึ่งครั้ง ทั้งในวอนและดอลลาร์ — และควรรับที่แคชเชียร์หรือไปขอที่สนามบิน</p>
+        <span class="go">เปิดเครื่องคำนวณ →</span>
+      </a>
+      <a class="tool" href="essential-apps-korea.html">
+        <span class="tool-n">03</span>
+        <h3>ตารางแอปจำเป็น</h3>
+        <p>16 แอปที่สำคัญ กรองตามกำแพงที่คุณติดอยู่: ไม่มีเบอร์เกาหลี ไม่มี ARC หรือมีแต่บัตรต่างประเทศ</p>
+        <span class="go">เปิดตารางแอป →</span>
+      </a>
+    </div>
+  </div>
+
+  <section id="checklist">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>เช็กลิสต์เที่ยวเกาหลี 2026 ฉบับเร็ว</h2>
+        <p>สิบเรื่องที่ควรจัดการก่อนเครื่องลง ลำดับสำคัญมาก เพราะแต่ละขั้นปลดล็อกขั้นถัดไป</p>
+      </div>
+      <ul class="check">
+        <li><span class="n">01</span><div><h4>ตรวจว่าคุณต้องทำ K-ETA หรือไม่</h4><p>การยกเว้นชั่วคราวสำหรับ 22 ประเทศที่ได้รับยกเว้นวีซ่า รวมถึงสหรัฐฯ และสหราชอาณาจักร มีผลถึง <b>31 ธันวาคม 2027</b> ตรวจยืนยันที่ k-eta.go.kr ไม่ต้องใช้ "ตัวแทน" จากบุคคลที่สาม</p></div></li>
+        <li><span class="n">02</span><div><h4>ยื่น e-Arrival Card ฟรี</h4><p>แบบฟอร์มเปิดให้ยื่นสามวันก่อนถึงเกาหลีตามเวลาเกาหลี ที่ e-arrivalcard.go.kr และใช้แทนแบบฟอร์มกระดาษ ผู้ถือ K-ETA หรือบัตรพำนักไม่ต้องยื่น</p></div></li>
+        <li><span class="n">03</span><div><h4>ติดตั้งแอปตั้งแต่ที่บ้าน</h4><p>NAVER Map, KakaoMap, Papago พร้อมชุดออฟไลน์ภาษาเกาหลี, k.ride หรือ Uber ทำผ่าน Wi-Fi ตอนที่เบอร์โทรของคุณยังรับ SMS ได้</p></div></li>
+        <li><span class="n">04</span><div><h4>เก็บเบอร์ที่รับ SMS ได้</h4><p>eSIM แบบข้อมูลอย่างเดียวไม่มีเบอร์ เลขยืนยันจึงมาไม่ถึง เก็บ SIM ที่บ้านให้รับข้อความได้ หรือซื้อ SIM แบบโทรออกที่สนามบิน</p></div></li>
+        <li><span class="n">05</span><div><h4>เลือกบัตรโดยสาร</h4><p>อยู่โซลสามวันขึ้นไป? ลองเทียบบัตร Climate Card กับการจ่ายตามเที่ยว <a href="transit-card-picker.html">ตัวช่วยเลือกบัตร</a> ทำให้เสร็จในห้าครั้งแตะ</p></div></li>
+        <li><span class="n">06</span><div><h4>เผื่อเงินสดไว้ แม้คุณจะใช้แต่บัตร</h4><p>ประตูตรวจตั๋วไม่รับบัตรแตะจากต่างประเทศ และการเติม T-money ต้องใช้เงินวอน WOWPASS หรือเงินสด ₩50,000 แก้ปัญหานี้ได้</p></div></li>
+        <li><span class="n">07</span><div><h4>รู้ยอดขั้นต่ำที่ขอคืนภาษีได้</h4><p>การคืนภาษีเริ่มที่ ₩15,000 ต่อใบเสร็จ และคุณต้องมี <b>พาสปอร์ตเล่มจริง</b> ที่แคชเชียร์ — รูปถ่ายใช้ไม่ได้ <a href="tax-refund-calculator.html">ลองคำนวณดู</a>.</p></div></li>
+        <li><span class="n">08</span><div><h4>จองรถไฟระยะไกลแต่เนิ่น ๆ</h4><p>ตั๋ว KTX เปิดขายล่วงหน้าสองเดือนเวลา 07:00 ตั้งแต่ 1 ตุลาคม 2026 เว็บ Korail ภาษาอังกฤษไม่ต้องมีบัญชี แค่มีอีเมลและรหัสผ่าน</p></div></li>
+        <li><span class="n">09</span><div><h4>บันทึกเบอร์ช่วยเหลือ</h4><p>1330 คือสายด่วนท่องเที่ยวเกาหลี มีภาษาอังกฤษตลอด 24 ชั่วโมง 112 สำหรับตำรวจ 119 สำหรับดับเพลิงและรถพยาบาล</p></div></li>
+        <li><span class="n">10</span><div><h4>เก็บที่อยู่ของคุณเป็นภาษาเกาหลี</h4><p>คนขับแท็กซี่ แอปส่งของ และเคาน์เตอร์โรงแรมต่างต้องการที่อยู่ภาษาเกาหลี บันทึกไว้เป็นโน้ตและภาพหน้าจอก่อนต้องใช้</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Ad unit slot, hidden until AdSense approval. Paste the ad unit here and uncomment.
+  <div class="ad">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-inner" id="ad-home">AdSense slot — below the checklist (responsive, 1 unit)</div>
+  </div>
+  -->
+
+  <section id="about-strip">
+    <div class="wrap about-strip">
+      <div>
+        <h2 style="font-size:21px">ทำไมใช้ตัวเลขชุดนี้ ไม่ใช่ชุดที่เจอในเว็บอื่น</h2>
+        <p>เกาหลีเปลี่ยนกฎสำหรับนักท่องเที่ยวบ่อยกว่าคู่มือของตัวเอง บัตร Climate Card เสียแพ็ก 30 วันไป T-money บนมือถือเปิดช่องทางสำหรับชาวต่างชาติในมีนาคม 2026 CatchTable เริ่มคิดค่าคิวระยะไกลในพฤศจิกายน และ Google Maps ยังนำทางเดินเท้าไม่ได้ คู่มือภาษาอังกฤษส่วนใหญ่ยังอธิบายระบบเก่า</p>
+        <p>ทุกตัวเลขในเว็บนี้ตรวจเทียบกับหน้าของผู้ให้บริการเองหรือประกาศทางการที่มีวันที่ และทุกหน้าระบุวันที่ตรวจ เมื่อแหล่งทางการสองแห่งขัดกัน หน้าจะบอกไว้ เมื่อยืนยันไม่ได้ หน้าจะเขียนว่า "ยังไม่ยืนยัน" แทนการเดา</p>
+        <p><a href="about.html">เว็บนี้ทำขึ้นอย่างไร</a> · <a href="contact.html">แจ้งการเปลี่ยนแปลงหรือข้อผิดพลาด</a></p>
+      </div>
+      <div class="side">
+        <h4>เว็บนี้ไม่ใช่อะไร</h4>
+        <p>ไม่มีความเกี่ยวข้องกับผู้ให้บริการรถโดยสาร บริษัทแผนที่ หรือแพลตฟอร์มจองใด ๆ ไม่ใช่บริษัททัวร์: ไม่มีการจองสิ่งใดในชื่อของคุณที่นี่</p>
+        <p>ไม่ให้คำแนะนำเรื่องวีซ่า กฎหมาย การแพทย์ หรือการเงิน สำหรับคำถามเรื่องตรวจคนเข้าเมือง ใช้ Hi Korea หรือสถานทูตเกาหลีที่ใกล้ที่สุด</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Korea Trip Kit เป็นไกด์อิสระที่อธิบายด้านปฏิบัติของการมาเที่ยวเกาหลี — บัตรโดยสาร การคืนภาษี แอป และกฎที่ทำให้นักท่องเที่ยวพลาดได้ง่าย ค่าโดยสาร ค่าธรรมเนียม และพฤติกรรมของแอปอาจเปลี่ยนโดยไม่แจ้งล่วงหน้า ควรตรวจหน้าของผู้ให้บริการในวันที่คุณเดินทาง ลิงก์ขาออกบางลิงก์เป็นลิงก์พันธมิตร ซึ่งอาจทำให้เว็บไซต์นี้ได้รับค่าคอมมิชชันโดยที่คุณไม่ต้องจ่ายเพิ่ม</p>
+    <div class="foot-nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="transit-card-picker.html">บัตรโดยสาร</a>
+      <a href="tax-refund-calculator.html">คืนภาษี</a>
+      <a href="essential-apps-korea.html">แอป</a>
+      <a href="about.html">เกี่ยวกับ</a>
+      <a href="contact.html">ติดต่อ</a>
+      <a href="privacy.html">ความเป็นส่วนตัว</a>
+    </div>
+    <p style="margin-top:10px">Korea Trip Kit · อัปเดต 29 พฤศจิกายน 2026</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@type": "WebSite",
+  "name": "Korea Trip Kit",
+  "alternateName": "Korea Trip Kit 2026",
+  "url": "https://koreatripkit.github.io/th/",
+  "inLanguage": "th",
+  "description": "เครื่องมือฟรีสำหรับนักท่องเที่ยวที่จะมาเกาหลี: ตัวช่วยเลือกบัตรโดยสารและการชำระเงิน เครื่องคำนวณการคืนภาษี และตารางแอปจำเป็นที่ตรวจสอบแล้ว",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Korea Trip Kit"
+  },
+  "hasPart": [
+    {
+      "@type": "WebPage",
+      "name": "ตัวช่วยเลือกบัตรโดยสาร",
+      "url": "https://koreatripkit.github.io/th/transit-card-picker.html"
+    },
+    {
+      "@type": "WebPage",
+      "name": "เครื่องคำนวณการคืนภาษี",
+      "url": "https://koreatripkit.github.io/th/tax-refund-calculator.html"
+    },
+    {
+      "@type": "WebPage",
+      "name": "ตารางแอปจำเป็น",
+      "url": "https://koreatripkit.github.io/th/essential-apps-korea.html"
+    }
+  ],
+  "@context": "https://schema.org"
+}
+</script>
+
+<script>
+(function(){var d=document.getElementById("lang-dd");if(!d)return;var b=document.getElementById("lang-btn");function c(){d.classList.remove("open");b.setAttribute("aria-expanded","false");}b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});document.addEventListener("click",function(e){if(!d.contains(e.target))c();});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c();b.focus();}});})();
+</script>
+</body>
+</html>
