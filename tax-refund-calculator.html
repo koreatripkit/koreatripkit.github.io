@@ -20,7 +20,7 @@
 <meta property="og:description" content="One receipt in, the real refund out: the table amount, the effective rate, and whether you claim it at the till or at Incheon Airport.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFFFFF'/%3E%3Cg transform='translate(16 16) scale(0.62)'%3E%3Cpath d='M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z' fill='%23DC2626'/%3E%3Cpath d='M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z' fill='%232563EB'/%3E%3C/g%3E%3C/svg%3E">
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2879207392914466" crossorigin="anonymous"></script>
@@ -49,7 +49,7 @@
     margin:0;
     background:#FFFFFF;
     color:var(--body);
-    font-family:"WonGlyph","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-family:"WonGlyph","Plus Jakarta Sans","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
     font-size:16px;
     line-height:1.62;
     letter-spacing:-0.011em;
@@ -339,6 +339,122 @@
   @media (max-width:600px){.lang-btn{height:28px;padding:0 8px;font-size:11.5px}.lang-menu{min-width:148px}}
   @media (max-width:360px){.lang-btn{font-size:11px;gap:4px;padding:0 7px}}
 
+/* === Readable Typography Boost 2026-11-29 === — contrast + size pass, mirrors preview_readable.html === */
+
+:root{--ink:#0B1220;--body:#1E293B;--muted:#475569}
+body{color:var(--body);font-size:17px;line-height:1.65}
+p{margin:0 0 14px}
+h1,h2,h3,h4{color:var(--ink)}
+h1{font-size:48px;font-weight:800;letter-spacing:-0.03em;line-height:1.08}
+h2{font-size:27px;font-weight:800;letter-spacing:-0.025em;line-height:1.25}
+h3{font-weight:750}
+.brand{font-size:16.5px;font-weight:800}
+.header-meta{font-size:12.5px;color:#475569}
+.site-nav{font-size:15px;font-weight:600}
+.site-nav a{color:#334155;font-weight:600}
+.site-nav a.on{color:var(--ink);font-weight:800}
+.kicker{font-size:12px;color:#475569;font-weight:700}
+.hero p.lead{font-size:19.5px;line-height:1.58;color:#1E293B;font-weight:450}
+.verified,.hero .verified{font-size:13.5px;color:#475569;font-weight:500}
+.sec-head p{font-size:16px;color:#334155}
+.site-footer{font-size:13.5px;color:#475569}
+.site-footer p{line-height:1.65}
+.foot-nav a{color:#475569;font-weight:500}
+@media (max-width:900px){
+  h1{font-size:36px;line-height:1.12}
+  h2{font-size:23px}
+  .hero p.lead{font-size:17.5px}
+  .sec-head p{font-size:15.5px}
+}
+@media (max-width:600px){
+  h1{font-size:34px;line-height:1.13}
+  h2{font-size:22px}
+  .brand{font-size:16px}
+  .site-nav{font-size:13px}
+  .site-nav a{font-size:13px}
+  .hero p.lead{font-size:16.8px;line-height:1.55}
+  .kicker{font-size:11px}
+}
+
+.q-n{font-size:12.5px;font-weight:800;color:var(--blue)}
+.q-t{font-size:16.5px;font-weight:700;color:var(--ink);line-height:1.35}
+.q-hint{font-size:14px;color:#475569;line-height:1.5}
+.seg .t{font-size:15.5px;font-weight:600;line-height:1.3}
+.seg .s{font-size:13px;color:#475569;line-height:1.4}
+.seg-days .s,.seg-amount .s,.seg-count .s{font-size:11.5px;color:#475569}
+.seg-quad .s,.seg-rows .s{color:#334155}
+.reset{font-size:14px;color:#475569}
+.eyebrow{font-size:12px;color:var(--blue);font-weight:800}
+.pick h2{font-size:25px;font-weight:800}
+.why{font-size:16px;line-height:1.6;color:#1E293B}
+.total .krw{font-size:36px;font-weight:800}
+.total .usd{font-size:15px;color:#475569}
+.stat span{font-size:12px;color:#475569}
+.stat b{font-size:15.5px}
+.cashnote{font-size:14px;line-height:1.55;color:#475569}
+.backup .lbl{font-size:11.5px;color:#475569}
+.backup .nm,.backup .pc{font-size:15px}
+.backup .bl{font-size:13.5px;line-height:1.5;color:#475569}
+table{font-size:15.5px}
+th{font-size:13px;font-weight:700;color:var(--ink)}
+td{font-size:15px;color:#1E293B}
+.cards-table td{font-size:15px;line-height:1.5;color:#1E293B}
+.cards-table td::before{font-size:11.5px;color:#475569}
+.cards-table td.c-name{font-size:16px;color:var(--ink)}
+.cards-table td b{font-size:15.5px;color:var(--ink)}
+.cards-table small{font-size:13px;color:#475569}
+ol.check li,ul.pitfalls li{font-size:15.5px;line-height:1.58;color:#1E293B}
+.assume{font-size:13.5px;color:#475569;line-height:1.6}
+.rule-n{font-size:12.5px;font-weight:800}
+.rule h4{font-size:15.5px;font-weight:700}
+.rule p{font-size:15.5px;line-height:1.58;color:#1E293B}
+.faq summary{font-size:17px;font-weight:650;color:var(--ink)}
+.faq details p{font-size:15.5px;line-height:1.65;color:#1E293B}
+.sources{font-size:13.5px;color:#475569;line-height:1.6}
+.tnote{font-size:13.5px;color:#475569;line-height:1.6}
+.cta-title{font-size:16px;font-weight:700}
+.cta-sub{font-size:13.5px;color:#475569}
+.cta-row .go{font-size:15px;font-weight:700}
+.field input{font-size:17px;font-weight:600}
+.field .lbl{font-size:12.5px;color:#475569}
+.field .cur{font-size:16px;color:#475569}
+small{font-size:14px;line-height:1.6}
+.app h3{font-size:18px;font-weight:750}
+.f-lab{font-size:12px;color:#475569;letter-spacing:.07em}
+.app-cat{font-size:11.5px;color:#475569}
+.app-what{font-size:15.5px;line-height:1.58;color:#1E293B}
+.app-fit dt{font-size:11.5px;color:#475569}
+.app-fit dd{font-size:14.5px;line-height:1.5;color:var(--ink)}
+.app-note{font-size:14.5px;line-height:1.58;color:#1E293B}
+.app-pit{font-size:14.2px;line-height:1.55;color:#1E293B}
+.app-link{font-size:14px}
+.wall h3{font-size:17px;font-weight:750}
+.wall p{font-size:15.5px;line-height:1.6;color:#1E293B}
+.wall .gets{font-size:14px;color:#475569}
+.count{font-size:14.5px;color:#475569}
+.count .alt{font-size:14.5px}
+.sticky-bar .k{font-size:11px;color:#475569}
+.sticky-bar .v{font-size:14.5px}
+.sticky-bar .sum{font-size:18px;font-weight:800}
+@media (max-width:900px){
+  .q-t{font-size:16px}
+  .why{font-size:15.5px}
+}
+@media (max-width:600px){
+  .q-t{font-size:15.5px;line-height:1.35}
+  .q-hint{font-size:13.5px}
+  .seg .t{font-size:15px}
+  .seg .s{font-size:12.5px}
+  .why{font-size:15.5px}
+  .cards-table td{font-size:14.5px}
+  .cards-table td.c-name{font-size:15.5px}
+  ol.check li,ul.pitfalls li{font-size:15px}
+  .app h3{font-size:17px}
+  .app-what{font-size:15px}
+  .app-note{font-size:14px}
+  .pick h2{font-size:22px}
+  .total .krw{font-size:33px}
+}
 </style>
 </head>
 <body>

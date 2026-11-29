@@ -24,7 +24,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFFFFF'/%3E%3Cg transform='translate(16 16) scale(0.62)'%3E%3Cpath d='M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z' fill='%23DC2626'/%3E%3Cpath d='M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z' fill='%232563EB'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2879207392914466" crossorigin="anonymous"></script>
 <style>
@@ -44,7 +44,7 @@
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{
     margin:0;background:#FFFFFF;color:var(--body);
-    font-family:"Noto Sans SC","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-family:"Plus Jakarta Sans","Noto Sans SC","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
     font-size:16px;line-height:1.62;letter-spacing:-0.011em;
     -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   }
@@ -209,6 +209,71 @@
   @media (max-width:820px){.header-meta{display:none}.brand-row{gap:10px}}
   @media (max-width:600px){.lang-btn{height:28px;padding:0 8px;font-size:11.5px}.lang-menu{min-width:148px}}
   @media (max-width:360px){.lang-btn{font-size:11px;gap:4px;padding:0 7px}}
+/* === Readable Typography Boost 2026-11-29 === — contrast + size pass, mirrors preview_readable.html === */
+
+:root{--ink:#0B1220;--body:#1E293B;--muted:#475569}
+body{color:var(--body);font-size:17px;line-height:1.65}
+p{margin:0 0 14px}
+h1,h2,h3,h4{color:var(--ink)}
+h1{font-size:48px;font-weight:800;letter-spacing:-0.03em;line-height:1.08}
+h2{font-size:27px;font-weight:800;letter-spacing:-0.025em;line-height:1.25}
+h3{font-weight:750}
+.brand{font-size:16.5px;font-weight:800}
+.header-meta{font-size:12.5px;color:#475569}
+.site-nav{font-size:15px;font-weight:600}
+.site-nav a{color:#334155;font-weight:600}
+.site-nav a.on{color:var(--ink);font-weight:800}
+.kicker{font-size:12px;color:#475569;font-weight:700}
+.hero p.lead{font-size:19.5px;line-height:1.58;color:#1E293B;font-weight:450}
+.verified,.hero .verified{font-size:13.5px;color:#475569;font-weight:500}
+.sec-head p{font-size:16px;color:#334155}
+.site-footer{font-size:13.5px;color:#475569}
+.site-footer p{line-height:1.65}
+.foot-nav a{color:#475569;font-weight:500}
+@media (max-width:900px){
+  h1{font-size:36px;line-height:1.12}
+  h2{font-size:23px}
+  .hero p.lead{font-size:17.5px}
+  .sec-head p{font-size:15.5px}
+}
+@media (max-width:600px){
+  h1{font-size:34px;line-height:1.13}
+  h2{font-size:22px}
+  .brand{font-size:16px}
+  .site-nav{font-size:13px}
+  .site-nav a{font-size:13px}
+  .hero p.lead{font-size:16.8px;line-height:1.55}
+  .kicker{font-size:11px}
+}
+
+.tools-head p{font-size:15.5px;color:#334155}
+.tool-n{font-size:13px;font-weight:800}
+.tool h3{font-size:21px;font-weight:800;letter-spacing:-0.025em}
+.tool p{font-size:15.5px;line-height:1.58;color:#1E293B}
+.tool .go{font-size:15px;font-weight:700}
+.check .n{font-size:12.5px;font-weight:800}
+.check h4{font-size:16.5px;font-weight:700;letter-spacing:-0.015em}
+.check p{font-size:15.5px;line-height:1.58;color:#1E293B}
+.check b{font-weight:700;color:var(--ink)}
+.about-strip p{font-size:16px;line-height:1.62;color:#1E293B}
+.side h4{font-size:14.5px}
+.side p{font-size:14.5px;line-height:1.6;color:#334155}
+.ad-label,.ad-inner{color:#64748B}
+@media (max-width:900px){
+  .tool h3{font-size:20px}
+  .tool p{font-size:15.2px}
+}
+@media (max-width:600px){
+  .hero{padding-top:20px;padding-bottom:18px}
+  .tools-head{margin-bottom:14px}
+  .tool h3{font-size:20px}
+  .tool p{font-size:15.2px;line-height:1.55}
+  .tool .go{font-size:14.5px}
+  .check h4{font-size:16px}
+  .check p{font-size:15.2px}
+  .about-strip p{font-size:15.5px}
+  .side p{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -267,7 +332,7 @@
 
   <div class="wrap tools" id="tools">
     <div class="tools-head">
-      <h2 style="font-size:20px">挑一个工具</h2>
+      <h2>挑一个工具</h2>
       <p>点开就能用，手机上也能操作，不需要账号。</p>
     </div>
     <div class="tool-grid">
@@ -323,7 +388,7 @@
   <section id="about-strip">
     <div class="wrap about-strip">
       <div>
-        <h2 style="font-size:21px">为什么是这些数字，而不是别的网站上的那些</h2>
+        <h2>为什么是这些数字，而不是别的网站上的那些</h2>
         <p>韩国改游客规则的速度比改旅游书快。气候同行卡的 30 日票在 2026 年取消，Mobile T-money 于 2026 年 3 月开了外国人通道，CatchTable 从 11 月起对远程等位收费，而 Google 地图到现在还是无法规划步行路线。多数中文指南写的仍是旧制度。</p>
         <p>本站每个数字都对照过运营单位自己的页面，或有日期的官方公告，每一页都标注核对日期。两份官方资料互相矛盾时，页面会如实说明。无法确认的地方，我们写“未确认”，而不是猜一个答案。</p>
         <p><a href="about.html">这个网站是怎么搭建的</a> · <a href="contact.html">反馈变动或错误</a></p>
