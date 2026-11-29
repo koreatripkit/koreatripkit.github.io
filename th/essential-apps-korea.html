@@ -72,7 +72,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -190,8 +190,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:22px;padding-bottom:18px}
     .kicker{margin-bottom:9px;font-size:10.5px}
     h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
@@ -256,8 +256,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* ---------- language switch (compact dropdown, shared with zh-tw/zh-cn) ---------- */
@@ -325,10 +325,7 @@
       <a href="transit-card-picker.html">บัตรโดยสาร</a>
       <a href="tax-refund-calculator.html">คืนภาษี</a>
       <a href="essential-apps-korea.html" class="on" aria-current="page">แอป</a>
-      <a href="about.html">เกี่ยวกับ</a>
-      <a href="contact.html">ติดต่อ</a>
-      <a href="privacy.html">ความเป็นส่วนตัว</a>
-    </nav>
+      </nav>
   </div>
 </header>
 
@@ -400,7 +397,7 @@
             <div><dt>ARC</dt><dd>ไม่ต้องใช้</dd></div>
             <div><dt>การชำระเงิน</dt><dd>ฟรี</dd></div>
           </dl>
-          <p class="app-note">แบบฟอร์มเปิดให้ยื่นสามวันก่อนถึงตามเวลาเกาหลี ที่ e-arrivalcard.go.kr กรอกแล้วไม่ต้องพิมพ์อะไร — ตรวจคนเข้าเมืองเห็นข้อมูล ผู้ถือ K-ETA ที่ยังใช้ได้หรือบัตรพำนักได้รับการยกเว้นบัตรขาเข้าทั้งหมด</p>
+          <p class="app-note">แบบฟอร์มเปิดให้ยื่นสามวันก่อนถึงตามเวลาเกาหลี ที่ <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a> กรอกแล้วไม่ต้องพิมพ์อะไร — ตรวจคนเข้าเมืองเห็นข้อมูล ผู้ถือ K-ETA ที่ยังใช้ได้หรือบัตรพำนักได้รับการยกเว้นบัตรขาเข้าทั้งหมด</p>
           <p class="app-pit"><b>ระวัง</b> นี่ไม่ใช่ K-ETA ซึ่งเป็นการอนุญาตเดินทางแยกต่างหาก การยกเว้น K-ETA ชั่วคราวสำหรับ 22 ประเทศที่ได้ยกเว้นวีซ่า รวมสหรัฐฯ และสหราชอาณาจักร ขยายถึง 31 ธันวาคม 2027 — ตรวจกรณีของคุณเองบนเว็บทางการ อย่าจ่ายเงินให้ "ตัวแทน" บุคคลที่สาม</p>
           <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
         </article>
@@ -594,7 +591,7 @@
             <div><dt>ARC</dt><dd>ไม่ต้องใช้</dd></div>
             <div><dt>การชำระเงิน</dt><dd>บัตรเครดิตต่างประเทศบนเว็บภาษาอังกฤษ</dd></div>
           </dl>
-          <p class="app-note">korail.com/global/eng → Ticket Reservation เก็บอีเมลและรหัสผ่านให้ตรงกับที่พิมพ์ นั่นคือวิธีเปิดตั๋วอีกครั้งที่สถานี (หรือค้นด้วยเลขบัตร) ตั้งแต่ 1 ตุลาคม 2026 ตั๋วเปิดขายล่วงหน้าสองเดือนเวลา 07:00 ไม่ใช่หนึ่งเดือน</p>
+          <p class="app-note"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener noreferrer">korail.com/global/eng</a> → Ticket Reservation เก็บอีเมลและรหัสผ่านให้ตรงกับที่พิมพ์ นั่นคือวิธีเปิดตั๋วอีกครั้งที่สถานี (หรือค้นด้วยเลขบัตร) ตั้งแต่ 1 ตุลาคม 2026 ตั๋วเปิดขายล่วงหน้าสองเดือนเวลา 07:00 ไม่ใช่หนึ่งเดือน</p>
           <p class="app-pit"><b>ระวัง</b> ช่องทางสำหรับผู้ไม่เป็นสมาชิกบนหน้าเว็บภาษาเกาหลีต้องยืนยันตัวตนกับ Naver หรือ Kakao จึงควรเริ่มที่เว็บภาษาอังกฤษ การชำระด้วยบัตรต่างประเทศเคยถูกระงับเพื่อบำรุงรักษา และการจ่ายไม่สำเร็จไม่ได้แปลว่าตั๋วหมด ที่สถานี หนังสือเดินทางคือเอกสารระบุตัวสำหรับตั๋วของชาวต่างชาติ</p>
           <p class="app-link"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener">korail.com/global/eng</a></p>
         </article>
@@ -765,7 +762,7 @@
             <li>คู่มือขายตั๋วภาษาอังกฤษของ Korail; ประกาศ Korail 18 ก.ย. 2026 (ระยะเวลาเปิดขาย); การเปลี่ยนชื่อแอป KORAIL+ (3 ส.ค. 2026)</li>
             <li>ประกาศของ Woowa Brothers เรื่อง Baemin (4 ก.พ., 31 พ.ค., 5 ส.ค. 2026); หน้าสำหรับนักท่องเที่ยวของ Baemin; รายการแอปและคำถามที่พบบ่อยของ Shuttle; คำถามที่พบบ่อยของ Coupang</li>
             <li>เงื่อนไข CatchTable Global มีผล 12 พ.ย. 2026; คู่มือขององค์การการท่องเที่ยวเกาหลีเรื่อง CatchTable Global</li>
-            <li>การขยายยกเว้น K-ETA ของกระทรวงยุติธรรม (23 พ.ย. 2026); คู่มือ e-Arrival Card ที่ e-arrivalcard.go.kr</li>
+            <li>การขยายยกเว้น K-ETA ของกระทรวงยุติธรรม (23 พ.ย. 2026); คู่มือ e-Arrival Card ที่ <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a></li>
           </ul>
         </p>
       </div>

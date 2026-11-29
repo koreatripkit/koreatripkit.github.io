@@ -78,7 +78,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -217,7 +217,7 @@
   .tnote{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.55}
 
   /* stacked card table on small screens */
-  @media (max-width:640px){
+  @media (max-width:600px){
     .cards-table thead{display:none}
     .cards-table tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
     .cards-table tr:last-child{border-bottom:0}
@@ -266,8 +266,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:22px;padding-bottom:18px}
     .kicker{margin-bottom:9px;font-size:10.5px}
     h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
@@ -311,8 +311,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* ---------- language switch (compact dropdown, shared with zh-tw/zh-cn) ---------- */
@@ -380,10 +380,7 @@
       <a href="transit-card-picker.html">บัตรโดยสาร</a>
       <a href="tax-refund-calculator.html" class="on" aria-current="page">คืนภาษี</a>
       <a href="essential-apps-korea.html">แอป</a>
-      <a href="about.html">เกี่ยวกับ</a>
-      <a href="contact.html">ติดต่อ</a>
-      <a href="privacy.html">ความเป็นส่วนตัว</a>
-    </nav>
+      </nav>
   </div>
 </header>
 
@@ -645,7 +642,7 @@
           <ul>
             <li>「ข้อกำหนดพิเศษว่าด้วยภาษีมูลค่าเพิ่มและภาษีบริโภคเฉพาะสำหรับนักท่องเที่ยวต่างชาติ」 มีผล 2 มกราคม 2026 — มาตรา 6, 8, 9 และ 10-2 พร้อมกฎกระทรวง มาตรา 2</li>
             <li>องค์การการท่องเที่ยวเกาหลี คู่มือคืนภาษี VisitKorea (อัปเดต 20 ตุลาคม 2025)</li>
-            <li>บริษัทท่าอากาศยานนานาชาติอินชอน ขั้นตอนคืนภาษีในประเทศและเวลาเคาน์เตอร์, airport.kr</li>
+            <li>บริษัทท่าอากาศยานนานาชาติอินชอน ขั้นตอนคืนภาษีในประเทศและเวลาเคาน์เตอร์, <a href="https://www.airport.kr/ap_en/1425/subview.do" target="_blank" rel="noopener noreferrer">airport.kr</a></li>
             <li>ตารางอัตราคืนภาษี Global Tax Free (คู่มือร้านค้าและหนังสือ IR, 2026); ตารางที่ CubeRefund เผยแพร่เพื่อเทียบ</li>
             <li>แถลงของกระทรวงกิจการทหารผ่านศึก / ศุลกากรเกาหลี 3 เมษายน 2026 — ผู้โดยสารเรือสำราญและช่องทางคืนภาษี</li>
             <li>ร่างกฎหมายรัฐสภา 2218234 (10 เมษายน 2026) และ 2220579 (13 สิงหาคม 2026) เรื่องการคืน VAT สำหรับหัตถการความงาม — ทั้งสองยังอยู่ในคณะกรรมาธิการ</li>

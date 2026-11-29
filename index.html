@@ -62,7 +62,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -134,8 +134,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:26px;padding-bottom:22px}
     .kicker{margin-bottom:10px;font-size:10.5px}
     h1{font-size:27px;line-height:1.16;letter-spacing:-0.03em}
@@ -158,8 +158,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* Home: one restrained taegeuk accent rule, blue then red */
@@ -214,10 +214,7 @@
       <a href="transit-card-picker.html">Transit Cards</a>
       <a href="tax-refund-calculator.html">Tax Refund</a>
       <a href="essential-apps-korea.html">Apps</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+      </nav>
   </div>
 </header>
 <script>
@@ -291,8 +288,8 @@
         <p>Ten things worth settling before you land. The order matters: each step unlocks the next.</p>
       </div>
       <ul class="check">
-        <li><span class="n">01</span><div><h4>Check whether you need K-ETA</h4><p>The temporary exemption for 22 visa-free countries, the US and UK included, runs to <b>31 December 2027</b>. Confirm on k-eta.go.kr; third-party "agents" are not needed.</p></div></li>
-        <li><span class="n">02</span><div><h4>File the free e-Arrival Card</h4><p>It opens three days before arrival, Korean time, at e-arrivalcard.go.kr, and replaces the paper form. K-ETA and residence-card holders skip it.</p></div></li>
+        <li><span class="n">01</span><div><h4>Check whether you need K-ETA</h4><p>The temporary exemption for 22 visa-free countries, the US and UK included, runs to <b>31 December 2027</b>. Confirm on <a href="https://www.k-eta.go.kr" target="_blank" rel="noopener noreferrer">k-eta.go.kr</a>; third-party "agents" are not needed.</p></div></li>
+        <li><span class="n">02</span><div><h4>File the free e-Arrival Card</h4><p>It opens three days before arrival, Korean time, at <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>, and replaces the paper form. K-ETA and residence-card holders skip it.</p></div></li>
         <li><span class="n">03</span><div><h4>Install the apps at home</h4><p>NAVER Map, KakaoMap, Papago with the offline Korean pack, k.ride or Uber. Do it on Wi-Fi, while your phone number still receives texts.</p></div></li>
         <li><span class="n">04</span><div><h4>Keep a number that can receive a text</h4><p>A data-only eSIM has no number, so verification codes never arrive. Keep your home SIM reachable or buy a voice SIM at the airport.</p></div></li>
         <li><span class="n">05</span><div><h4>Decide your transit card</h4><p>Seoul for three days or more? Compare the Climate Card pass against pay-as-you-go. <a href="transit-card-picker.html">The picker</a> does it in five taps.</p></div></li>

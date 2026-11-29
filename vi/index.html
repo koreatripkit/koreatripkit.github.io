@@ -63,7 +63,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -135,8 +135,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:26px;padding-bottom:22px}
     .kicker{margin-bottom:10px;font-size:10.5px}
     h1{font-size:27px;line-height:1.16;letter-spacing:-0.03em}
@@ -159,8 +159,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* Home: one restrained taegeuk accent rule, blue then red */
@@ -223,10 +223,7 @@
       <a href="transit-card-picker.html">Thẻ giao thông</a>
       <a href="tax-refund-calculator.html">Hoàn thuế</a>
       <a href="essential-apps-korea.html">Ứng dụng</a>
-      <a href="about.html">Giới thiệu</a>
-      <a href="contact.html">Liên hệ</a>
-      <a href="privacy.html">Quyền riêng tư</a>
-    </nav>
+      </nav>
   </div>
 </header>
 
@@ -297,8 +294,8 @@
         <p>Mười việc nên xử lý trước khi hạ cánh. Thứ tự rất quan trọng: mỗi bước mở khóa bước tiếp theo.</p>
       </div>
       <ul class="check">
-        <li><span class="n">01</span><div><h4>Kiểm tra xem bạn có cần K-ETA không</h4><p>Miễn trừ tạm thời cho 22 quốc gia được miễn thị thực, gồm cả Mỹ và Anh, có hiệu lực đến <b>31 tháng 12 năm 2027</b>. Hãy xác nhận trên k-eta.go.kr; không cần đến "đại lý" bên thứ ba.</p></div></li>
-        <li><span class="n">02</span><div><h4>Khai báo e-Arrival Card miễn phí</h4><p>Mẫu mở ba ngày trước khi đến, theo giờ Hàn Quốc, tại e-arrivalcard.go.kr, và thay cho tờ khai giấy. Người có K-ETA hoặc thẻ cư trú thì không cần.</p></div></li>
+        <li><span class="n">01</span><div><h4>Kiểm tra xem bạn có cần K-ETA không</h4><p>Miễn trừ tạm thời cho 22 quốc gia được miễn thị thực, gồm cả Mỹ và Anh, có hiệu lực đến <b>31 tháng 12 năm 2027</b>. Hãy xác nhận trên <a href="https://www.k-eta.go.kr" target="_blank" rel="noopener noreferrer">k-eta.go.kr</a>; không cần đến "đại lý" bên thứ ba.</p></div></li>
+        <li><span class="n">02</span><div><h4>Khai báo e-Arrival Card miễn phí</h4><p>Mẫu mở ba ngày trước khi đến, theo giờ Hàn Quốc, tại <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>, và thay cho tờ khai giấy. Người có K-ETA hoặc thẻ cư trú thì không cần.</p></div></li>
         <li><span class="n">03</span><div><h4>Cài ứng dụng khi còn ở nhà</h4><p>NAVER Map, KakaoMap, Papago với gói tiếng Hàn ngoại tuyến, k.ride hoặc Uber. Hãy làm qua Wi-Fi, khi số điện thoại của bạn vẫn nhận được tin nhắn.</p></div></li>
         <li><span class="n">04</span><div><h4>Giữ một số nhận được tin nhắn</h4><p>eSIM chỉ có dữ liệu thì không có số, nên mã xác minh sẽ không bao giờ tới. Giữ SIM ở nhà trong trạng thái nhận được tin, hoặc mua SIM có gọi ở sân bay.</p></div></li>
         <li><span class="n">05</span><div><h4>Chọn thẻ giao thông</h4><p>Ở Seoul từ ba ngày trở lên? Hãy so thẻ Climate Card với hình thức trả theo lượt. <a href="transit-card-picker.html">Công cụ chọn thẻ</a> làm việc đó trong năm lần chạm.</p></div></li>

@@ -63,7 +63,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -135,8 +135,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:26px;padding-bottom:22px}
     .kicker{margin-bottom:10px;font-size:10.5px}
     h1{font-size:27px;line-height:1.16;letter-spacing:-0.03em}
@@ -159,8 +159,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* Home: one restrained taegeuk accent rule, blue then red */
@@ -234,10 +234,7 @@
       <a href="transit-card-picker.html">บัตรโดยสาร</a>
       <a href="tax-refund-calculator.html">คืนภาษี</a>
       <a href="essential-apps-korea.html">แอป</a>
-      <a href="about.html">เกี่ยวกับ</a>
-      <a href="contact.html">ติดต่อ</a>
-      <a href="privacy.html">ความเป็นส่วนตัว</a>
-    </nav>
+      </nav>
   </div>
 </header>
 
@@ -308,8 +305,8 @@
         <p>สิบเรื่องที่ควรจัดการก่อนเครื่องลง ลำดับสำคัญมาก เพราะแต่ละขั้นปลดล็อกขั้นถัดไป</p>
       </div>
       <ul class="check">
-        <li><span class="n">01</span><div><h4>ตรวจว่าคุณต้องทำ K-ETA หรือไม่</h4><p>การยกเว้นชั่วคราวสำหรับ 22 ประเทศที่ได้รับยกเว้นวีซ่า รวมถึงสหรัฐฯ และสหราชอาณาจักร มีผลถึง <b>31 ธันวาคม 2027</b> ตรวจยืนยันที่ k-eta.go.kr ไม่ต้องใช้ "ตัวแทน" จากบุคคลที่สาม</p></div></li>
-        <li><span class="n">02</span><div><h4>ยื่น e-Arrival Card ฟรี</h4><p>แบบฟอร์มเปิดให้ยื่นสามวันก่อนถึงเกาหลีตามเวลาเกาหลี ที่ e-arrivalcard.go.kr และใช้แทนแบบฟอร์มกระดาษ ผู้ถือ K-ETA หรือบัตรพำนักไม่ต้องยื่น</p></div></li>
+        <li><span class="n">01</span><div><h4>ตรวจว่าคุณต้องทำ K-ETA หรือไม่</h4><p>การยกเว้นชั่วคราวสำหรับ 22 ประเทศที่ได้รับยกเว้นวีซ่า รวมถึงสหรัฐฯ และสหราชอาณาจักร มีผลถึง <b>31 ธันวาคม 2027</b> ตรวจยืนยันที่ <a href="https://www.k-eta.go.kr" target="_blank" rel="noopener noreferrer">k-eta.go.kr</a> ไม่ต้องใช้ "ตัวแทน" จากบุคคลที่สาม</p></div></li>
+        <li><span class="n">02</span><div><h4>ยื่น e-Arrival Card ฟรี</h4><p>แบบฟอร์มเปิดให้ยื่นสามวันก่อนถึงเกาหลีตามเวลาเกาหลี ที่ <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a> และใช้แทนแบบฟอร์มกระดาษ ผู้ถือ K-ETA หรือบัตรพำนักไม่ต้องยื่น</p></div></li>
         <li><span class="n">03</span><div><h4>ติดตั้งแอปตั้งแต่ที่บ้าน</h4><p>NAVER Map, KakaoMap, Papago พร้อมชุดออฟไลน์ภาษาเกาหลี, k.ride หรือ Uber ทำผ่าน Wi-Fi ตอนที่เบอร์โทรของคุณยังรับ SMS ได้</p></div></li>
         <li><span class="n">04</span><div><h4>เก็บเบอร์ที่รับ SMS ได้</h4><p>eSIM แบบข้อมูลอย่างเดียวไม่มีเบอร์ เลขยืนยันจึงมาไม่ถึง เก็บ SIM ที่บ้านให้รับข้อความได้ หรือซื้อ SIM แบบโทรออกที่สนามบิน</p></div></li>
         <li><span class="n">05</span><div><h4>เลือกบัตรโดยสาร</h4><p>อยู่โซลสามวันขึ้นไป? ลองเทียบบัตร Climate Card กับการจ่ายตามเที่ยว <a href="transit-card-picker.html">ตัวช่วยเลือกบัตร</a> ทำให้เสร็จในห้าครั้งแตะ</p></div></li>

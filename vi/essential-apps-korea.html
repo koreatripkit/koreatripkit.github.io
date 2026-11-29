@@ -72,7 +72,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -190,8 +190,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:22px;padding-bottom:18px}
     .kicker{margin-bottom:9px;font-size:10.5px}
     h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
@@ -256,8 +256,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* ---------- language switch (compact dropdown, shared with zh-tw/zh-cn) ---------- */
@@ -314,10 +314,7 @@
       <a href="transit-card-picker.html">Thẻ giao thông</a>
       <a href="tax-refund-calculator.html">Hoàn thuế</a>
       <a href="essential-apps-korea.html" class="on" aria-current="page">Ứng dụng</a>
-      <a href="about.html">Giới thiệu</a>
-      <a href="contact.html">Liên hệ</a>
-      <a href="privacy.html">Quyền riêng tư</a>
-    </nav>
+      </nav>
   </div>
 </header>
 
@@ -389,7 +386,7 @@
             <div><dt>ARC</dt><dd>Không cần</dd></div>
             <div><dt>Thanh toán</dt><dd>Miễn phí</dd></div>
           </dl>
-          <p class="app-note">Mẫu mở ba ngày trước khi đến, theo giờ Hàn Quốc, tại e-arrivalcard.go.kr. Khai xong thì không cần in gì — bộ phận nhập cảnh thấy hồ sơ. Có K-ETA còn hiệu lực hoặc thẻ cư trú thì được miễn hẳn tờ khai nhập cảnh.</p>
+          <p class="app-note">Mẫu mở ba ngày trước khi đến, theo giờ Hàn Quốc, tại <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>. Khai xong thì không cần in gì — bộ phận nhập cảnh thấy hồ sơ. Có K-ETA còn hiệu lực hoặc thẻ cư trú thì được miễn hẳn tờ khai nhập cảnh.</p>
           <p class="app-pit"><b>Lưu ý.</b> Đây không phải K-ETA, một giấy phép đi lại riêng. Miễn trừ K-ETA tạm thời cho 22 quốc gia được miễn thị thực, gồm Mỹ và Anh, đã được kéo dài đến 31 tháng 12 năm 2027 — hãy tự kiểm tra trường hợp của mình trên trang chính thức thay vì trả tiền cho "đại lý" bên thứ ba.</p>
           <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
         </article>
@@ -583,7 +580,7 @@
             <div><dt>ARC</dt><dd>Không cần</dd></div>
             <div><dt>Thanh toán</dt><dd>Thẻ tín dụng quốc tế trên trang tiếng Anh</dd></div>
           </dl>
-          <p class="app-note">korail.com/global/eng → Ticket Reservation. Giữ email và mật khẩu đúng như đã gõ; đó là cách mở lại vé ở ga (hoặc tra bằng số thẻ). Từ ngày 1 tháng 10 năm 2026, vé mở bán trước hai tháng lúc 07:00, không còn một tháng.</p>
+          <p class="app-note"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener noreferrer">korail.com/global/eng</a> → Ticket Reservation. Giữ email và mật khẩu đúng như đã gõ; đó là cách mở lại vé ở ga (hoặc tra bằng số thẻ). Từ ngày 1 tháng 10 năm 2026, vé mở bán trước hai tháng lúc 07:00, không còn một tháng.</p>
           <p class="app-pit"><b>Lưu ý.</b> Đường dành cho người không phải thành viên trên trang tiếng Hàn cần xác minh danh tính Naver hoặc Kakao, nên hãy bắt đầu ở trang tiếng Anh. Thanh toán bằng thẻ nước ngoài từng bị tạm dừng để bảo trì, và thanh toán lỗi không có nghĩa là hết vé. Ở ga, hộ chiếu là giấy tờ cho vé của người nước ngoài.</p>
           <p class="app-link"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener">korail.com/global/eng</a></p>
         </article>
@@ -754,7 +751,7 @@
             <li>Hướng dẫn bán vé tiếng Anh của Korail; thông báo Korail ngày 18/9/2026 (thời hạn mở bán); đổi tên ứng dụng KORAIL+ (3/8/2026)</li>
             <li>Thông báo của Woowa Brothers về Baemin (4/2, 31/5, 5/8/2026); trang dành cho du khách của Baemin; danh mục ứng dụng và hỏi đáp Shuttle; hỏi đáp phòng tin của Coupang</li>
             <li>Điều khoản CatchTable Global hiệu lực 12/11/2026; hướng dẫn của Tổng cục Du lịch Hàn Quốc về CatchTable Global</li>
-            <li>Gia hạn miễn trừ K-ETA của Bộ Tư pháp (23/11/2026); hướng dẫn e-Arrival Card tại e-arrivalcard.go.kr</li>
+            <li>Gia hạn miễn trừ K-ETA của Bộ Tư pháp (23/11/2026); hướng dẫn e-Arrival Card tại <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a></li>
           </ul>
         </p>
       </div>

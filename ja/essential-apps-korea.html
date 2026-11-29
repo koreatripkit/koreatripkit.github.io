@@ -71,7 +71,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -189,8 +189,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:22px;padding-bottom:18px}
     .kicker{margin-bottom:9px;font-size:10.5px}
     h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
@@ -255,8 +255,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* ---------- language switch (compact dropdown, shared by all six editions) ---------- */
@@ -338,10 +338,7 @@
       <a href="transit-card-picker.html">交通カード</a>
       <a href="tax-refund-calculator.html">税金還付</a>
       <a href="essential-apps-korea.html" class="on" aria-current="page">アプリ</a>
-      <a href="about.html">このサイトについて</a>
-      <a href="contact.html">お問い合わせ</a>
-      <a href="privacy.html">プライバシー</a>
-    </nav>
+      </nav>
   </div>
 </header>
 
@@ -413,7 +410,7 @@
             <div><dt>ARC</dt><dd>不要</dd></div>
             <div><dt>支払い</dt><dd>無料</dd></div>
           </dl>
-          <p class="app-note">提出は韓国時間で入国の3日前から、e-arrivalcard.go.krで受け付けます。提出すれば印刷は不要で、入国審査に記録が届いています。有効なK-ETAか居住カードがあれば、入国申告書そのものが不要です。</p>
+          <p class="app-note">提出は韓国時間で入国の3日前から、<a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>で受け付けます。提出すれば印刷は不要で、入国審査に記録が届いています。有効なK-ETAか居住カードがあれば、入国申告書そのものが不要です。</p>
           <p class="app-pit"><b>注意。</b>これはK-ETAとは別物です。K-ETAは旅行許可の制度です。米国・英国を含むビザ免除22か国向けの暫定免除は2027年12月31日まで延長されました。民間の「代行」に払う前に、公式サイトで自分の条件を確認してください。</p>
           <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
         </article>
@@ -607,7 +604,7 @@
             <div><dt>ARC</dt><dd>不要</dd></div>
             <div><dt>支払い</dt><dd>英語サイトでは海外発行のクレジットカード</dd></div>
           </dl>
-          <p class="app-note">korail.com/global/eng → Ticket Reservation。メールアドレスとパスワードは入力したとおりに控えておいてください。駅で予約を開くとき（またはカード番号で照会するとき）に必要です。2026年10月1日から、発売は1か月前ではなく2か月前の07:00になりました。</p>
+          <p class="app-note"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener noreferrer">korail.com/global/eng</a> → Ticket Reservation。メールアドレスとパスワードは入力したとおりに控えておいてください。駅で予約を開くとき（またはカード番号で照会するとき）に必要です。2026年10月1日から、発売は1か月前ではなく2か月前の07:00になりました。</p>
           <p class="app-pit"><b>注意。</b>韓国語ページの非会員ルートはNaverかKakaoの本人確認が必要なので、英語サイトから始めてください。海外カードの決済はメンテナンスで止まったことがあり、決済の失敗は満席とは限りません。駅では、外国人のきっぷの本人確認はパスポートです。</p>
           <p class="app-link"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener">korail.com/global/eng</a></p>
         </article>
@@ -778,7 +775,7 @@
             <li>Korailの英語版きっぷガイド、2026年9月18日のお知らせ（発売期間）／KORAIL+アプリの名称変更（2026年8月3日）</li>
             <li>Woowa BrothersのBaeminに関する発表（2026年2月4日・5月31日・8月5日）、Baeminの旅行者向けページ／Shuttleのアプリ掲載情報とFAQ／CoupangのニュースルームFAQ</li>
             <li>2026年11月12日施行のCatchTable Global規約／韓国観光公社のCatchTable Globalガイド</li>
-            <li>法務部のK-ETA免除延長（2026年11月23日）／e-arrivalcard.go.krの入国申告ガイド</li>
+            <li>法務部のK-ETA免除延長（2026年11月23日）／<a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>の入国申告ガイド</li>
           </ul>
         </p>
       </div>

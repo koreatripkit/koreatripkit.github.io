@@ -62,7 +62,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -134,8 +134,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:26px;padding-bottom:22px}
     .kicker{margin-bottom:10px;font-size:10.5px}
     h1{font-size:27px;line-height:1.16;letter-spacing:-0.03em}
@@ -158,8 +158,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
 
   /* Home: one restrained taegeuk accent rule, blue then red */
@@ -247,10 +247,7 @@
       <a href="transit-card-picker.html">交通カード</a>
       <a href="tax-refund-calculator.html">税金還付</a>
       <a href="essential-apps-korea.html">アプリ</a>
-      <a href="about.html">このサイトについて</a>
-      <a href="contact.html">お問い合わせ</a>
-      <a href="privacy.html">プライバシー</a>
-    </nav>
+      </nav>
   </div>
 </header>
 
@@ -321,8 +318,8 @@
         <p>入国前に片づけておきたい10項目。順番が大切で、前の手順が次の手順を可能にします。</p>
       </div>
       <ul class="check">
-        <li><span class="n">01</span><div><h4>K-ETAが必要か確認する</h4><p>米国・英国を含むビザ免除22か国向けの暫定免除は<b>2027年12月31日</b>まで続きます。k-eta.go.krで確認してください。民間の「代行」は要りません。</p></div></li>
-        <li><span class="n">02</span><div><h4>無料のe-Arrival Card（入国申告）を出す</h4><p>韓国時間で入国の3日前からe-arrivalcard.go.krで提出でき、機内で書く紙の申告書の代わりになります。K-ETAや居住カードを持つ人は不要です。</p></div></li>
+        <li><span class="n">01</span><div><h4>K-ETAが必要か確認する</h4><p>米国・英国を含むビザ免除22か国向けの暫定免除は<b>2027年12月31日</b>まで続きます。<a href="https://www.k-eta.go.kr" target="_blank" rel="noopener noreferrer">k-eta.go.kr</a>で確認してください。民間の「代行」は要りません。</p></div></li>
+        <li><span class="n">02</span><div><h4>無料のe-Arrival Card（入国申告）を出す</h4><p>韓国時間で入国の3日前から<a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>で提出でき、機内で書く紙の申告書の代わりになります。K-ETAや居住カードを持つ人は不要です。</p></div></li>
         <li><span class="n">03</span><div><h4>アプリは自宅で入れておく</h4><p>NAVER Map、KakaoMap、オフライン韓国語パックを入れたPapago、k.rideかUber。自国の番号でSMSを受け取れるうちに、Wi-Fiで入れておきましょう。</p></div></li>
         <li><span class="n">04</span><div><h4>SMSを受け取れる番号を確保する</h4><p>データ専用のeSIMには番号がないため、認証コードが届きません。自国のSIMを使える状態にしておくか、空港で音声SIMを買ってください。</p></div></li>
         <li><span class="n">05</span><div><h4>交通カードを決める</h4><p>ソウルに3日以上滞在するなら、気候同行カードと都度払いを比べましょう。<a href="transit-card-picker.html">診断ツール</a>なら5タップで終わります。</p></div></li>

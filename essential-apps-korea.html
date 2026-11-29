@@ -71,7 +71,7 @@
   .header-meta{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:0}
   .site-nav{display:flex;gap:22px;overflow-x:auto;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:-0.01em;scrollbar-width:none}
   .site-nav::-webkit-scrollbar{display:none}
-  .site-nav a{color:var(--muted);border-bottom:0;padding:11px 0 10px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .site-nav a{color:var(--muted);border-bottom:0;display:inline-flex;align-items:center;min-height:44px;padding:0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
   .site-nav a:hover{color:var(--ink)}
   .site-nav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--blue)}
 
@@ -189,8 +189,8 @@
     .brand-row{height:52px}
     .brand{font-size:14px}
     .header-meta{font-size:11px}
-    .site-nav{gap:0 16px;font-size:12.5px;flex-wrap:wrap;overflow:visible}
-    .site-nav a{padding:8px 0 7px}
+    .site-nav{gap:0;font-size:12px;flex-wrap:nowrap;overflow:visible;justify-content:space-between}
+    .site-nav a{min-height:44px;padding:0 2px;font-size:12px}
     .hero{padding-top:22px;padding-bottom:18px}
     .kicker{margin-bottom:9px;font-size:10.5px}
     h1{font-size:26px;line-height:1.18;letter-spacing:-0.03em}
@@ -255,8 +255,8 @@
     .hero-wm{height:min(88%,196px);right:-10px;opacity:.065}
   }
   @media (max-width:600px){
-    .hero{padding-bottom:88px;padding-left:18px;padding-right:18px}
-    .hero-wm{height:84px;width:auto;right:8px;bottom:5px;opacity:.065}
+    .hero{padding-bottom:26px;padding-left:18px;padding-right:18px}
+    .hero-wm{height:50px;width:auto;right:-4px;bottom:-2px;opacity:.045}
   }
   /* ---------- language switch (compact dropdown, shared by all six editions) ---------- */
   .header-right{display:flex;align-items:center;gap:12px;min-width:0}
@@ -305,10 +305,7 @@
       <a href="transit-card-picker.html">Transit Cards</a>
       <a href="tax-refund-calculator.html">Tax Refund</a>
       <a href="essential-apps-korea.html" class="on" aria-current="page">Apps</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+      </nav>
   </div>
 </header>
 <script>
@@ -383,7 +380,7 @@
             <div><dt>ARC</dt><dd>Not needed</dd></div>
             <div><dt>Payment</dt><dd>Free</dd></div>
           </dl>
-          <p class="app-note">Submission opens three days before arrival, Korean time, at e-arrivalcard.go.kr. Once it is in, you do not need to print anything — immigration sees the record. A valid K-ETA or a residence card exempts you from the arrival card entirely.</p>
+          <p class="app-note">Submission opens three days before arrival, Korean time, at <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>. Once it is in, you do not need to print anything — immigration sees the record. A valid K-ETA or a residence card exempts you from the arrival card entirely.</p>
           <p class="app-pit"><b>Watch out.</b> This is not K-ETA, which is a separate travel authorisation. The temporary K-ETA exemption for 22 visa-free countries, the US and UK included, was extended to 31 December 2027 — confirm your own case on the official site instead of paying a third-party "agent".</p>
           <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
         </article>
@@ -577,7 +574,7 @@
             <div><dt>ARC</dt><dd>Not needed</dd></div>
             <div><dt>Payment</dt><dd>Overseas credit cards on the English site</dd></div>
           </dl>
-          <p class="app-note">korail.com/global/eng → Ticket Reservation. Keep the email and password exactly as typed; they are how you reopen the ticket at the station (or look it up by card number). From 1 October 2026 tickets open two months ahead at 07:00, not one month.</p>
+          <p class="app-note"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener noreferrer">korail.com/global/eng</a> → Ticket Reservation. Keep the email and password exactly as typed; they are how you reopen the ticket at the station (or look it up by card number). From 1 October 2026 tickets open two months ahead at 07:00, not one month.</p>
           <p class="app-pit"><b>Watch out.</b> The Korean-language page's non-member route needs Naver or Kakao identity verification, so start on the English site. Foreign-card payments have been paused for maintenance before, and a failed payment is not a sold-out train. At the station, the passport is the ID for a foreigner's ticket.</p>
           <p class="app-link"><a href="https://www.korail.com/global/eng" target="_blank" rel="noopener">korail.com/global/eng</a></p>
         </article>
@@ -748,7 +745,7 @@
             <li>Korail English ticketing guide; Korail notice of 18 Sep 2026 (booking window); KORAIL+ app rename (3 Aug 2026)</li>
             <li>Woowa Brothers announcements on Baemin (4 Feb, 31 May, 5 Aug 2026); Baemin visitor page; Shuttle app listing and FAQ; Coupang newsroom FAQ</li>
             <li>CatchTable Global terms effective 12 Nov 2026; Korea Tourism Organization guide to CatchTable Global</li>
-            <li>Ministry of Justice K-ETA exemption extension (23 Nov 2026); e-Arrival Card guide at e-arrivalcard.go.kr</li>
+            <li>Ministry of Justice K-ETA exemption extension (23 Nov 2026); e-Arrival Card guide at <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a></li>
           </ul>
         </p>
       </div>
