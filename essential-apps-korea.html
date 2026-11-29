@@ -409,6 +409,11 @@ small{font-size:14px;line-height:1.6}
   .pick h2{font-size:22px}
   .total .krw{font-size:33px}
 }
+
+/* ==== Feedback #1: deep-link anchors on app cards (2026-11-29) ==== */
+.app{scroll-margin-top:18px}
+.app:target{border-color:#93C5FD;box-shadow:0 0 0 3px #EFF6FF}
+@media (max-width:600px){.app{scroll-margin-top:14px}}
 </style>
 </head>
 <body>
@@ -497,7 +502,7 @@ small{font-size:14px;line-height:1.6}
 
       <div class="apps" id="app-list">
 
-        <article class="app" data-stage="departure airport" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-arrival" data-stage="departure airport" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>e-Arrival Card</h3><span class="app-cat">Entry paperwork</span></div>
           <p class="app-what">The arrival card, filed online. Free, and it replaces the form you would otherwise fill in on the plane.</p>
           <dl class="app-fit">
@@ -510,7 +515,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-maps" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>NAVER Map</h3><span class="app-cat">Maps</span></div>
           <p class="app-what">The map Koreans actually use. Walking, driving and transit routes with live arrivals, and the only reliable way to find a small restaurant by its Korean name.</p>
           <dl class="app-fit">
@@ -523,7 +528,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://map.naver.com" target="_blank" rel="noopener">map.naver.com</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-kakaomap" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>KakaoMap</h3><span class="app-cat">Maps — backup</span></div>
           <p class="app-what">The second opinion. In a 2026 test it found an English street address that NAVER Map could not, by converting it to Korean.</p>
           <dl class="app-fit">
@@ -536,7 +541,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://map.kakao.com" target="_blank" rel="noopener">map.kakao.com</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-googlemaps" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Google Maps</h3><span class="app-cat">Maps — places only</span></div>
           <p class="app-what">Place search, reviews and transit directions work in Korea. Walking, driving and cycling routes still do not.</p>
           <dl class="app-fit">
@@ -549,7 +554,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.google.com/maps" target="_blank" rel="noopener">google.com/maps</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-papago" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Papago</h3><span class="app-cat">Translation</span></div>
           <p class="app-what">The translation app that handles Korean menus, signs and short conversations better than a general chatbot — with an offline pack you install before you fly.</p>
           <dl class="app-fit">
@@ -562,7 +567,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://papago.naver.com" target="_blank" rel="noopener">papago.naver.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-taxis" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>k.ride</h3><span class="app-cat">Taxis</span></div>
           <p class="app-what">Kakao's taxi app for visitors. It calls the same Kakao T taxis without a Kakao account, in English, and translates your chat with the driver.</p>
           <dl class="app-fit">
@@ -575,7 +580,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://kride.kakaomobility.com/" target="_blank" rel="noopener">kride.kakaomobility.com</a></p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-uber" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Uber</h3><span class="app-cat">Taxis</span></div>
           <p class="app-what">The account you already have, calling licensed Korean taxis. No new sign-up, no Korean number.</p>
           <dl class="app-fit">
@@ -588,7 +593,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.uber.com/kr/en/" target="_blank" rel="noopener">uber.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-kakaot" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Kakao T</h3><span class="app-cat">Taxis</span></div>
           <p class="app-what">Korea's main taxi app, in English — but it is built around a Kakao account and a text message to your own number.</p>
           <dl class="app-fit">
@@ -601,7 +606,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.kakaomobility.com/" target="_blank" rel="noopener">kakaomobility.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-catchtable" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>CatchTable Global</h3><span class="app-cat">Restaurants</span></div>
           <p class="app-what">Bookings and waitlists at 8,000+ restaurants without a Korean number — the app that turns "fully booked" into a queue you can join remotely.</p>
           <dl class="app-fit">
@@ -614,7 +619,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://catchtable.net" target="_blank" rel="noopener">catchtable.net</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-baemin" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Baemin</h3><span class="app-cat">Food delivery</span></div>
           <p class="app-what">Korea's biggest delivery app, and the one that opened its door to visitors in 2026 — guest orders without a Korean number.</p>
           <dl class="app-fit">
@@ -627,7 +632,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.baemin.com/en/global" target="_blank" rel="noopener">baemin.com/en/global</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-shuttle" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Shuttle</h3><span class="app-cat">Food delivery</span></div>
           <p class="app-what">Delivery built for people who do not read Korean: English app, English live chat, and email sign-up.</p>
           <dl class="app-fit">
@@ -640,7 +645,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.shuttledelivery.co.kr/en/" target="_blank" rel="noopener">shuttledelivery.co.kr</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="noarc foreigncard">
+        <article class="app" id="app-coupangeats" data-stage="korea" data-fit="noarc foreigncard">
           <div class="app-top"><h3>Coupang Eats</h3><span class="app-cat">Food delivery</span></div>
           <p class="app-what">Fast delivery with a big restaurant list, if your card and your name cooperate.</p>
           <dl class="app-fit">
@@ -653,7 +658,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.coupangeats.com" target="_blank" rel="noopener">coupangeats.com</a></p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc">
+        <article class="app" id="app-tmoney" data-stage="airport korea" data-fit="nokorean noarc">
           <div class="app-top"><h3>T-money</h3><span class="app-cat">Transit card</span></div>
           <p class="app-what">The card that runs the subway, buses and most taxis nationwide. Buy plastic at a convenience store, or put it in an iPhone.</p>
           <dl class="app-fit">
@@ -666,7 +671,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="transit-card-picker.html">Compare T-money, Climate Card, WOWPASS and NAMANE →</a></p>
         </article>
 
-        <article class="app" data-stage="korea">
+        <article class="app" id="app-tmoneygo" data-stage="korea">
           <div class="app-top"><h3>Tmoney GO</h3><span class="app-cat">The wrong app</span></div>
           <p class="app-what">Sounds like the tourist T-money app. It is the Korean transit app, and its sign-up is closed to visitors.</p>
           <dl class="app-fit">
@@ -678,7 +683,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-pit"><b>Watch out.</b> Installing it wastes an evening you could spend eating. For transit use the plastic card, Mobile T-money's Foreigner path, or WOWPASS.</p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-wowpass" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>WOWPASS</h3><span class="app-cat">Money &amp; transit</span></div>
           <p class="app-what">A prepaid card with two wallets — shops and the subway — issued at a kiosk with your passport. No Korean number, no ARC, no bank account.</p>
           <dl class="app-fit">
@@ -691,7 +696,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.wowpass.com" target="_blank" rel="noopener">wowpass.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-korail" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Korail</h3><span class="app-cat">Trains</span></div>
           <p class="app-what">KTX and intercity trains, booked in English with no account, no Korean number and no passport number.</p>
           <dl class="app-fit">

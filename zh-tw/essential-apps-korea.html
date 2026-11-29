@@ -422,6 +422,11 @@ small{font-size:14px;line-height:1.6}
   .pick h2{font-size:22px}
   .total .krw{font-size:33px}
 }
+
+/* ==== Feedback #1: deep-link anchors on app cards (2026-11-29) ==== */
+.app{scroll-margin-top:18px}
+.app:target{border-color:#93C5FD;box-shadow:0 0 0 3px #EFF6FF}
+@media (max-width:600px){.app{scroll-margin-top:14px}}
 </style>
 </head>
 <body>
@@ -505,7 +510,7 @@ small{font-size:14px;line-height:1.6}
 
       <div class="apps" id="app-list">
 
-        <article class="app" data-stage="departure airport" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-arrival" data-stage="departure airport" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>e-Arrival Card</h3><span class="app-cat">入境文件</span></div>
           <p class="app-what">線上填寫的入境卡。免費，取代原本在飛機上填的表格。</p>
           <dl class="app-fit">
@@ -518,7 +523,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-maps" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>NAVER Map</h3><span class="app-cat">地圖</span></div>
           <p class="app-what">韓國人真正在用的地圖。步行、開車與大眾運輸路線都有即時到站資訊，也是用韓文店名找到小店最可靠的方法。</p>
           <dl class="app-fit">
@@ -531,7 +536,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://map.naver.com" target="_blank" rel="noopener">map.naver.com</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-kakaomap" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>KakaoMap</h3><span class="app-cat">地圖——備用</span></div>
           <p class="app-what">第二個意見。在 2026 年的測試裡，它把英文街道地址轉成韓文後找到 NAVER Map 找不到的地點。</p>
           <dl class="app-fit">
@@ -544,7 +549,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://map.kakao.com" target="_blank" rel="noopener">map.kakao.com</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-googlemaps" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Google 地圖</h3><span class="app-cat">地圖——只能找地點</span></div>
           <p class="app-what">在韓國，地點搜尋、評論與大眾運輸路線都能用。步行、開車與自行車路線仍然不行。</p>
           <dl class="app-fit">
@@ -557,7 +562,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.google.com/maps" target="_blank" rel="noopener">google.com/maps</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-papago" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Papago</h3><span class="app-cat">翻譯</span></div>
           <p class="app-what">處理韓文菜單、招牌與簡短對話，比一般聊天機器人更好用的翻譯 App——出發前先裝好離線包。</p>
           <dl class="app-fit">
@@ -570,7 +575,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://papago.naver.com" target="_blank" rel="noopener">papago.naver.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-taxis" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>k.ride</h3><span class="app-cat">計程車</span></div>
           <p class="app-what">Kakao 給旅客用的叫車 App。不用 Kakao 帳號、介面英文，就能叫到同一批 Kakao T 計程車，還會翻譯你和司機的對話。</p>
           <dl class="app-fit">
@@ -583,7 +588,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://kride.kakaomobility.com/" target="_blank" rel="noopener">kride.kakaomobility.com</a></p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-uber" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Uber</h3><span class="app-cat">計程車</span></div>
           <p class="app-what">用你原本就有的帳號叫韓國合法計程車。不必重新註冊，也不需要韓國號碼。</p>
           <dl class="app-fit">
@@ -596,7 +601,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.uber.com/kr/en/" target="_blank" rel="noopener">uber.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-kakaot" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Kakao T</h3><span class="app-cat">計程車</span></div>
           <p class="app-what">韓國主要的計程車 App，也有英文——但它是圍繞 Kakao 帳號與傳簡訊到你自己的號碼設計的。</p>
           <dl class="app-fit">
@@ -609,7 +614,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.kakaomobility.com/" target="_blank" rel="noopener">kakaomobility.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-catchtable" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>CatchTable Global</h3><span class="app-cat">餐廳</span></div>
           <p class="app-what">不用韓國號碼就能預訂或候位 8,000 多家餐廳——把「已客滿」變成可以遠端排的隊伍。</p>
           <dl class="app-fit">
@@ -622,7 +627,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://catchtable.net" target="_blank" rel="noopener">catchtable.net</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-baemin" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Baemin（外送民族）</h3><span class="app-cat">外送</span></div>
           <p class="app-what">韓國最大的外送 App，也是 2026 年對旅客開門的那一個——不用韓國號碼就能用訪客身分下單。</p>
           <dl class="app-fit">
@@ -635,7 +640,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.baemin.com/en/global" target="_blank" rel="noopener">baemin.com/en/global</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-shuttle" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Shuttle</h3><span class="app-cat">外送</span></div>
           <p class="app-what">為看不懂韓文的人設計的外送：英文介面、英文線上客服、可用電子郵件註冊。</p>
           <dl class="app-fit">
@@ -648,7 +653,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.shuttledelivery.co.kr/en/" target="_blank" rel="noopener">shuttledelivery.co.kr</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="noarc foreigncard">
+        <article class="app" id="app-coupangeats" data-stage="korea" data-fit="noarc foreigncard">
           <div class="app-top"><h3>Coupang Eats</h3><span class="app-cat">外送</span></div>
           <p class="app-what">餐廳名單很長、外送很快——前提是你的卡片與姓名配合得起來。</p>
           <dl class="app-fit">
@@ -661,7 +666,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.coupangeats.com" target="_blank" rel="noopener">coupangeats.com</a></p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc">
+        <article class="app" id="app-tmoney" data-stage="airport korea" data-fit="nokorean noarc">
           <div class="app-top"><h3>T-money</h3><span class="app-cat">交通卡</span></div>
           <p class="app-what">全國地鐵、公車與多數計程車都靠它。在便利商店買塑膠卡，或放進 iPhone。</p>
           <dl class="app-fit">
@@ -674,7 +679,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="transit-card-picker.html">比較 T-money、氣候同行卡、WOWPASS 與 NAMANE →</a></p>
         </article>
 
-        <article class="app" data-stage="korea">
+        <article class="app" id="app-tmoneygo" data-stage="korea">
           <div class="app-top"><h3>Tmoney GO</h3><span class="app-cat">用錯的 App</span></div>
           <p class="app-what">聽起來像旅客用的 T-money App。它其實是韓國本土的交通 App，註冊對旅客關閉。</p>
           <dl class="app-fit">
@@ -686,7 +691,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-pit"><b>注意。</b>裝它只是浪費一個晚上，那些時間可以拿去吃東西。交通請用塑膠卡、Mobile T-money 的外國人通道，或 WOWPASS。</p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-wowpass" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>WOWPASS</h3><span class="app-cat">付款與交通</span></div>
           <p class="app-what">一張有兩個錢包的預付卡——購物與地鐵——帶護照在機台就能辦。不用韓國號碼、不用 ARC、不用銀行帳戶。</p>
           <dl class="app-fit">
@@ -699,7 +704,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.wowpass.com" target="_blank" rel="noopener">wowpass.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-korail" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Korail</h3><span class="app-cat">火車</span></div>
           <p class="app-what">KTX 與城際列車，用英文就能訂，不用帳號、不用韓國號碼、不用護照號碼。</p>
           <dl class="app-fit">

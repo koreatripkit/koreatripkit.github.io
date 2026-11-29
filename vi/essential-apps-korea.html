@@ -418,6 +418,11 @@ small{font-size:14px;line-height:1.6}
   .pick h2{font-size:22px}
   .total .krw{font-size:33px}
 }
+
+/* ==== Feedback #1: deep-link anchors on app cards (2026-11-29) ==== */
+.app{scroll-margin-top:18px}
+.app:target{border-color:#93C5FD;box-shadow:0 0 0 3px #EFF6FF}
+@media (max-width:600px){.app{scroll-margin-top:14px}}
 </style>
 </head>
 <body>
@@ -503,7 +508,7 @@ small{font-size:14px;line-height:1.6}
 
       <div class="apps" id="app-list">
 
-        <article class="app" data-stage="departure airport" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-arrival" data-stage="departure airport" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>e-Arrival Card</h3><span class="app-cat">Giấy tờ nhập cảnh</span></div>
           <p class="app-what">Tờ khai nhập cảnh, khai trực tuyến. Miễn phí, và thay cho mẫu giấy bạn vốn phải điền trên máy bay.</p>
           <dl class="app-fit">
@@ -516,7 +521,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-arrivalcard.go.kr</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-maps" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>NAVER Map</h3><span class="app-cat">Bản đồ</span></div>
           <p class="app-what">Bản đồ người Hàn thật sự dùng. Chỉ đường đi bộ, lái xe và giao thông công cộng với giờ đến trực tiếp, và là cách đáng tin duy nhất để tìm một quán nhỏ bằng tên tiếng Hàn.</p>
           <dl class="app-fit">
@@ -529,7 +534,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://map.naver.com" target="_blank" rel="noopener">map.naver.com</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-kakaomap" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>KakaoMap</h3><span class="app-cat">Bản đồ — dự phòng</span></div>
           <p class="app-what">Ý kiến thứ hai. Trong một thử nghiệm năm 2026, ứng dụng tìm được một địa chỉ tiếng Anh mà NAVER Map không tìm ra, bằng cách chuyển sang tiếng Hàn.</p>
           <dl class="app-fit">
@@ -542,7 +547,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://map.kakao.com" target="_blank" rel="noopener">map.kakao.com</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-googlemaps" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Google Maps</h3><span class="app-cat">Bản đồ — chỉ địa điểm</span></div>
           <p class="app-what">Tìm địa điểm, đánh giá và chỉ đường giao thông công cộng dùng được ở Hàn Quốc. Chỉ đường đi bộ, lái xe và xe đạp thì vẫn chưa.</p>
           <dl class="app-fit">
@@ -555,7 +560,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.google.com/maps" target="_blank" rel="noopener">google.com/maps</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-papago" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Papago</h3><span class="app-cat">Dịch thuật</span></div>
           <p class="app-what">Ứng dụng dịch xử lý thực đơn, biển hiệu và hội thoại ngắn bằng tiếng Hàn tốt hơn một chatbot thông thường — với gói ngoại tuyến bạn cài trước khi bay.</p>
           <dl class="app-fit">
@@ -568,7 +573,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://papago.naver.com" target="_blank" rel="noopener">papago.naver.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-taxis" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>k.ride</h3><span class="app-cat">Taxi</span></div>
           <p class="app-what">Ứng dụng gọi taxi của Kakao dành cho du khách. Ứng dụng gọi đúng những xe Kakao T đó mà không cần tài khoản Kakao, bằng tiếng Anh, và dịch cuộc trò chuyện với tài xế.</p>
           <dl class="app-fit">
@@ -581,7 +586,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://kride.kakaomobility.com/" target="_blank" rel="noopener">kride.kakaomobility.com</a></p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-uber" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Uber</h3><span class="app-cat">Taxi</span></div>
           <p class="app-what">Tài khoản bạn đã có, gọi taxi được cấp phép của Hàn Quốc. Không cần đăng ký mới, không cần số Hàn Quốc.</p>
           <dl class="app-fit">
@@ -594,7 +599,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.uber.com/kr/en/" target="_blank" rel="noopener">uber.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-kakaot" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Kakao T</h3><span class="app-cat">Taxi</span></div>
           <p class="app-what">Ứng dụng taxi chính của Hàn Quốc, có tiếng Anh — nhưng được xây quanh tài khoản Kakao và một tin nhắn gửi tới số của chính bạn.</p>
           <dl class="app-fit">
@@ -607,7 +612,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.kakaomobility.com/" target="_blank" rel="noopener">kakaomobility.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-catchtable" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>CatchTable Global</h3><span class="app-cat">Nhà hàng</span></div>
           <p class="app-what">Đặt bàn và danh sách chờ ở hơn 8.000 nhà hàng mà không cần số Hàn Quốc — ứng dụng biến "hết bàn" thành hàng chờ bạn có thể vào từ xa.</p>
           <dl class="app-fit">
@@ -620,7 +625,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://catchtable.net" target="_blank" rel="noopener">catchtable.net</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-baemin" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Baemin</h3><span class="app-cat">Giao đồ ăn</span></div>
           <p class="app-what">Ứng dụng giao hàng lớn nhất Hàn Quốc, và là ứng dụng đã mở cửa cho du khách năm 2026 — đặt hàng với tư cách khách mà không cần số Hàn Quốc.</p>
           <dl class="app-fit">
@@ -633,7 +638,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.baemin.com/en/global" target="_blank" rel="noopener">baemin.com/en/global</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-shuttle" data-stage="korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Shuttle</h3><span class="app-cat">Giao đồ ăn</span></div>
           <p class="app-what">Giao hàng dành cho người không đọc được tiếng Hàn: ứng dụng tiếng Anh, chat trực tiếp tiếng Anh và đăng ký bằng email.</p>
           <dl class="app-fit">
@@ -646,7 +651,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.shuttledelivery.co.kr/en/" target="_blank" rel="noopener">shuttledelivery.co.kr</a></p>
         </article>
 
-        <article class="app" data-stage="korea" data-fit="noarc foreigncard">
+        <article class="app" id="app-coupangeats" data-stage="korea" data-fit="noarc foreigncard">
           <div class="app-top"><h3>Coupang Eats</h3><span class="app-cat">Giao đồ ăn</span></div>
           <p class="app-what">Giao hàng nhanh với danh sách nhà hàng lớn, nếu thẻ và tên của bạn hợp nhau.</p>
           <dl class="app-fit">
@@ -659,7 +664,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.coupangeats.com" target="_blank" rel="noopener">coupangeats.com</a></p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc">
+        <article class="app" id="app-tmoney" data-stage="airport korea" data-fit="nokorean noarc">
           <div class="app-top"><h3>T-money</h3><span class="app-cat">Thẻ giao thông</span></div>
           <p class="app-what">Chiếc thẻ chạy tàu điện, xe buýt và hầu hết taxi trên toàn quốc. Mua thẻ nhựa ở cửa hàng tiện lợi, hoặc đưa vào iPhone.</p>
           <dl class="app-fit">
@@ -672,7 +677,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="transit-card-picker.html">So sánh T-money, Climate Card, WOWPASS và NAMANE →</a></p>
         </article>
 
-        <article class="app" data-stage="korea">
+        <article class="app" id="app-tmoneygo" data-stage="korea">
           <div class="app-top"><h3>Tmoney GO</h3><span class="app-cat">Ứng dụng sai</span></div>
           <p class="app-what">Nghe như ứng dụng T-money cho du khách. Đây là ứng dụng giao thông cho người Hàn, và đăng ký đóng với du khách.</p>
           <dl class="app-fit">
@@ -684,7 +689,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-pit"><b>Lưu ý.</b> Cài nó chỉ làm mất một buổi tối bạn có thể dùng để ăn. Để đi lại, hãy dùng thẻ nhựa, lối Người nước ngoài của Mobile T-money, hoặc WOWPASS.</p>
         </article>
 
-        <article class="app" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-wowpass" data-stage="airport korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>WOWPASS</h3><span class="app-cat">Tiền &amp; giao thông</span></div>
           <p class="app-what">Thẻ trả trước với hai ví — mua sắm và tàu điện — phát hành tại máy bằng hộ chiếu. Không cần số Hàn Quốc, không cần ARC, không cần tài khoản ngân hàng.</p>
           <dl class="app-fit">
@@ -697,7 +702,7 @@ small{font-size:14px;line-height:1.6}
           <p class="app-link"><a href="https://www.wowpass.com" target="_blank" rel="noopener">wowpass.com</a></p>
         </article>
 
-        <article class="app" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
+        <article class="app" id="app-korail" data-stage="departure korea" data-fit="nokorean noarc foreigncard">
           <div class="app-top"><h3>Korail</h3><span class="app-cat">Tàu</span></div>
           <p class="app-what">Tàu KTX và tàu liên tỉnh, đặt bằng tiếng Anh mà không cần tài khoản, không cần số Hàn Quốc và không cần số hộ chiếu.</p>
           <dl class="app-fit">
