@@ -2,16 +2,14 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
+<script>/* 홈을 /index.html 로 열어도 주소를 / 로 바꿔 한 주소로 모은다 (GA4·공유·색인 중복 방지) */(function(){var p=location.pathname;if(/\/index\.html$/.test(p)){try{history.replaceState(history.state,'',p.replace(/\/index\.html$/,'/')+location.search+location.hash)}catch(e){}}})();</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MM0Q7BDXTL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  /* 정규 주소로 보낸다: /index.html·/ja/index.html 직접 유입도 /·/ja/ 로 합쳐진다 */
-  gtag('config', 'G-MM0Q7BDXTL', {
-    page_location: location.origin + location.pathname.replace(/\/index\.html$/, '/') + location.search
-  });
+  gtag('config', 'G-MM0Q7BDXTL');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFFFFF">
