@@ -422,6 +422,92 @@ html{color-scheme:light}
 
 /* @@/KTK-SCAN-V2@@ */
 </style>
+<style id="ktk-acc-css">
+/* ===== Korea Trip Kit — bottom accordions (2026-12-14) =====
+   One-line <summary> rows by default on every screen; tap to open the detail. */
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:8px}
+
+/* --- item row: checklist / rules / FAQ / walls --- */
+.acc-list{display:block}
+.acc-row{border:1px solid var(--line,#E2E8F0);border-radius:12px;background:#fff;margin:0 0 8px;padding:0 15px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-row:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-row[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 14px 30px -26px rgba(15,35,65,.5)}
+.acc-row>summary{display:flex;align-items:center;gap:11px;min-height:52px;padding:11px 0;
+  font-size:15px;font-weight:640;line-height:1.32;color:var(--ink,#0F172A);letter-spacing:-.015em}
+.acc-row>summary .acc-t{flex:1 1 auto;min-width:0}
+.acc-row>summary .acc-n{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#2563EB;letter-spacing:.04em;min-width:17px}
+.acc-row>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 2px 3px 0;
+  border-right:1.7px solid #94A3B8;border-bottom:1.7px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-row[open]>summary::after{transform:rotate(-135deg);margin-bottom:-3px;border-color:#2563EB}
+.acc-row>.acc-body{padding:0 0 15px;font-size:14px;line-height:1.62;color:var(--body,#334155)}
+.acc-row>.acc-body>*{margin-top:0}
+.acc-row>.acc-body>*:last-child{margin-bottom:0}
+.acc-row>.acc-body p{margin:0 0 8px}
+.acc-row>.acc-body ul,.acc-row>.acc-body ol{margin:6px 0 8px;padding-left:19px}
+.acc-row>.acc-body li{margin-bottom:5px}
+.acc-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;align-items:start}
+
+/* --- section fold: one-line heading + chevron --- */.acc-sec{border:1px solid var(--line,#E2E8F0);border-radius:14px;background:#fff;margin:0 0 12px;padding:0 19px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-sec:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-sec[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 18px 38px -32px rgba(15,35,65,.55)}
+.acc-sec>summary{display:flex;align-items:center;gap:16px;padding:16px 0}
+.acc-sec>summary h2{margin:0;flex:1 1 auto;min-width:0;font-size:19px;line-height:1.28;
+  letter-spacing:-.025em;font-weight:700;color:var(--ink,#0F172A)}
+.acc-sec>summary h2::before{display:none!important}
+.acc-sec>summary::after{content:"";flex:0 0 auto;width:9px;height:9px;margin:0 3px 4px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+.acc-sec>.acc-body{padding:0 0 20px}
+.acc-sec>.acc-body>*{margin-top:0}
+.acc-sec>.acc-body>*:last-child{margin-bottom:0}
+.acc-lead{margin:0 0 15px!important;color:var(--muted,#64748B);font-size:14.5px;line-height:1.55;max-width:64ch}
+.acc-prose>summary h2{font-size:18.5px!important;margin:0!important}
+
+/* existing "show the full table" folds: closed on desktop too */
+@media (min-width:641px){
+  details.fold>summary{display:flex!important}
+  details.fold{border-top:1px solid var(--line,#E2E8F0);margin-top:4px;padding-top:0}
+}
+
+/* existing "show the full table" folds use the same chevron */
+.fold>summary::after{content:""!important;flex:0 0 auto;width:9px;height:9px;margin:0 4px 3px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;font-size:0;line-height:0;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.fold[open]>summary::after{content:""!important;transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+
+@media (max-width:820px){
+  .acc-2col{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:640px){
+  .acc-row{padding:0 13px;border-radius:11px;margin-bottom:7px}
+  .acc-row>summary{min-height:48px;padding:10px 0;font-size:14px;gap:9px}
+  .acc-row>.acc-body{padding-bottom:13px;font-size:13.6px;line-height:1.58}
+  .acc-sec{padding:0 15px;border-radius:12px;margin-bottom:10px}
+  .acc-sec>summary{padding:14px 0;gap:11px}
+  .acc-sec>summary h2{font-size:16.5px;line-height:1.3}
+  .acc-sec>.acc-body{padding-bottom:16px}
+  .acc-lead{font-size:13.5px}
+  .acc-prose>summary h2{font-size:15.5px!important}
+}
+
+/* the home "why these numbers" block sits inside a 2-col grid: let it span */
+.about-strip>details{grid-column:1/-1}
+.about-strip>.acc-sec>.acc-body>div:first-child{max-width:64ch}
+
+/* FAQ blocks keep their own container rules — give the rows the card look back */
+.faq .acc-row{padding:0 15px;border-bottom:1px solid var(--line,#E2E8F0)}
+.faq .acc-row>summary{font-size:15px;font-weight:640;letter-spacing:-.015em}
+.faq .acc-row>summary::after,.faq .acc-row[open]>summary::after{content:""!important}
+.faq .acc-row>.acc-body{padding-top:2px}
+@media (max-width:640px){.faq .acc-row{padding:0 13px}}
+
+</style>
 </head>
 <body>
 
@@ -481,12 +567,13 @@ html{color-scheme:light}
       <div class="summary">
         <p><b>簡短版。</b>本站沒有會員帳號、沒有電子報，也沒有會保存你訊息的聯絡表單。我們不會要你的姓名、護照號碼、卡號或住址。真正被收集的只有一般網頁伺服器紀錄、Google Analytics 4（彙總的造訪統計），以及 Google AdSense 的 Cookie；若你點擊聯盟連結，還會有合作夥伴的 Cookie。你隨時可以用第 4 節的連結關閉個人化廣告。</p>
       </div>
-
-      <h2 id="who">1. 誰負責</h2>
-      <p>Korea Trip Kit（以下稱「本站」、「我們」）是由一位住在韓國的編輯獨立經營的旅遊資訊網站。任何隱私問題或請求，請寄信到 <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a>，與<a href="contact.html">聯絡頁面</a>上的是同一個信箱。隱私請求會在 30 天內回覆。</p>
-
-      <h2 id="collect">2. 我們收集什麼</h2>
-      <p>收集範圍只限靜態網站運作所需。</p>
+      <details class="acc-sec acc-prose" open>
+        <summary><h2 id="who">1. 誰負責</h2></summary>
+        <div class="acc-body"><p>Korea Trip Kit（以下稱「本站」、「我們」）是由一位住在韓國的編輯獨立經營的旅遊資訊網站。任何隱私問題或請求，請寄信到 <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a>，與<a href="contact.html">聯絡頁面</a>上的是同一個信箱。隱私請求會在 30 天內回覆。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="collect">2. 我們收集什麼</h2></summary>
+        <div class="acc-body"><p>收集範圍只限靜態網站運作所需。</p>
       <table>
         <thead><tr><th>項目</th><th>用途</th><th>誰看得到</th></tr></thead>
         <tbody>
@@ -497,45 +584,54 @@ html{color-scheme:light}
         </tbody>
       </table>
       <p>我們沒有會員系統、留言系統、電子報。唯一的流量分析工具是第 3 節說明的 Google Analytics 4；我們不會用它建立廣告個人檔案，也不會用它辨識你。我們不販售個人資訊，不會刻意收集敏感性資料，也從不索取護照、身分證字號、信用卡或銀行帳號。</p>
-      <p>計算機完全在你的瀏覽器裡執行。你輸入的金額——票價、消費總額——不會傳送給我們，也不會被儲存在任何地方。</p>
-
-      <h2 id="cookies">3. Cookie 與類似技術</h2>
-      <p>Cookie 是網站或其合作夥伴存放在你瀏覽器裡的小型文字檔。本站只透過第三方使用 Cookie：Google AdSense 用於廣告，以及你點擊合作夥伴連結時的聯盟夥伴。你可以在瀏覽器設定中封鎖或刪除 Cookie。封鎖廣告 Cookie 不會影響頁面與計算機的運作。</p>
-      <p>我們也用 Google Analytics 4（評估 ID G-MM0Q7BDXTL）衡量網站的使用情況。它會設定第一方 Cookie（<i>_ga</i> 與 <i>_ga_MM0Q7BDXTL</i>，最長兩年）與隨機用戶端 ID，記錄你開啟的頁面、來源網站、瀏覽器與裝置類型，以及由 IP 位址推估的粗略地區（Google 不保存完整 IP 位址）。我們看到的只有彙總資料：瀏覽次數、訪客來自哪些國家與裝置、哪些連結被點擊。這些只用在決定保留與改善哪些頁面，不用於廣告或個人檔案分析，也不會與你的姓名、電子郵件或任何帳號連結。若要退出，可安裝 Google Analytics 退出瀏覽器外掛（<a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">tools.google.com/dlpage/gaoptout</a>），它會在每個網站停止 Google Analytics；也可以在瀏覽器設定中封鎖或刪除 Cookie。兩種方式都不影響頁面與計算機的運作。Google 對其如何處理採用其服務之網站資料的說明，見 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>。</p>
-
-      <h2 id="adsense">4. Google AdSense 與第三方廣告</h2>
-      <p>本站顯示的廣告由 Google 銷售與投放。Google 及其合作夥伴會使用 Cookie，根據你先前造訪本站及其他網站的紀錄投放廣告。</p>
+      <p>計算機完全在你的瀏覽器裡執行。你輸入的金額——票價、消費總額——不會傳送給我們，也不會被儲存在任何地方。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="cookies">3. Cookie 與類似技術</h2></summary>
+        <div class="acc-body"><p>Cookie 是網站或其合作夥伴存放在你瀏覽器裡的小型文字檔。本站只透過第三方使用 Cookie：Google AdSense 用於廣告，以及你點擊合作夥伴連結時的聯盟夥伴。你可以在瀏覽器設定中封鎖或刪除 Cookie。封鎖廣告 Cookie 不會影響頁面與計算機的運作。</p>
+      <p>我們也用 Google Analytics 4（評估 ID G-MM0Q7BDXTL）衡量網站的使用情況。它會設定第一方 Cookie（<i>_ga</i> 與 <i>_ga_MM0Q7BDXTL</i>，最長兩年）與隨機用戶端 ID，記錄你開啟的頁面、來源網站、瀏覽器與裝置類型，以及由 IP 位址推估的粗略地區（Google 不保存完整 IP 位址）。我們看到的只有彙總資料：瀏覽次數、訪客來自哪些國家與裝置、哪些連結被點擊。這些只用在決定保留與改善哪些頁面，不用於廣告或個人檔案分析，也不會與你的姓名、電子郵件或任何帳號連結。若要退出，可安裝 Google Analytics 退出瀏覽器外掛（<a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">tools.google.com/dlpage/gaoptout</a>），它會在每個網站停止 Google Analytics；也可以在瀏覽器設定中封鎖或刪除 Cookie。兩種方式都不影響頁面與計算機的運作。Google 對其如何處理採用其服務之網站資料的說明，見 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="adsense">4. Google AdSense 與第三方廣告</h2></summary>
+        <div class="acc-body"><p>本站顯示的廣告由 Google 銷售與投放。Google 及其合作夥伴會使用 Cookie，根據你先前造訪本站及其他網站的紀錄投放廣告。</p>
       <ul>
         <li>Google 使用廣告 Cookie，讓它與其合作夥伴能依據你造訪本站與網路上其他網站的情況，向你投放廣告。</li>
         <li>Google 為此使用 DoubleClick DART Cookie，並可能使用行動裝置上的廣告識別碼。</li>
         <li>第三方供應商與廣告聯播網也可能透過這裡顯示的廣告，在你的瀏覽器上放置或讀取 Cookie。</li>
       </ul>
       <p>你可以在 <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> 關閉 Google 的個人化廣告。你也可以在 <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a> 關閉多家第三方供應商的個人化廣告，歐洲經濟區另可透過 <a href="https://www.youronlinechoices.com" target="_blank" rel="noopener">youronlinechoices.com</a>。Google 對其如何使用採用其服務之網站資訊的說明，見 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>。</p>
-      <p>在法律要求取得同意的地區——歐洲經濟區、英國與瑞士——在你同意之前不會啟用個人化廣告。拒絕或之後改變心意，都會保留非個人化廣告。你的選擇會記錄在 Cookie 中。</p>
-
-      <h2 id="affiliate">5. 聯盟連結</h2>
-      <p>部分外部連結是聯盟連結：eSIM、交通與付款卡、車票等旅遊服務。若你點擊並完成購買，合作夥伴可能支付本站佣金。你支付的價格不變，佣金也不會影響頁面推薦什麼，或某項產品在比較中的位置。</p>
-      <p>一旦跟著聯盟連結過去，你就在合作夥伴的網站上，適用的是對方的隱私權政策與 Cookie，而不是我們的。我們不會從那些夥伴收到你的姓名、電子郵件、卡片資料或訂單內容；最多只會以彙總形式知道有一筆銷售是本站轉介的。</p>
-
-      <h2 id="legal-basis">6. 法律依據與你的權利</h2>
-      <p>在適用 GDPR 或英國 GDPR 的情形下，我們的法律依據為：伺服器紀錄、網站安全與 Google Analytics 的彙總流量分析屬正當利益，個人化廣告與廣告 Cookie 則以同意為依據。你可能擁有查閱、更正或刪除個人資料的權利，反對或限制處理的權利，撤回同意的權利，以及向監管機關申訴的權利。由於我們幾乎不持有個人資料，這類請求多半會以「沒有儲存可辨識的資料」作結。請透過<a href="contact.html">聯絡頁面</a>提出。</p>
-      <p>加州居民可要求揭露所收集個人資訊的類別。依 CCPA/CPRA 的定義，我們不販售也不分享個人資訊。</p>
-
-      <h2 id="retention">7. 保存與安全</h2>
-      <p>伺服器紀錄由代管服務商保存一小段營運所需期間後刪除。本站以 HTTPS 提供。由於沒有會員帳號、也不保存訊息，並不存在可被入侵的使用者資料庫。</p>
-
-      <h2 id="children">8. 兒童</h2>
-      <p>本站對象為規劃旅行的成年人，並非針對 16 歲以下兒童。我們不會刻意收集兒童的個人資訊。若你認為兒童曾向我們提供個人資訊，請聯絡我們，我們會刪除。</p>
-
-      <h2 id="links">9. 其他網站</h2>
-      <p>本站頁面會連結到營運單位網站、App 商店與訂房夥伴。我們不對其內容或資料處理方式負責。註冊帳號或付款前，請先讀他們的政策。</p>
-
-      <h2 id="changes">10. 政策變更</h2>
-      <p>若本站收集的內容改變——例如加入流量分析或電子報——本頁會更新，頁首日期也會更改。重大變更會在頁面上摘要說明，而不是悄悄改掉。</p>
-
-      <h2 id="contact">11. 聯絡</h2>
-      <p>隱私問題、資料請求與更正：來信 <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a>（<a href="contact.html">聯絡頁面</a>上也是這個信箱）。我們不會把你的訊息用於行銷，也不會把你加入任何名單。</p>
-    </div>
+      <p>在法律要求取得同意的地區——歐洲經濟區、英國與瑞士——在你同意之前不會啟用個人化廣告。拒絕或之後改變心意，都會保留非個人化廣告。你的選擇會記錄在 Cookie 中。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="affiliate">5. 聯盟連結</h2></summary>
+        <div class="acc-body"><p>部分外部連結是聯盟連結：eSIM、交通與付款卡、車票等旅遊服務。若你點擊並完成購買，合作夥伴可能支付本站佣金。你支付的價格不變，佣金也不會影響頁面推薦什麼，或某項產品在比較中的位置。</p>
+      <p>一旦跟著聯盟連結過去，你就在合作夥伴的網站上，適用的是對方的隱私權政策與 Cookie，而不是我們的。我們不會從那些夥伴收到你的姓名、電子郵件、卡片資料或訂單內容；最多只會以彙總形式知道有一筆銷售是本站轉介的。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="legal-basis">6. 法律依據與你的權利</h2></summary>
+        <div class="acc-body"><p>在適用 GDPR 或英國 GDPR 的情形下，我們的法律依據為：伺服器紀錄、網站安全與 Google Analytics 的彙總流量分析屬正當利益，個人化廣告與廣告 Cookie 則以同意為依據。你可能擁有查閱、更正或刪除個人資料的權利，反對或限制處理的權利，撤回同意的權利，以及向監管機關申訴的權利。由於我們幾乎不持有個人資料，這類請求多半會以「沒有儲存可辨識的資料」作結。請透過<a href="contact.html">聯絡頁面</a>提出。</p>
+      <p>加州居民可要求揭露所收集個人資訊的類別。依 CCPA/CPRA 的定義，我們不販售也不分享個人資訊。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="retention">7. 保存與安全</h2></summary>
+        <div class="acc-body"><p>伺服器紀錄由代管服務商保存一小段營運所需期間後刪除。本站以 HTTPS 提供。由於沒有會員帳號、也不保存訊息，並不存在可被入侵的使用者資料庫。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="children">8. 兒童</h2></summary>
+        <div class="acc-body"><p>本站對象為規劃旅行的成年人，並非針對 16 歲以下兒童。我們不會刻意收集兒童的個人資訊。若你認為兒童曾向我們提供個人資訊，請聯絡我們，我們會刪除。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="links">9. 其他網站</h2></summary>
+        <div class="acc-body"><p>本站頁面會連結到營運單位網站、App 商店與訂房夥伴。我們不對其內容或資料處理方式負責。註冊帳號或付款前，請先讀他們的政策。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="changes">10. 政策變更</h2></summary>
+        <div class="acc-body"><p>若本站收集的內容改變——例如加入流量分析或電子報——本頁會更新，頁首日期也會更改。重大變更會在頁面上摘要說明，而不是悄悄改掉。</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="contact">11. 聯絡</h2></summary>
+        <div class="acc-body"><p>隱私問題、資料請求與更正：來信 <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a>（<a href="contact.html">聯絡頁面</a>上也是這個信箱）。我們不會把你的訊息用於行銷，也不會把你加入任何名單。</p></div>
+      </details></div>
   </div>
 </main>
 
@@ -551,5 +647,79 @@ html{color-scheme:light}
     <p style="margin-top:10px">Korea Trip Kit · 2026年11月29日更新</p>
   </div>
 </footer>
+<script id="ktk-acc-js">/* Korea Trip Kit — smooth accordion (2026-12-14) */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function bodyOf(d){
+    for (var i=0;i<d.children.length;i++){
+      var n = d.children[i];
+      if (n.tagName !== 'SUMMARY') return n;
+    }
+    return null;
+  }
+  function openIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = true; return; }
+    d.open = true;
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:'0px',opacity:.35},{height:h+'px',opacity:1}],
+                      {duration:280, easing:'cubic-bezier(.22,.7,.3,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; };
+  }
+  function closeIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = false; return; }
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],
+                      {duration:200, easing:'cubic-bezier(.4,0,.55,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; d.open = false; };
+    else d.open = false;
+  }
+  function toggleFrom(summary){
+    var d = summary.parentElement;
+    if (!d || d.tagName !== 'DETAILS') return false;
+    if (d.open) closeIt(d); else openIt(d);
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('a,button,input,select,textarea,label')) return;
+    var s = t.closest('summary');
+    if (!s) return;
+    if (!s.parentElement || s.parentElement.tagName !== 'DETAILS') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var s = document.activeElement;
+    if (!s || s.tagName !== 'SUMMARY') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  function openHash(){
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(id) || document.getElementsByName(id)[0]; } catch(err){ return; }
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : (el.closest ? el.closest('details') : null);
+    if (d && !d.open) d.open = true;
+    if (el.tagName === 'SECTION'){
+      var f = el.querySelector('details.fold, details.acc-sec');
+      if (f && !f.open) f.open = true;
+    }
+    setTimeout(function(){
+      var scroller = (d && d.closest('.acc-sec')) || d || el;
+      try { scroller.scrollIntoView({block:'start'}); } catch(err2){ }
+    }, 70);
+  }
+  window.addEventListener('hashchange', openHash);
+  if (location.hash) window.addEventListener('load', openHash);
+})();
+</script>
 </body>
 </html>

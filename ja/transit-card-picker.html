@@ -694,6 +694,92 @@ html{color-scheme:light}
 
 /* @@/KTK-SCAN-V2@@ */
 </style>
+<style id="ktk-acc-css">
+/* ===== Korea Trip Kit — bottom accordions (2026-12-14) =====
+   One-line <summary> rows by default on every screen; tap to open the detail. */
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:8px}
+
+/* --- item row: checklist / rules / FAQ / walls --- */
+.acc-list{display:block}
+.acc-row{border:1px solid var(--line,#E2E8F0);border-radius:12px;background:#fff;margin:0 0 8px;padding:0 15px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-row:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-row[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 14px 30px -26px rgba(15,35,65,.5)}
+.acc-row>summary{display:flex;align-items:center;gap:11px;min-height:52px;padding:11px 0;
+  font-size:15px;font-weight:640;line-height:1.32;color:var(--ink,#0F172A);letter-spacing:-.015em}
+.acc-row>summary .acc-t{flex:1 1 auto;min-width:0}
+.acc-row>summary .acc-n{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#2563EB;letter-spacing:.04em;min-width:17px}
+.acc-row>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 2px 3px 0;
+  border-right:1.7px solid #94A3B8;border-bottom:1.7px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-row[open]>summary::after{transform:rotate(-135deg);margin-bottom:-3px;border-color:#2563EB}
+.acc-row>.acc-body{padding:0 0 15px;font-size:14px;line-height:1.62;color:var(--body,#334155)}
+.acc-row>.acc-body>*{margin-top:0}
+.acc-row>.acc-body>*:last-child{margin-bottom:0}
+.acc-row>.acc-body p{margin:0 0 8px}
+.acc-row>.acc-body ul,.acc-row>.acc-body ol{margin:6px 0 8px;padding-left:19px}
+.acc-row>.acc-body li{margin-bottom:5px}
+.acc-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;align-items:start}
+
+/* --- section fold: one-line heading + chevron --- */.acc-sec{border:1px solid var(--line,#E2E8F0);border-radius:14px;background:#fff;margin:0 0 12px;padding:0 19px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-sec:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-sec[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 18px 38px -32px rgba(15,35,65,.55)}
+.acc-sec>summary{display:flex;align-items:center;gap:16px;padding:16px 0}
+.acc-sec>summary h2{margin:0;flex:1 1 auto;min-width:0;font-size:19px;line-height:1.28;
+  letter-spacing:-.025em;font-weight:700;color:var(--ink,#0F172A)}
+.acc-sec>summary h2::before{display:none!important}
+.acc-sec>summary::after{content:"";flex:0 0 auto;width:9px;height:9px;margin:0 3px 4px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+.acc-sec>.acc-body{padding:0 0 20px}
+.acc-sec>.acc-body>*{margin-top:0}
+.acc-sec>.acc-body>*:last-child{margin-bottom:0}
+.acc-lead{margin:0 0 15px!important;color:var(--muted,#64748B);font-size:14.5px;line-height:1.55;max-width:64ch}
+.acc-prose>summary h2{font-size:18.5px!important;margin:0!important}
+
+/* existing "show the full table" folds: closed on desktop too */
+@media (min-width:641px){
+  details.fold>summary{display:flex!important}
+  details.fold{border-top:1px solid var(--line,#E2E8F0);margin-top:4px;padding-top:0}
+}
+
+/* existing "show the full table" folds use the same chevron */
+.fold>summary::after{content:""!important;flex:0 0 auto;width:9px;height:9px;margin:0 4px 3px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;font-size:0;line-height:0;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.fold[open]>summary::after{content:""!important;transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+
+@media (max-width:820px){
+  .acc-2col{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:640px){
+  .acc-row{padding:0 13px;border-radius:11px;margin-bottom:7px}
+  .acc-row>summary{min-height:48px;padding:10px 0;font-size:14px;gap:9px}
+  .acc-row>.acc-body{padding-bottom:13px;font-size:13.6px;line-height:1.58}
+  .acc-sec{padding:0 15px;border-radius:12px;margin-bottom:10px}
+  .acc-sec>summary{padding:14px 0;gap:11px}
+  .acc-sec>summary h2{font-size:16.5px;line-height:1.3}
+  .acc-sec>.acc-body{padding-bottom:16px}
+  .acc-lead{font-size:13.5px}
+  .acc-prose>summary h2{font-size:15.5px!important}
+}
+
+/* the home "why these numbers" block sits inside a 2-col grid: let it span */
+.about-strip>details{grid-column:1/-1}
+.about-strip>.acc-sec>.acc-body>div:first-child{max-width:64ch}
+
+/* FAQ blocks keep their own container rules — give the rows the card look back */
+.faq .acc-row{padding:0 15px;border-bottom:1px solid var(--line,#E2E8F0)}
+.faq .acc-row>summary{font-size:15px;font-weight:640;letter-spacing:-.015em}
+.faq .acc-row>summary::after,.faq .acc-row[open]>summary::after{content:""!important}
+.faq .acc-row>.acc-body{padding-top:2px}
+@media (max-width:640px){.faq .acc-row{padding:0 13px}}
+
+</style>
 </head>
 <body>
 
@@ -830,11 +916,10 @@ html{color-scheme:light}
 
   <section id="compare">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>4つのカードを並べて比べる</h2>
-        <p>それぞれ何なのか、乗る前にいくらかかるのか、そしてどこから使えなくなるのか。</p>
-      </div>
-      <div class="tbl-scroll">
+    <details class="acc-sec">
+      <summary><h2>4つのカードを並べて比べる</h2></summary>
+      <div class="acc-body"><p class="acc-lead">それぞれ何なのか、乗る前にいくらかかるのか、そしてどこから使えなくなるのか。</p>
+        <div class="tbl-scroll">
         <table class="cards-table">
           <thead>
             <tr><th>カード</th><th>最初にかかる費用</th><th>使える範囲</th><th>チャージ方法</th><th>向いている人</th></tr>
@@ -847,8 +932,9 @@ html{color-scheme:light}
             <tr><td class="c-name"><b>NAMANE</b><br><small>プリペイドカード（財布が2つ）</small></td><td data-label="最初にかかる費用">₩7,000<br><small>キャラクターデザインは₩6,000〜10,000</small></td><td data-label="使える範囲">店舗と全国の交通（KTX・有料道路も）。残高はアプリで2つの財布の間を移せます。</td><td data-label="チャージ方法">アプリでVisa・Mastercard・JCB、またはキオスクで現金。</td><td data-label="向いている人">Visaしか持っていない人、カードを自分好みにしたい人。</td></tr>
           </tbody>
         </table>
-      </div>
-    </div>
+      </div></div>
+    </details>
+  </div>
   </section>
 
   <section id="rules">
@@ -857,15 +943,15 @@ html{color-scheme:light}
         <h2>答えを変える2026年のルール</h2>
         <p>多くのガイドは2023〜24年の制度を説明したままです。今変わっているのは次の点です。</p>
       </div>
-      <div class="rules">
-        <div class="rule"><div class="rule-n">01</div><div><h4>気候同行カードの30日券は廃止された</h4><p>住民向けの定期券は2026年になくなり、払い戻し式の券に移行しました。旅行者向けに残っているのは1・2・3・5・7日券だけです。</p></div></div>
-        <div class="rule"><div class="rule-n">02</div><div><h4>短期券はソウル限定になった</h4><p>2026年10月1日から、金浦・高陽・果川・九里・城南・河南・南楊州は対象外になりました。金浦ゴールドラインも使えません。</p></div></div>
-        <div class="rule"><div class="rule-n">03</div><div><h4>改札で海外カードはタッチできない</h4><p>2026年現在、ソウルの改札や市内バスはVisa・Mastercard・Apple Payを読み取りません。T-moneyによると、ソウルの市内バスが海外のタッチ決済カードに対応するのは2027年です。今はまだ使えません。</p></div></div>
-        <div class="rule"><div class="rule-n">04</div><div><h4>駅の券売機は海外カードに対応した</h4><p>2026年3月から、1〜8号線273駅の新型券売機では、Visa・Mastercard・JCB・UnionPay（10月からはAmexも）で1回券と気候同行カードが買えます。Kakao PayとNaver Payにも対応しています。</p></div></div>
-        <div class="rule"><div class="rule-n">05</div><div><h4>ただしT-moneyのチャージは今も現金</h4><p>コンビニと駅のチャージ機はウォン紙幣だけです。現金を持ち歩きたくない人は、WOWPASS、NAMANE、またはスマホのアプリが必要です。</p></div></div>
-        <div class="rule"><div class="rule-n">06</div><div><h4>WOWPASSとNAMANEは財布が2つ</h4><p>買い物用の残高と交通用の残高は別々です。店用に₩50,000を入れても、地下鉄には1ウォンも入りません。</p></div></div>
-        <div class="rule"><div class="rule-n">07</div><div><h4>2026年のソウル運賃</h4><p>地下鉄はカードで₩1,550（1回券は₩1,650）、市内バス₩1,500、村バス₩1,200。30分以内の乗り継ぎは無料です。</p></div></div>
-        <div class="rule"><div class="rule-n">08</div><div><h4>券のカウントは券売機から始まる</h4><p>短期券はチャージした瞬間に始まり、事前チャージはできません。カードだけ先に買っておいて、乗り始める日の朝にチャージしましょう。</p></div></div>
+      <div class="acc-list acc-2col">
+        <details class="acc-row"><summary><span class="acc-n">01</span><span class="acc-t">気候同行カードの30日券は廃止された</span></summary><div class="acc-body"><p>住民向けの定期券は2026年になくなり、払い戻し式の券に移行しました。旅行者向けに残っているのは1・2・3・5・7日券だけです。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">02</span><span class="acc-t">短期券はソウル限定になった</span></summary><div class="acc-body"><p>2026年10月1日から、金浦・高陽・果川・九里・城南・河南・南楊州は対象外になりました。金浦ゴールドラインも使えません。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">03</span><span class="acc-t">改札で海外カードはタッチできない</span></summary><div class="acc-body"><p>2026年現在、ソウルの改札や市内バスはVisa・Mastercard・Apple Payを読み取りません。T-moneyによると、ソウルの市内バスが海外のタッチ決済カードに対応するのは2027年です。今はまだ使えません。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">04</span><span class="acc-t">駅の券売機は海外カードに対応した</span></summary><div class="acc-body"><p>2026年3月から、1〜8号線273駅の新型券売機では、Visa・Mastercard・JCB・UnionPay（10月からはAmexも）で1回券と気候同行カードが買えます。Kakao PayとNaver Payにも対応しています。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">05</span><span class="acc-t">ただしT-moneyのチャージは今も現金</span></summary><div class="acc-body"><p>コンビニと駅のチャージ機はウォン紙幣だけです。現金を持ち歩きたくない人は、WOWPASS、NAMANE、またはスマホのアプリが必要です。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">06</span><span class="acc-t">WOWPASSとNAMANEは財布が2つ</span></summary><div class="acc-body"><p>買い物用の残高と交通用の残高は別々です。店用に₩50,000を入れても、地下鉄には1ウォンも入りません。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">07</span><span class="acc-t">2026年のソウル運賃</span></summary><div class="acc-body"><p>地下鉄はカードで₩1,550（1回券は₩1,650）、市内バス₩1,500、村バス₩1,200。30分以内の乗り継ぎは無料です。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">08</span><span class="acc-t">券のカウントは券売機から始まる</span></summary><div class="acc-body"><p>短期券はチャージした瞬間に始まり、事前チャージはできません。カードだけ先に買っておいて、乗り始める日の朝にチャージしましょう。</p></div></details>
       </div>
     </div>
   </section>
@@ -875,27 +961,12 @@ html{color-scheme:light}
       <div class="sec-head">
         <h2>買う前に旅行者がよく聞くこと</h2>
       </div>
-      <div class="faq">
-        <details open>
-          <summary>気候同行カードは仁川空港から使えますか？</summary>
-          <p>入国時は使えません。仁川空港の第1・第2旅客ターミナルで<i>降りる</i>ことはできますが、そこから列車に乗ることはできません。1回券のAREX（ソウル駅まで₩4,750、第2ターミナル発は₩5,350）かT-moneyで市内に出て、市内で券をスタートしてください。帰りは、有効期間が残っていればソウルから空港までそのまま乗れます。いつもどおり改札にカードを当ててください。</p>
-        </details>
-        <details>
-          <summary>ソウルに3〜5日なら、気候同行カードはT-moneyより安いですか？</summary>
-          <p>1日2回以上乗るなら、たいてい安くなります。3日券は₩10,000、1日あたり₩3,333。1回₩1,550ですから、1日約2.2回から逆転します。7日券は₩20,000、1日あたり₩2,857で、1.85回から得になります。短期間で1日1〜2回しかしないなら、都度払いのT-moneyのほうが安くて簡単です。</p>
-        </details>
-        <details>
-          <summary>海外のクレジットカードやApple Payで地下鉄に乗れますか？</summary>
-          <p>乗れません。韓国の改札とバスの読み取り機は交通カード用で、2026年時点ではVisaやMastercard、海外発行のApple Payカードを受け付けません。Apple Pay自体は、タッチ決済端末のある店（コンビニ、スターバックス、大型スーパー）では使えます。交通にはT-money、気候同行カード、またはApple Walletに入れたT-moneyを使ってください。</p>
-        </details>
-        <details>
-          <summary>キャッシュレス旅行なら、WOWPASSと気候同行カードのどちら？</summary>
-          <p>解決する問題が違います。気候同行カードはソウルの乗車が乗り放題になり、よく乗る人には一番安い移動手段です。駅の券売機で海外カードを使って買うこともチャージすることもできます。WOWPASSは現金を完全に置き換えます。店用の財布と交通用のT-money財布が1枚になり、手数料は₩5,000〜6,000。移動が多いなら券、買い物と食事が中心で移動が少ないなら、WOWPASSのほうが1枚で済みます。</p>
-        </details>
-        <details>
-          <summary>T-moneyは釜山や済州でも使えますか？</summary>
-          <p>使えます。T-moneyは全国共通のカードで、釜山の地下鉄と市内バス、済州のバス、大邱・大田・光州、ほとんどの都市のタクシーで使えます。コンビニでチャージできるので、ソウルで買った1枚で旅行中ずっと対応できます。一方、気候同行カードが使えるのはソウルだけです。</p>
-        </details>
+      <div class="faq acc-list">
+        <details class="acc-row"><summary><span class="acc-t">気候同行カードは仁川空港から使えますか？</span></summary><div class="acc-body"><p>入国時は使えません。仁川空港の第1・第2旅客ターミナルで<i>降りる</i>ことはできますが、そこから列車に乗ることはできません。1回券のAREX（ソウル駅まで₩4,750、第2ターミナル発は₩5,350）かT-moneyで市内に出て、市内で券をスタートしてください。帰りは、有効期間が残っていればソウルから空港までそのまま乗れます。いつもどおり改札にカードを当ててください。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">ソウルに3〜5日なら、気候同行カードはT-moneyより安いですか？</span></summary><div class="acc-body"><p>1日2回以上乗るなら、たいてい安くなります。3日券は₩10,000、1日あたり₩3,333。1回₩1,550ですから、1日約2.2回から逆転します。7日券は₩20,000、1日あたり₩2,857で、1.85回から得になります。短期間で1日1〜2回しかしないなら、都度払いのT-moneyのほうが安くて簡単です。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">海外のクレジットカードやApple Payで地下鉄に乗れますか？</span></summary><div class="acc-body"><p>乗れません。韓国の改札とバスの読み取り機は交通カード用で、2026年時点ではVisaやMastercard、海外発行のApple Payカードを受け付けません。Apple Pay自体は、タッチ決済端末のある店（コンビニ、スターバックス、大型スーパー）では使えます。交通にはT-money、気候同行カード、またはApple Walletに入れたT-moneyを使ってください。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">キャッシュレス旅行なら、WOWPASSと気候同行カードのどちら？</span></summary><div class="acc-body"><p>解決する問題が違います。気候同行カードはソウルの乗車が乗り放題になり、よく乗る人には一番安い移動手段です。駅の券売機で海外カードを使って買うこともチャージすることもできます。WOWPASSは現金を完全に置き換えます。店用の財布と交通用のT-money財布が1枚になり、手数料は₩5,000〜6,000。移動が多いなら券、買い物と食事が中心で移動が少ないなら、WOWPASSのほうが1枚で済みます。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">T-moneyは釜山や済州でも使えますか？</span></summary><div class="acc-body"><p>使えます。T-moneyは全国共通のカードで、釜山の地下鉄と市内バス、済州のバス、大邱・大田・光州、ほとんどの都市のタクシーで使えます。コンビニでチャージできるので、ソウルで買った1枚で旅行中ずっと対応できます。一方、気候同行カードが使えるのはソウルだけです。</p></div></details>
       </div>
     </div>
   </section>
@@ -930,10 +1001,9 @@ html{color-scheme:light}
 
   <section id="method">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>計算の前提</h2>
-      </div>
-      <div style="max-width:74ch">
+    <details class="acc-sec">
+      <summary><h2>計算の前提</h2></summary>
+      <div class="acc-body"><div style="max-width:74ch">
         <p>1回の乗車は、ソウル地下鉄の基本運賃₩1,550で計算しています。無料の乗り継ぎと長距離の距離加算はほぼ相殺され、ソウルでは観光客の移動の多くが10kmまでの基本区間に収まります。ソウル以外の日も、地方の平均として同じ単価で計算しました。</p>
         <p>ソウル滞在については、1・2・3・5・7日券のすべての組み合わせを都度払いと日ごとに比べ、一番安い組み合わせを採用します。カード発行手数料、空港の往復、海外カードの手数料は別に加算します。運賃ではありませんが、旅行で実際にかかる費用だからです。券は、都度払いより安いときだけ勧めます。</p>
         <p>ドル換算は1ドル＝₩1,340（2026年11月27日の韓国銀行レート）です。実際のレートはカード会社によって変わります。</p>
@@ -946,8 +1016,9 @@ html{color-scheme:light}
             <li>WOWPASSのサービスガイドと運営FAQ／NAMANEカードのマニュアル</li>
           </ul>
         </p>
-      </div>
-    </div>
+      </div></div>
+    </details>
+  </div>
   </section>
 </main>
 
@@ -1569,6 +1640,80 @@ html{color-scheme:light}
 
 <script>
 (function(){var d=document.getElementById("lang-dd");if(!d)return;var b=document.getElementById("lang-btn"),m=document.getElementById("lang-menu");function c(){d.classList.remove("open");b.setAttribute("aria-expanded","false");}b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});document.addEventListener("click",function(e){if(!d.contains(e.target))c();});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c();b.focus();}});})();
+</script>
+<script id="ktk-acc-js">/* Korea Trip Kit — smooth accordion (2026-12-14) */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function bodyOf(d){
+    for (var i=0;i<d.children.length;i++){
+      var n = d.children[i];
+      if (n.tagName !== 'SUMMARY') return n;
+    }
+    return null;
+  }
+  function openIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = true; return; }
+    d.open = true;
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:'0px',opacity:.35},{height:h+'px',opacity:1}],
+                      {duration:280, easing:'cubic-bezier(.22,.7,.3,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; };
+  }
+  function closeIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = false; return; }
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],
+                      {duration:200, easing:'cubic-bezier(.4,0,.55,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; d.open = false; };
+    else d.open = false;
+  }
+  function toggleFrom(summary){
+    var d = summary.parentElement;
+    if (!d || d.tagName !== 'DETAILS') return false;
+    if (d.open) closeIt(d); else openIt(d);
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('a,button,input,select,textarea,label')) return;
+    var s = t.closest('summary');
+    if (!s) return;
+    if (!s.parentElement || s.parentElement.tagName !== 'DETAILS') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var s = document.activeElement;
+    if (!s || s.tagName !== 'SUMMARY') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  function openHash(){
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(id) || document.getElementsByName(id)[0]; } catch(err){ return; }
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : (el.closest ? el.closest('details') : null);
+    if (d && !d.open) d.open = true;
+    if (el.tagName === 'SECTION'){
+      var f = el.querySelector('details.fold, details.acc-sec');
+      if (f && !f.open) f.open = true;
+    }
+    setTimeout(function(){
+      var scroller = (d && d.closest('.acc-sec')) || d || el;
+      try { scroller.scrollIntoView({block:'start'}); } catch(err2){ }
+    }, 70);
+  }
+  window.addEventListener('hashchange', openHash);
+  if (location.hash) window.addEventListener('load', openHash);
+})();
 </script>
 </body>
 </html>

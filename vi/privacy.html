@@ -417,6 +417,92 @@ html{color-scheme:light}
 
 /* @@/KTK-SCAN-V2@@ */
 </style>
+<style id="ktk-acc-css">
+/* ===== Korea Trip Kit — bottom accordions (2026-12-14) =====
+   One-line <summary> rows by default on every screen; tap to open the detail. */
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:8px}
+
+/* --- item row: checklist / rules / FAQ / walls --- */
+.acc-list{display:block}
+.acc-row{border:1px solid var(--line,#E2E8F0);border-radius:12px;background:#fff;margin:0 0 8px;padding:0 15px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-row:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-row[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 14px 30px -26px rgba(15,35,65,.5)}
+.acc-row>summary{display:flex;align-items:center;gap:11px;min-height:52px;padding:11px 0;
+  font-size:15px;font-weight:640;line-height:1.32;color:var(--ink,#0F172A);letter-spacing:-.015em}
+.acc-row>summary .acc-t{flex:1 1 auto;min-width:0}
+.acc-row>summary .acc-n{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#2563EB;letter-spacing:.04em;min-width:17px}
+.acc-row>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 2px 3px 0;
+  border-right:1.7px solid #94A3B8;border-bottom:1.7px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-row[open]>summary::after{transform:rotate(-135deg);margin-bottom:-3px;border-color:#2563EB}
+.acc-row>.acc-body{padding:0 0 15px;font-size:14px;line-height:1.62;color:var(--body,#334155)}
+.acc-row>.acc-body>*{margin-top:0}
+.acc-row>.acc-body>*:last-child{margin-bottom:0}
+.acc-row>.acc-body p{margin:0 0 8px}
+.acc-row>.acc-body ul,.acc-row>.acc-body ol{margin:6px 0 8px;padding-left:19px}
+.acc-row>.acc-body li{margin-bottom:5px}
+.acc-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;align-items:start}
+
+/* --- section fold: one-line heading + chevron --- */.acc-sec{border:1px solid var(--line,#E2E8F0);border-radius:14px;background:#fff;margin:0 0 12px;padding:0 19px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-sec:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-sec[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 18px 38px -32px rgba(15,35,65,.55)}
+.acc-sec>summary{display:flex;align-items:center;gap:16px;padding:16px 0}
+.acc-sec>summary h2{margin:0;flex:1 1 auto;min-width:0;font-size:19px;line-height:1.28;
+  letter-spacing:-.025em;font-weight:700;color:var(--ink,#0F172A)}
+.acc-sec>summary h2::before{display:none!important}
+.acc-sec>summary::after{content:"";flex:0 0 auto;width:9px;height:9px;margin:0 3px 4px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+.acc-sec>.acc-body{padding:0 0 20px}
+.acc-sec>.acc-body>*{margin-top:0}
+.acc-sec>.acc-body>*:last-child{margin-bottom:0}
+.acc-lead{margin:0 0 15px!important;color:var(--muted,#64748B);font-size:14.5px;line-height:1.55;max-width:64ch}
+.acc-prose>summary h2{font-size:18.5px!important;margin:0!important}
+
+/* existing "show the full table" folds: closed on desktop too */
+@media (min-width:641px){
+  details.fold>summary{display:flex!important}
+  details.fold{border-top:1px solid var(--line,#E2E8F0);margin-top:4px;padding-top:0}
+}
+
+/* existing "show the full table" folds use the same chevron */
+.fold>summary::after{content:""!important;flex:0 0 auto;width:9px;height:9px;margin:0 4px 3px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;font-size:0;line-height:0;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.fold[open]>summary::after{content:""!important;transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+
+@media (max-width:820px){
+  .acc-2col{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:640px){
+  .acc-row{padding:0 13px;border-radius:11px;margin-bottom:7px}
+  .acc-row>summary{min-height:48px;padding:10px 0;font-size:14px;gap:9px}
+  .acc-row>.acc-body{padding-bottom:13px;font-size:13.6px;line-height:1.58}
+  .acc-sec{padding:0 15px;border-radius:12px;margin-bottom:10px}
+  .acc-sec>summary{padding:14px 0;gap:11px}
+  .acc-sec>summary h2{font-size:16.5px;line-height:1.3}
+  .acc-sec>.acc-body{padding-bottom:16px}
+  .acc-lead{font-size:13.5px}
+  .acc-prose>summary h2{font-size:15.5px!important}
+}
+
+/* the home "why these numbers" block sits inside a 2-col grid: let it span */
+.about-strip>details{grid-column:1/-1}
+.about-strip>.acc-sec>.acc-body>div:first-child{max-width:64ch}
+
+/* FAQ blocks keep their own container rules — give the rows the card look back */
+.faq .acc-row{padding:0 15px;border-bottom:1px solid var(--line,#E2E8F0)}
+.faq .acc-row>summary{font-size:15px;font-weight:640;letter-spacing:-.015em}
+.faq .acc-row>summary::after,.faq .acc-row[open]>summary::after{content:""!important}
+.faq .acc-row>.acc-body{padding-top:2px}
+@media (max-width:640px){.faq .acc-row{padding:0 13px}}
+
+</style>
 </head>
 <body>
 
@@ -477,12 +563,13 @@ html{color-scheme:light}
       <div class="summary">
         <p><b>Bản ngắn.</b> Trang này không có tài khoản, không có bản tin, không có biểu mẫu liên hệ lưu tin nhắn của bạn. Chúng tôi không hỏi tên, số hộ chiếu, số thẻ hay địa chỉ. Những gì được thu thập là nhật ký web thông thường, Google Analytics 4 (số liệu truy cập tổng hợp), cộng cookie từ Google AdSense và từ đối tác tiếp thị nếu bạn bấm vào liên kết của họ. Bạn có thể tắt quảng cáo cá nhân hóa bất cứ lúc nào bằng các liên kết ở mục 4.</p>
       </div>
-
-      <h2 id="who">1. Ai chịu trách nhiệm</h2>
-      <p>Korea Trip Kit ("trang này", "chúng tôi") là trang thông tin du lịch độc lập do một biên tập viên ở Hàn Quốc vận hành. Với mọi câu hỏi hay yêu cầu về quyền riêng tư, hãy email <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a>, cũng là địa chỉ trên <a href="contact.html">trang liên hệ</a>. Chúng tôi trả lời yêu cầu về quyền riêng tư trong 30 ngày.</p>
-
-      <h2 id="collect">2. Chúng tôi thu thập gì</h2>
-      <p>Chúng tôi giữ việc thu thập ở mức một trang web tĩnh cần để hoạt động.</p>
+      <details class="acc-sec acc-prose" open>
+        <summary><h2 id="who">1. Ai chịu trách nhiệm</h2></summary>
+        <div class="acc-body"><p>Korea Trip Kit ("trang này", "chúng tôi") là trang thông tin du lịch độc lập do một biên tập viên ở Hàn Quốc vận hành. Với mọi câu hỏi hay yêu cầu về quyền riêng tư, hãy email <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a>, cũng là địa chỉ trên <a href="contact.html">trang liên hệ</a>. Chúng tôi trả lời yêu cầu về quyền riêng tư trong 30 ngày.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="collect">2. Chúng tôi thu thập gì</h2></summary>
+        <div class="acc-body"><p>Chúng tôi giữ việc thu thập ở mức một trang web tĩnh cần để hoạt động.</p>
       <table>
         <thead><tr><th>Gì</th><th>Vì sao</th><th>Ai thấy</th></tr></thead>
         <tbody>
@@ -493,45 +580,54 @@ html{color-scheme:light}
         </tbody>
       </table>
       <p>Chúng tôi không vận hành hệ thống tài khoản, bình luận hay bản tin. Công cụ phân tích duy nhất là Google Analytics 4 nêu ở mục 3; chúng tôi không dựng hồ sơ quảng cáo từ đó và không dùng nó để nhận dạng bạn. Chúng tôi không bán thông tin cá nhân. Chúng tôi không cố ý thu thập dữ liệu thuộc loại đặc biệt, và không bao giờ hỏi số hộ chiếu, số đăng ký cư trú, số thẻ hay số tài khoản ngân hàng.</p>
-      <p>Các máy tính chạy hoàn toàn trong trình duyệt của bạn. Những con số bạn nhập — giá vé, tổng tiền mua — không được gửi cho chúng tôi và không được lưu ở đâu.</p>
-
-      <h2 id="cookies">3. Cookie và công nghệ tương tự</h2>
-      <p>Cookie là một tệp văn bản nhỏ mà một trang hoặc đối tác của trang lưu trong trình duyệt của bạn. Trang này chỉ dùng chúng qua bên thứ ba: Google AdSense cho quảng cáo, và đối tác tiếp thị khi bạn bấm liên kết của đối tác. Bạn có thể chặn hoặc xóa cookie trong cài đặt trình duyệt. Chặn cookie quảng cáo không làm các trang hay máy tính ngừng hoạt động.</p>
-      <p>Chúng tôi cũng đo cách trang được dùng bằng Google Analytics 4 (mã đo G-MM0Q7BDXTL). Công cụ này đặt cookie của chính trang (<i>_ga</i> và <i>_ga_MM0Q7BDXTL</i>, tối đa hai năm) cùng một mã khách hàng ngẫu nhiên, và ghi lại trang bạn mở, trang giới thiệu, loại trình duyệt và thiết bị, cùng khu vực gần đúng suy ra từ địa chỉ IP (Google không lưu địa chỉ IP đầy đủ). Chúng tôi chỉ thấy báo cáo tổng hợp: lượt xem trang, khách đến từ nước nào và dùng thiết bị gì, liên kết nào được bấm. Số liệu này dùng để quyết định giữ và cải thiện trang nào, không dùng cho quảng cáo hay lập hồ sơ, và không gắn với tên, email hay tài khoản của bạn. Để từ chối, hãy cài tiện ích trình duyệt từ chối Google Analytics tại <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">tools.google.com/dlpage/gaoptout</a> — tiện ích này dừng Google Analytics trên mọi trang — hoặc chặn/xóa cookie trong cài đặt trình duyệt; cách nào thì các trang và máy tính vẫn hoạt động bình thường. Giải thích của Google về cách họ xử lý dữ liệu từ các trang dùng dịch vụ của họ ở <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
-
-      <h2 id="adsense">4. Google AdSense và quảng cáo bên thứ ba</h2>
-      <p>Trang này hiển thị quảng cáo do Google bán và phân phối. Google và đối tác dùng cookie để phân phối quảng cáo dựa trên những lần bạn truy cập trang này và các trang khác.</p>
+      <p>Các máy tính chạy hoàn toàn trong trình duyệt của bạn. Những con số bạn nhập — giá vé, tổng tiền mua — không được gửi cho chúng tôi và không được lưu ở đâu.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="cookies">3. Cookie và công nghệ tương tự</h2></summary>
+        <div class="acc-body"><p>Cookie là một tệp văn bản nhỏ mà một trang hoặc đối tác của trang lưu trong trình duyệt của bạn. Trang này chỉ dùng chúng qua bên thứ ba: Google AdSense cho quảng cáo, và đối tác tiếp thị khi bạn bấm liên kết của đối tác. Bạn có thể chặn hoặc xóa cookie trong cài đặt trình duyệt. Chặn cookie quảng cáo không làm các trang hay máy tính ngừng hoạt động.</p>
+      <p>Chúng tôi cũng đo cách trang được dùng bằng Google Analytics 4 (mã đo G-MM0Q7BDXTL). Công cụ này đặt cookie của chính trang (<i>_ga</i> và <i>_ga_MM0Q7BDXTL</i>, tối đa hai năm) cùng một mã khách hàng ngẫu nhiên, và ghi lại trang bạn mở, trang giới thiệu, loại trình duyệt và thiết bị, cùng khu vực gần đúng suy ra từ địa chỉ IP (Google không lưu địa chỉ IP đầy đủ). Chúng tôi chỉ thấy báo cáo tổng hợp: lượt xem trang, khách đến từ nước nào và dùng thiết bị gì, liên kết nào được bấm. Số liệu này dùng để quyết định giữ và cải thiện trang nào, không dùng cho quảng cáo hay lập hồ sơ, và không gắn với tên, email hay tài khoản của bạn. Để từ chối, hãy cài tiện ích trình duyệt từ chối Google Analytics tại <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">tools.google.com/dlpage/gaoptout</a> — tiện ích này dừng Google Analytics trên mọi trang — hoặc chặn/xóa cookie trong cài đặt trình duyệt; cách nào thì các trang và máy tính vẫn hoạt động bình thường. Giải thích của Google về cách họ xử lý dữ liệu từ các trang dùng dịch vụ của họ ở <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="adsense">4. Google AdSense và quảng cáo bên thứ ba</h2></summary>
+        <div class="acc-body"><p>Trang này hiển thị quảng cáo do Google bán và phân phối. Google và đối tác dùng cookie để phân phối quảng cáo dựa trên những lần bạn truy cập trang này và các trang khác.</p>
       <ul>
         <li>Việc Google dùng cookie quảng cáo cho phép Google và đối tác phân phối quảng cáo cho bạn dựa trên lần truy cập trang này và các trang khác trên internet.</li>
         <li>Google dùng cookie DoubleClick DART cho mục đích này, và có thể dùng mã định danh quảng cáo trên thiết bị di động.</li>
         <li>Các nhà cung cấp và mạng quảng cáo bên thứ ba cũng có thể đặt hoặc đọc cookie trên trình duyệt của bạn qua quảng cáo hiển thị ở đây.</li>
       </ul>
       <p>Bạn có thể từ chối quảng cáo cá nhân hóa của Google tại <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>. Bạn có thể từ chối quảng cáo cá nhân hóa của nhiều nhà cung cấp bên thứ ba tại <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a>, và ở Khu vực Kinh tế Châu Âu tại <a href="https://www.youronlinechoices.com" target="_blank" rel="noopener">youronlinechoices.com</a>. Giải thích của Google về cách họ dùng thông tin từ các trang dùng dịch vụ của họ ở <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
-      <p>Khi pháp luật yêu cầu sự đồng ý — với khách ở EEA, Anh và Thụy Sĩ — quảng cáo cá nhân hóa không được bật cho đến khi bạn đồng ý. Từ chối, hoặc đổi ý sau đó, vẫn để quảng cáo không cá nhân hóa. Lựa chọn của bạn được ghi nhớ trong một cookie.</p>
-
-      <h2 id="affiliate">5. Liên kết tiếp thị</h2>
-      <p>Một số liên kết ra ngoài là liên kết tiếp thị: eSIM, thẻ giao thông và thanh toán, vé tàu và các dịch vụ du lịch tương tự. Nếu bạn bấm vào và mua gì đó, đối tác có thể trả cho trang này một khoản hoa hồng. Giá bạn trả không đổi, và khoản hoa hồng không ảnh hưởng đến điều một trang khuyên hay vị trí sản phẩm trong bảng so sánh.</p>
-      <p>Khi bạn theo một liên kết tiếp thị, bạn đang ở trang của đối tác, và chính sách quyền riêng tư cùng cookie của đối tác áp dụng, không phải của chúng tôi. Chúng tôi không nhận tên, email, chi tiết thẻ hay nội dung đơn hàng của bạn từ đối tác; cùng lắm chúng tôi thấy rằng có một giao dịch được giới thiệu, ở dạng tổng hợp.</p>
-
-      <h2 id="legal-basis">6. Cơ sở pháp lý và quyền của bạn</h2>
-      <p>Khi GDPR hoặc UK GDPR áp dụng, cơ sở pháp lý của chúng tôi là lợi ích chính đáng cho nhật ký máy chủ, an ninh site và đo lưu lượng tổng hợp bằng Google Analytics, và sự đồng ý cho quảng cáo cá nhân hóa cùng cookie quảng cáo. Bạn có thể có quyền truy cập, sửa hoặc xóa dữ liệu cá nhân, phản đối hoặc hạn chế xử lý, rút lại sự đồng ý, và khiếu nại với cơ quan giám sát. Vì chúng tôi giữ gần như không có dữ liệu cá nhân, một yêu cầu thường kết thúc bằng xác nhận rằng không có gì nhận dạng được lưu. Hãy dùng <a href="contact.html">trang liên hệ</a> để gửi yêu cầu.</p>
-      <p>Cư dân California có thể yêu cầu công bố các loại thông tin cá nhân được thu thập. Chúng tôi không bán hay chia sẻ thông tin cá nhân theo định nghĩa của CCPA/CPRA.</p>
-
-      <h2 id="retention">7. Lưu trữ và an ninh</h2>
-      <p>Nhật ký máy chủ được nhà cung cấp hosting giữ trong một thời gian vận hành ngắn rồi xóa. Site được phục vụ qua HTTPS. Vì không có tài khoản hay tin nhắn được lưu, không có cơ sở dữ liệu người dùng để bị xâm nhập.</p>
-
-      <h2 id="children">8. Trẻ em</h2>
-      <p>Trang này hướng đến người lớn đang lên kế hoạch đi du lịch và không dành cho trẻ dưới 16 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ đã gửi thông tin cá nhân cho chúng tôi, hãy liên hệ và chúng tôi sẽ xóa.</p>
-
-      <h2 id="links">9. Trang khác</h2>
-      <p>Các trang ở đây liên kết đến website của đơn vị vận hành, cửa hàng ứng dụng và đối tác đặt chỗ. Chúng tôi không chịu trách nhiệm về nội dung hay cách họ xử lý dữ liệu của bạn. Hãy đọc chính sách của họ trước khi tạo tài khoản hay trả tiền.</p>
-
-      <h2 id="changes">10. Thay đổi chính sách</h2>
-      <p>Nếu những gì site thu thập thay đổi — ví dụ thêm phân tích hoặc bản tin — trang này sẽ được cập nhật và ngày ở đầu trang sẽ đổi. Thay đổi quan trọng sẽ được tóm tắt ngay trên trang chứ không âm thầm sửa.</p>
-
-      <h2 id="contact">11. Liên hệ</h2>
-      <p>Câu hỏi về quyền riêng tư, yêu cầu dữ liệu và sửa lỗi: email <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a> (cũng trên <a href="contact.html">trang liên hệ</a>). Chúng tôi không dùng tin nhắn của bạn cho tiếp thị và không thêm bạn vào danh sách nào.</p>
-    </div>
+      <p>Khi pháp luật yêu cầu sự đồng ý — với khách ở EEA, Anh và Thụy Sĩ — quảng cáo cá nhân hóa không được bật cho đến khi bạn đồng ý. Từ chối, hoặc đổi ý sau đó, vẫn để quảng cáo không cá nhân hóa. Lựa chọn của bạn được ghi nhớ trong một cookie.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="affiliate">5. Liên kết tiếp thị</h2></summary>
+        <div class="acc-body"><p>Một số liên kết ra ngoài là liên kết tiếp thị: eSIM, thẻ giao thông và thanh toán, vé tàu và các dịch vụ du lịch tương tự. Nếu bạn bấm vào và mua gì đó, đối tác có thể trả cho trang này một khoản hoa hồng. Giá bạn trả không đổi, và khoản hoa hồng không ảnh hưởng đến điều một trang khuyên hay vị trí sản phẩm trong bảng so sánh.</p>
+      <p>Khi bạn theo một liên kết tiếp thị, bạn đang ở trang của đối tác, và chính sách quyền riêng tư cùng cookie của đối tác áp dụng, không phải của chúng tôi. Chúng tôi không nhận tên, email, chi tiết thẻ hay nội dung đơn hàng của bạn từ đối tác; cùng lắm chúng tôi thấy rằng có một giao dịch được giới thiệu, ở dạng tổng hợp.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="legal-basis">6. Cơ sở pháp lý và quyền của bạn</h2></summary>
+        <div class="acc-body"><p>Khi GDPR hoặc UK GDPR áp dụng, cơ sở pháp lý của chúng tôi là lợi ích chính đáng cho nhật ký máy chủ, an ninh site và đo lưu lượng tổng hợp bằng Google Analytics, và sự đồng ý cho quảng cáo cá nhân hóa cùng cookie quảng cáo. Bạn có thể có quyền truy cập, sửa hoặc xóa dữ liệu cá nhân, phản đối hoặc hạn chế xử lý, rút lại sự đồng ý, và khiếu nại với cơ quan giám sát. Vì chúng tôi giữ gần như không có dữ liệu cá nhân, một yêu cầu thường kết thúc bằng xác nhận rằng không có gì nhận dạng được lưu. Hãy dùng <a href="contact.html">trang liên hệ</a> để gửi yêu cầu.</p>
+      <p>Cư dân California có thể yêu cầu công bố các loại thông tin cá nhân được thu thập. Chúng tôi không bán hay chia sẻ thông tin cá nhân theo định nghĩa của CCPA/CPRA.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="retention">7. Lưu trữ và an ninh</h2></summary>
+        <div class="acc-body"><p>Nhật ký máy chủ được nhà cung cấp hosting giữ trong một thời gian vận hành ngắn rồi xóa. Site được phục vụ qua HTTPS. Vì không có tài khoản hay tin nhắn được lưu, không có cơ sở dữ liệu người dùng để bị xâm nhập.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="children">8. Trẻ em</h2></summary>
+        <div class="acc-body"><p>Trang này hướng đến người lớn đang lên kế hoạch đi du lịch và không dành cho trẻ dưới 16 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ đã gửi thông tin cá nhân cho chúng tôi, hãy liên hệ và chúng tôi sẽ xóa.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="links">9. Trang khác</h2></summary>
+        <div class="acc-body"><p>Các trang ở đây liên kết đến website của đơn vị vận hành, cửa hàng ứng dụng và đối tác đặt chỗ. Chúng tôi không chịu trách nhiệm về nội dung hay cách họ xử lý dữ liệu của bạn. Hãy đọc chính sách của họ trước khi tạo tài khoản hay trả tiền.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="changes">10. Thay đổi chính sách</h2></summary>
+        <div class="acc-body"><p>Nếu những gì site thu thập thay đổi — ví dụ thêm phân tích hoặc bản tin — trang này sẽ được cập nhật và ngày ở đầu trang sẽ đổi. Thay đổi quan trọng sẽ được tóm tắt ngay trên trang chứ không âm thầm sửa.</p></div>
+      </details>
+      <details class="acc-sec acc-prose">
+        <summary><h2 id="contact">11. Liên hệ</h2></summary>
+        <div class="acc-body"><p>Câu hỏi về quyền riêng tư, yêu cầu dữ liệu và sửa lỗi: email <a href="mailto:rlatmdrhld1@gmail.com">rlatmdrhld1@gmail.com</a> (cũng trên <a href="contact.html">trang liên hệ</a>). Chúng tôi không dùng tin nhắn của bạn cho tiếp thị và không thêm bạn vào danh sách nào.</p></div>
+      </details></div>
   </div>
 </main>
 
@@ -556,6 +652,80 @@ html{color-scheme:light}
 
 <script>
 (function(){var d=document.getElementById("lang-dd");if(!d)return;var b=document.getElementById("lang-btn");function c(){d.classList.remove("open");b.setAttribute("aria-expanded","false");}b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});document.addEventListener("click",function(e){if(!d.contains(e.target))c();});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c();b.focus();}});})();
+</script>
+<script id="ktk-acc-js">/* Korea Trip Kit — smooth accordion (2026-12-14) */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function bodyOf(d){
+    for (var i=0;i<d.children.length;i++){
+      var n = d.children[i];
+      if (n.tagName !== 'SUMMARY') return n;
+    }
+    return null;
+  }
+  function openIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = true; return; }
+    d.open = true;
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:'0px',opacity:.35},{height:h+'px',opacity:1}],
+                      {duration:280, easing:'cubic-bezier(.22,.7,.3,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; };
+  }
+  function closeIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = false; return; }
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],
+                      {duration:200, easing:'cubic-bezier(.4,0,.55,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; d.open = false; };
+    else d.open = false;
+  }
+  function toggleFrom(summary){
+    var d = summary.parentElement;
+    if (!d || d.tagName !== 'DETAILS') return false;
+    if (d.open) closeIt(d); else openIt(d);
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('a,button,input,select,textarea,label')) return;
+    var s = t.closest('summary');
+    if (!s) return;
+    if (!s.parentElement || s.parentElement.tagName !== 'DETAILS') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var s = document.activeElement;
+    if (!s || s.tagName !== 'SUMMARY') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  function openHash(){
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(id) || document.getElementsByName(id)[0]; } catch(err){ return; }
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : (el.closest ? el.closest('details') : null);
+    if (d && !d.open) d.open = true;
+    if (el.tagName === 'SECTION'){
+      var f = el.querySelector('details.fold, details.acc-sec');
+      if (f && !f.open) f.open = true;
+    }
+    setTimeout(function(){
+      var scroller = (d && d.closest('.acc-sec')) || d || el;
+      try { scroller.scrollIntoView({block:'start'}); } catch(err2){ }
+    }, 70);
+  }
+  window.addEventListener('hashchange', openHash);
+  if (location.hash) window.addEventListener('load', openHash);
+})();
 </script>
 </body>
 </html>

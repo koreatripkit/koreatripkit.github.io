@@ -760,6 +760,92 @@ html{color-scheme:light}
 /* @@/KTK-SCAN-V2@@ */
 </style>
 
+<style id="ktk-acc-css">
+/* ===== Korea Trip Kit — bottom accordions (2026-12-14) =====
+   One-line <summary> rows by default on every screen; tap to open the detail. */
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:8px}
+
+/* --- item row: checklist / rules / FAQ / walls --- */
+.acc-list{display:block}
+.acc-row{border:1px solid var(--line,#E2E8F0);border-radius:12px;background:#fff;margin:0 0 8px;padding:0 15px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-row:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-row[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 14px 30px -26px rgba(15,35,65,.5)}
+.acc-row>summary{display:flex;align-items:center;gap:11px;min-height:52px;padding:11px 0;
+  font-size:15px;font-weight:640;line-height:1.32;color:var(--ink,#0F172A);letter-spacing:-.015em}
+.acc-row>summary .acc-t{flex:1 1 auto;min-width:0}
+.acc-row>summary .acc-n{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#2563EB;letter-spacing:.04em;min-width:17px}
+.acc-row>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 2px 3px 0;
+  border-right:1.7px solid #94A3B8;border-bottom:1.7px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-row[open]>summary::after{transform:rotate(-135deg);margin-bottom:-3px;border-color:#2563EB}
+.acc-row>.acc-body{padding:0 0 15px;font-size:14px;line-height:1.62;color:var(--body,#334155)}
+.acc-row>.acc-body>*{margin-top:0}
+.acc-row>.acc-body>*:last-child{margin-bottom:0}
+.acc-row>.acc-body p{margin:0 0 8px}
+.acc-row>.acc-body ul,.acc-row>.acc-body ol{margin:6px 0 8px;padding-left:19px}
+.acc-row>.acc-body li{margin-bottom:5px}
+.acc-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;align-items:start}
+
+/* --- section fold: one-line heading + chevron --- */.acc-sec{border:1px solid var(--line,#E2E8F0);border-radius:14px;background:#fff;margin:0 0 12px;padding:0 19px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-sec:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-sec[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 18px 38px -32px rgba(15,35,65,.55)}
+.acc-sec>summary{display:flex;align-items:center;gap:16px;padding:16px 0}
+.acc-sec>summary h2{margin:0;flex:1 1 auto;min-width:0;font-size:19px;line-height:1.28;
+  letter-spacing:-.025em;font-weight:700;color:var(--ink,#0F172A)}
+.acc-sec>summary h2::before{display:none!important}
+.acc-sec>summary::after{content:"";flex:0 0 auto;width:9px;height:9px;margin:0 3px 4px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+.acc-sec>.acc-body{padding:0 0 20px}
+.acc-sec>.acc-body>*{margin-top:0}
+.acc-sec>.acc-body>*:last-child{margin-bottom:0}
+.acc-lead{margin:0 0 15px!important;color:var(--muted,#64748B);font-size:14.5px;line-height:1.55;max-width:64ch}
+.acc-prose>summary h2{font-size:18.5px!important;margin:0!important}
+
+/* existing "show the full table" folds: closed on desktop too */
+@media (min-width:641px){
+  details.fold>summary{display:flex!important}
+  details.fold{border-top:1px solid var(--line,#E2E8F0);margin-top:4px;padding-top:0}
+}
+
+/* existing "show the full table" folds use the same chevron */
+.fold>summary::after{content:""!important;flex:0 0 auto;width:9px;height:9px;margin:0 4px 3px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;font-size:0;line-height:0;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.fold[open]>summary::after{content:""!important;transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+
+@media (max-width:820px){
+  .acc-2col{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:640px){
+  .acc-row{padding:0 13px;border-radius:11px;margin-bottom:7px}
+  .acc-row>summary{min-height:48px;padding:10px 0;font-size:14px;gap:9px}
+  .acc-row>.acc-body{padding-bottom:13px;font-size:13.6px;line-height:1.58}
+  .acc-sec{padding:0 15px;border-radius:12px;margin-bottom:10px}
+  .acc-sec>summary{padding:14px 0;gap:11px}
+  .acc-sec>summary h2{font-size:16.5px;line-height:1.3}
+  .acc-sec>.acc-body{padding-bottom:16px}
+  .acc-lead{font-size:13.5px}
+  .acc-prose>summary h2{font-size:15.5px!important}
+}
+
+/* the home "why these numbers" block sits inside a 2-col grid: let it span */
+.about-strip>details{grid-column:1/-1}
+.about-strip>.acc-sec>.acc-body>div:first-child{max-width:64ch}
+
+/* FAQ blocks keep their own container rules — give the rows the card look back */
+.faq .acc-row{padding:0 15px;border-bottom:1px solid var(--line,#E2E8F0)}
+.faq .acc-row>summary{font-size:15px;font-weight:640;letter-spacing:-.015em}
+.faq .acc-row>summary::after,.faq .acc-row[open]>summary::after{content:""!important}
+.faq .acc-row>.acc-body{padding-top:2px}
+@media (max-width:640px){.faq .acc-row{padding:0 13px}}
+
+</style>
 </head>
 <body>
 
@@ -858,7 +944,7 @@ html{color-scheme:light}
         <h2>CatchTable Global 到底能做什麼</h2>
         <p>它是唯一穩定接受海外卡與海外號碼的餐廳平台，但英文版是另一個 App，收錄的店也不同。</p>
       </div>
-      <details class="fold" open>
+      <details class="fold">
         <summary>看完整表格</summary>
         <div class="rules"><div class="rule"><div class="rule-n">01</div><div><h4>先裝對的 App</h4><p>商店裡叫 <b>CATCHTABLE: Book Restaurants</b>，圖示有 GLOBAL，開發者是 WADcorp。韓文版「캐치테이블」註冊要 010 號碼，多數人卡在這裡。</p></div></div><div class="rule"><div class="rule-n">02</div><div><h4>不用韓國號碼登入</h4><p>Google、Apple、LINE 或 Email（寄驗證碼）。支援 20 種語言，含英文、日文、中文、泰文、越南文，但沒有韓文。</p></div></div><div class="rule"><div class="rule-n">03</div><div><h4>訂金收海外卡</h4><p>部分餐廳要訂金，常按人數收取，有些依座位種類。接受海外 Visa、Mastercard、Amex、UnionPay、JCB、Diners、Discover，多半在結帳時折抵。</p></div></div><div class="rule"><div class="rule-n">04</div><div><h4>候位不是訂位</h4><p>遠端候位不收訂金、不指定時間，會有候位號碼寄到 Email，也能在 App 看名次。2026 年 11 月 12 日起，部分餐廳的遠端候位或 Priority Entry 可能收服務費；門口平板的現場候位仍免費。</p></div></div><div class="rule"><div class="rule-n">05</div><div><h4>一人座位常訂不到</h4><p>很多餐廳排除單人卻不寫明，畫面顯示 Guest limit exceeded 或客滿。改成兩人就出現時段，就是這個原因。</p></div></div><div class="rule"><div class="rule-n">06</div><div><h4>輸入後十分鐘內完成</h4><p>填完電話號碼要在十分鐘內完成訂位。卡片先準備好，並讀完餐廳規則——低消與座位費都是訂位的一部分。</p></div></div></div>
         <div class="note"><b>實務順序：</b>在台灣先把 App 裝好、登入，英文店名查不到就用韓文名查。下個月的時段會公布在店家的 News，人氣店開放後幾分鐘就滿。</div>
@@ -872,7 +958,7 @@ html{color-scheme:light}
         <h2>NAVER 地圖與護照認證</h2>
         <p>2026 年 6 月 4 日起，外國護照可以取代韓國手機號碼，用於 NAVER 的預約、點餐與付款。</p>
       </div>
-      <details class="fold" open>
+      <details class="fold">
         <summary>看完整表格</summary>
         <div style="max-width:74ch">
           <ol class="check"><li>安裝 NAVER 地圖，把 App 語言切成英文、日文或中文。</li><li>用全球帳號登入；預約或付款要求驗證時，開啟護照認證。</li><li>拍護照資料頁並完成人臉比對——這是多步驟查驗，請在飯店先做完，不要站在店門口做。</li><li>搜尋餐廳或店家，使用 NAVER 頁面上的預約、點餐、付款按鈕。</li><li>把確認畫面留在 App 裡；店家看到的是驗證過的姓名，不是護照號碼。</li></ol>
@@ -888,7 +974,7 @@ html{color-scheme:light}
         <h2>診所：會有人回覆的訊息</h2>
         <p>有國際櫃檯的診所回 KakaoTalk 比回 Email 快，而且都不需要你的韓國號碼。</p>
       </div>
-      <details class="fold" open>
+      <details class="fold">
         <summary>看完整表格</summary>
         <div class="tbl-scroll">
           <table class="cards-table">
@@ -917,7 +1003,7 @@ html{color-scheme:light}
         <h2>直接走進去的時候</h2>
         <p>首爾幾乎每個街區都有診所，每家名店門口都有人排隊。時間比預約更關鍵。</p>
       </div>
-      <details class="fold" open>
+      <details class="fold">
         <summary>看完整表格</summary>
         <div class="rules"><div class="rule"><div class="rule-n">01</div><div><h4>輕療程可當天</h4><p>諮詢、換膚、水光、簡單肉毒與音波拉提常能當天或隔天做。Ultherapy、Thermage 或需要麻醉的療程要提前數天預約。</p></div></div><div class="rule"><div class="rule-n">02</div><div><h4>餐廳避開尖峰</h4><p>11:00–11:30 與 14:00–16:30 最好進。18:30 之後排隊最長，App 的等候估計上限是 180 分鐘。</p></div></div><div class="rule"><div class="rule-n">03</div><div><h4>在平板上登記名字</h4><p>人氣店門口多有四種語言的平板。有些要韓國手機號碼——填飯店的號碼，並先告知櫃檯。</p></div></div><div class="rule"><div class="rule-n">04</div><div><h4>讓飯店幫你打電話</h4><p>禮賓每天在替客人訂餐廳、叫車、約診所。把韓文店名、地址與想要的時間交給他們，並請他們確認價格。</p></div></div><div class="rule"><div class="rule-n">05</div><div><h4>留下截圖</h4><p>把確認畫面與候位號碼截圖。手機沒電時，截圖比 App 可靠，店員也看得懂。</p></div></div></div>
       </details>
@@ -927,7 +1013,12 @@ html{color-scheme:light}
   <section id="faq">
     <div class="wrap">
       <div class="sec-head"><h2>預約前的問題</h2></div>
-      <div class="faq"><details open><summary>完全沒有電話號碼也能訂嗎？</summary><p>CatchTable 在最後會要電話號碼，但任何國碼都可以，店家只在需要聯絡你時使用。請填收得到簡訊的號碼——漫遊中的本國 SIM，或韓國的語音 SIM。</p></details><details><summary>英文版 CatchTable 跟韓文版一樣嗎？</summary><p>不一樣，是兩個 App、兩份名單，有些店只出現在其中一邊。英文版找不到的店，請飯店代訂或直接去現場。</p></details><details><summary>診所要先付訂金嗎？</summary><p>諮詢通常不用；長時間儀器療程收小額訂金、結帳折抵是常態。抵達前全額預付並不標準——要求匯大筆款項到個人帳戶是警訊。</p></details><details><summary>可以請飯店代訂並代付嗎？</summary><p>可以。多數櫃檯願意打電話代訂，最後與飯店一起結帳。給他們韓文店名、地址與確切時間即可。</p></details></div>
+      <div class="faq acc-list">
+        <details class="acc-row"><summary><span class="acc-t">完全沒有電話號碼也能訂嗎？</span></summary><div class="acc-body"><p>CatchTable 在最後會要電話號碼，但任何國碼都可以，店家只在需要聯絡你時使用。請填收得到簡訊的號碼——漫遊中的本國 SIM，或韓國的語音 SIM。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">英文版 CatchTable 跟韓文版一樣嗎？</span></summary><div class="acc-body"><p>不一樣，是兩個 App、兩份名單，有些店只出現在其中一邊。英文版找不到的店，請飯店代訂或直接去現場。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">診所要先付訂金嗎？</span></summary><div class="acc-body"><p>諮詢通常不用；長時間儀器療程收小額訂金、結帳折抵是常態。抵達前全額預付並不標準——要求匯大筆款項到個人帳戶是警訊。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">可以請飯店代訂並代付嗎？</span></summary><div class="acc-body"><p>可以。多數櫃檯願意打電話代訂，最後與飯店一起結帳。給他們韓文店名、地址與確切時間即可。</p></div></details>
+      </div>
     </div>
   </section>
 
@@ -945,7 +1036,7 @@ html{color-scheme:light}
   <section id="method">
     <div class="wrap">
       <div class="sec-head"><h2>怎麼確認的</h2></div>
-      <details class="fold" open>
+      <details class="fold">
         <summary>看完整表格</summary>
         <div style="max-width:74ch"><p>CatchTable Global 的行為（登入方式、訂金卡別、十分鐘限制、一人不可訂、2026 年 11 月 12 日起的候位費）依 App 實際流程與營運方公告，於 2026 年 12 月 10–12 日確認；商店名稱與開發者照刊載。</p><p>NAVER 的護照認證於 2026 年 6 月 9 日發布、6 月 4 日上路。本頁寫的是 NAVER 說它能開通的範圍（旅遊服務內的預約、點餐、付款），不代表每家店都採用。</p><p>診所的聯絡管道、訂金慣例與護照要求依明洞與江南診所的國際病人頁面。本頁不提供醫療建議，也不推薦特定診所。</p></div>
       </details>
@@ -996,16 +1087,81 @@ window.KTK = {"grows": [["訂餐廳座位", "CatchTable Global App", "不需要"
   if ($('route-result')) pick('table');
 })();
 
-/* mobile folding */
-(function(){
-  var folds = document.querySelectorAll('details.fold');
-  if (!folds.length) return;
-  var m = window.matchMedia('(max-width: 640px)');
-  function apply(){ for (var i=0;i<folds.length;i++){ if (folds[i].hasAttribute('data-manual')) continue; if (m.matches) folds[i].removeAttribute('open'); else folds[i].setAttribute('open',''); } }
-  for (var i=0;i<folds.length;i++){ folds[i].addEventListener('toggle', function(){ this.setAttribute('data-manual','1'); }); }
-  apply(); var t; window.addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(apply, 150); });
-})();
 
+</script>
+<script id="ktk-acc-js">/* Korea Trip Kit — smooth accordion (2026-12-14) */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function bodyOf(d){
+    for (var i=0;i<d.children.length;i++){
+      var n = d.children[i];
+      if (n.tagName !== 'SUMMARY') return n;
+    }
+    return null;
+  }
+  function openIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = true; return; }
+    d.open = true;
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:'0px',opacity:.35},{height:h+'px',opacity:1}],
+                      {duration:280, easing:'cubic-bezier(.22,.7,.3,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; };
+  }
+  function closeIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = false; return; }
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],
+                      {duration:200, easing:'cubic-bezier(.4,0,.55,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; d.open = false; };
+    else d.open = false;
+  }
+  function toggleFrom(summary){
+    var d = summary.parentElement;
+    if (!d || d.tagName !== 'DETAILS') return false;
+    if (d.open) closeIt(d); else openIt(d);
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('a,button,input,select,textarea,label')) return;
+    var s = t.closest('summary');
+    if (!s) return;
+    if (!s.parentElement || s.parentElement.tagName !== 'DETAILS') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var s = document.activeElement;
+    if (!s || s.tagName !== 'SUMMARY') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  function openHash(){
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(id) || document.getElementsByName(id)[0]; } catch(err){ return; }
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : (el.closest ? el.closest('details') : null);
+    if (d && !d.open) d.open = true;
+    if (el.tagName === 'SECTION'){
+      var f = el.querySelector('details.fold, details.acc-sec');
+      if (f && !f.open) f.open = true;
+    }
+    setTimeout(function(){
+      var scroller = (d && d.closest('.acc-sec')) || d || el;
+      try { scroller.scrollIntoView({block:'start'}); } catch(err2){ }
+    }, 70);
+  }
+  window.addEventListener('hashchange', openHash);
+  if (location.hash) window.addEventListener('load', openHash);
+})();
 </script>
 </body>
 </html>

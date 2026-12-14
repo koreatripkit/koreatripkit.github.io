@@ -526,6 +526,92 @@ html{color-scheme:light}
 
 /* @@/KTK-SCAN-V2@@ */
 </style>
+<style id="ktk-acc-css">
+/* ===== Korea Trip Kit — bottom accordions (2026-12-14) =====
+   One-line <summary> rows by default on every screen; tap to open the detail. */
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:8px}
+
+/* --- item row: checklist / rules / FAQ / walls --- */
+.acc-list{display:block}
+.acc-row{border:1px solid var(--line,#E2E8F0);border-radius:12px;background:#fff;margin:0 0 8px;padding:0 15px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-row:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-row[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 14px 30px -26px rgba(15,35,65,.5)}
+.acc-row>summary{display:flex;align-items:center;gap:11px;min-height:52px;padding:11px 0;
+  font-size:15px;font-weight:640;line-height:1.32;color:var(--ink,#0F172A);letter-spacing:-.015em}
+.acc-row>summary .acc-t{flex:1 1 auto;min-width:0}
+.acc-row>summary .acc-n{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#2563EB;letter-spacing:.04em;min-width:17px}
+.acc-row>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 2px 3px 0;
+  border-right:1.7px solid #94A3B8;border-bottom:1.7px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-row[open]>summary::after{transform:rotate(-135deg);margin-bottom:-3px;border-color:#2563EB}
+.acc-row>.acc-body{padding:0 0 15px;font-size:14px;line-height:1.62;color:var(--body,#334155)}
+.acc-row>.acc-body>*{margin-top:0}
+.acc-row>.acc-body>*:last-child{margin-bottom:0}
+.acc-row>.acc-body p{margin:0 0 8px}
+.acc-row>.acc-body ul,.acc-row>.acc-body ol{margin:6px 0 8px;padding-left:19px}
+.acc-row>.acc-body li{margin-bottom:5px}
+.acc-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;align-items:start}
+
+/* --- section fold: one-line heading + chevron --- */.acc-sec{border:1px solid var(--line,#E2E8F0);border-radius:14px;background:#fff;margin:0 0 12px;padding:0 19px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-sec:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-sec[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 18px 38px -32px rgba(15,35,65,.55)}
+.acc-sec>summary{display:flex;align-items:center;gap:16px;padding:16px 0}
+.acc-sec>summary h2{margin:0;flex:1 1 auto;min-width:0;font-size:19px;line-height:1.28;
+  letter-spacing:-.025em;font-weight:700;color:var(--ink,#0F172A)}
+.acc-sec>summary h2::before{display:none!important}
+.acc-sec>summary::after{content:"";flex:0 0 auto;width:9px;height:9px;margin:0 3px 4px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+.acc-sec>.acc-body{padding:0 0 20px}
+.acc-sec>.acc-body>*{margin-top:0}
+.acc-sec>.acc-body>*:last-child{margin-bottom:0}
+.acc-lead{margin:0 0 15px!important;color:var(--muted,#64748B);font-size:14.5px;line-height:1.55;max-width:64ch}
+.acc-prose>summary h2{font-size:18.5px!important;margin:0!important}
+
+/* existing "show the full table" folds: closed on desktop too */
+@media (min-width:641px){
+  details.fold>summary{display:flex!important}
+  details.fold{border-top:1px solid var(--line,#E2E8F0);margin-top:4px;padding-top:0}
+}
+
+/* existing "show the full table" folds use the same chevron */
+.fold>summary::after{content:""!important;flex:0 0 auto;width:9px;height:9px;margin:0 4px 3px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;font-size:0;line-height:0;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.fold[open]>summary::after{content:""!important;transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+
+@media (max-width:820px){
+  .acc-2col{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:640px){
+  .acc-row{padding:0 13px;border-radius:11px;margin-bottom:7px}
+  .acc-row>summary{min-height:48px;padding:10px 0;font-size:14px;gap:9px}
+  .acc-row>.acc-body{padding-bottom:13px;font-size:13.6px;line-height:1.58}
+  .acc-sec{padding:0 15px;border-radius:12px;margin-bottom:10px}
+  .acc-sec>summary{padding:14px 0;gap:11px}
+  .acc-sec>summary h2{font-size:16.5px;line-height:1.3}
+  .acc-sec>.acc-body{padding-bottom:16px}
+  .acc-lead{font-size:13.5px}
+  .acc-prose>summary h2{font-size:15.5px!important}
+}
+
+/* the home "why these numbers" block sits inside a 2-col grid: let it span */
+.about-strip>details{grid-column:1/-1}
+.about-strip>.acc-sec>.acc-body>div:first-child{max-width:64ch}
+
+/* FAQ blocks keep their own container rules — give the rows the card look back */
+.faq .acc-row{padding:0 15px;border-bottom:1px solid var(--line,#E2E8F0)}
+.faq .acc-row>summary{font-size:15px;font-weight:640;letter-spacing:-.015em}
+.faq .acc-row>summary::after,.faq .acc-row[open]>summary::after{content:""!important}
+.faq .acc-row>.acc-body{padding-top:2px}
+@media (max-width:640px){.faq .acc-row{padding:0 13px}}
+
+</style>
 </head>
 <body>
 
@@ -649,18 +735,18 @@ html{color-scheme:light}
         <h2>Danh sách nhanh cho chuyến đi Hàn Quốc 2026</h2>
         <p>Mười việc nên xử lý trước khi hạ cánh. Thứ tự rất quan trọng: mỗi bước mở khóa bước tiếp theo.</p>
       </div>
-      <ul class="check">
-        <li><span class="n">01</span><div><h4>Kiểm tra xem bạn có cần K-ETA không</h4><p>Miễn trừ tạm thời cho 22 quốc gia được miễn thị thực, gồm cả Mỹ và Anh, có hiệu lực đến <b>31 tháng 12 năm 2027</b>. Hãy xác nhận trên <a href="https://www.k-eta.go.kr" target="_blank" rel="noopener noreferrer">k-eta.go.kr</a>; không cần đến "đại lý" bên thứ ba.</p></div></li>
-        <li><span class="n">02</span><div><h4>Khai báo e-Arrival Card miễn phí</h4><p>Mẫu mở ba ngày trước khi đến, theo giờ Hàn Quốc, tại <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>, và thay cho tờ khai giấy. Người có K-ETA hoặc thẻ cư trú thì không cần.</p></div></li>
-        <li><span class="n">03</span><div><h4>Cài ứng dụng khi còn ở nhà</h4><p>NAVER Map, KakaoMap, Papago với gói tiếng Hàn ngoại tuyến, k.ride hoặc Uber. Hãy làm qua Wi-Fi, khi số điện thoại của bạn vẫn nhận được tin nhắn.</p></div></li>
-        <li><span class="n">04</span><div><h4>Giữ một số nhận được tin nhắn</h4><p>eSIM chỉ có dữ liệu thì không có số, nên mã xác minh sẽ không bao giờ tới. Giữ SIM ở nhà trong trạng thái nhận được tin, hoặc mua SIM có gọi ở sân bay.</p></div></li>
-        <li><span class="n">05</span><div><h4>Chọn thẻ giao thông</h4><p>Ở Seoul từ ba ngày trở lên? Hãy so thẻ Climate Card với hình thức trả theo lượt. <a href="transit-card-picker.html">Công cụ chọn thẻ</a> làm việc đó trong năm lần chạm.</p></div></li>
-        <li><span class="n">06</span><div><h4>Tính đến tiền mặt, kể cả khi bạn chỉ dùng thẻ</h4><p>Cổng soát vé không đọc thẻ không tiếp xúc nước ngoài, và nạp T-money thì cần tiền won. WOWPASS hoặc ₩50,000 tiền mặt sẽ giải quyết việc đó.</p></div></li>
-        <li><span class="n">07</span><div><h4>Nắm mức tối thiểu để được hoàn thuế</h4><p>Hoàn thuế bắt đầu từ ₩15,000 mỗi hóa đơn, và bạn cần <b>hộ chiếu bản gốc</b> tại quầy thanh toán — ảnh chụp không được chấp nhận. <a href="tax-refund-calculator.html">Tính thử con số</a>.</p></div></li>
-        <li><span class="n">08</span><div><h4>Đặt vé tàu đường dài sớm</h4><p>Vé KTX mở bán trước hai tháng, từ 07:00, kể từ ngày 1 tháng 10 năm 2026. Trang Korail tiếng Anh không cần tài khoản, chỉ cần email và mật khẩu.</p></div></li>
-        <li><span class="n">09</span><div><h4>Lưu các số hỗ trợ</h4><p>1330 là đường dây nóng du lịch Hàn Quốc, có tiếng Anh, 24 giờ. 112 cho cảnh sát, 119 cho cứu hỏa và cấp cứu.</p></div></li>
-        <li><span class="n">10</span><div><h4>Lưu địa chỉ của bạn bằng tiếng Hàn</h4><p>Tài xế taxi, ứng dụng giao hàng và lễ tân khách sạn đều muốn địa chỉ bằng tiếng Hàn. Hãy lưu thành ghi chú và ảnh chụp màn hình trước khi cần.</p></div></li>
-      </ul>
+      <div class="acc-list acc-check">
+        <details class="acc-row"><summary><span class="acc-n">01</span><span class="acc-t">Kiểm tra xem bạn có cần K-ETA không</span></summary><div class="acc-body"><p>Miễn trừ tạm thời cho 22 quốc gia được miễn thị thực, gồm cả Mỹ và Anh, có hiệu lực đến <b>31 tháng 12 năm 2027</b>. Hãy xác nhận trên <a href="https://www.k-eta.go.kr" target="_blank" rel="noopener noreferrer">k-eta.go.kr</a>; không cần đến "đại lý" bên thứ ba.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">02</span><span class="acc-t">Khai báo e-Arrival Card miễn phí</span></summary><div class="acc-body"><p>Mẫu mở ba ngày trước khi đến, theo giờ Hàn Quốc, tại <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a>, và thay cho tờ khai giấy. Người có K-ETA hoặc thẻ cư trú thì không cần.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">03</span><span class="acc-t">Cài ứng dụng khi còn ở nhà</span></summary><div class="acc-body"><p>NAVER Map, KakaoMap, Papago với gói tiếng Hàn ngoại tuyến, k.ride hoặc Uber. Hãy làm qua Wi-Fi, khi số điện thoại của bạn vẫn nhận được tin nhắn.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">04</span><span class="acc-t">Giữ một số nhận được tin nhắn</span></summary><div class="acc-body"><p>eSIM chỉ có dữ liệu thì không có số, nên mã xác minh sẽ không bao giờ tới. Giữ SIM ở nhà trong trạng thái nhận được tin, hoặc mua SIM có gọi ở sân bay.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">05</span><span class="acc-t">Chọn thẻ giao thông</span></summary><div class="acc-body"><p>Ở Seoul từ ba ngày trở lên? Hãy so thẻ Climate Card với hình thức trả theo lượt. <a href="transit-card-picker.html">Công cụ chọn thẻ</a> làm việc đó trong năm lần chạm.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">06</span><span class="acc-t">Tính đến tiền mặt, kể cả khi bạn chỉ dùng thẻ</span></summary><div class="acc-body"><p>Cổng soát vé không đọc thẻ không tiếp xúc nước ngoài, và nạp T-money thì cần tiền won. WOWPASS hoặc ₩50,000 tiền mặt sẽ giải quyết việc đó.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">07</span><span class="acc-t">Nắm mức tối thiểu để được hoàn thuế</span></summary><div class="acc-body"><p>Hoàn thuế bắt đầu từ ₩15,000 mỗi hóa đơn, và bạn cần <b>hộ chiếu bản gốc</b> tại quầy thanh toán — ảnh chụp không được chấp nhận. <a href="tax-refund-calculator.html">Tính thử con số</a>.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">08</span><span class="acc-t">Đặt vé tàu đường dài sớm</span></summary><div class="acc-body"><p>Vé KTX mở bán trước hai tháng, từ 07:00, kể từ ngày 1 tháng 10 năm 2026. Trang Korail tiếng Anh không cần tài khoản, chỉ cần email và mật khẩu.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">09</span><span class="acc-t">Lưu các số hỗ trợ</span></summary><div class="acc-body"><p>1330 là đường dây nóng du lịch Hàn Quốc, có tiếng Anh, 24 giờ. 112 cho cảnh sát, 119 cho cứu hỏa và cấp cứu.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">10</span><span class="acc-t">Lưu địa chỉ của bạn bằng tiếng Hàn</span></summary><div class="acc-body"><p>Tài xế taxi, ứng dụng giao hàng và lễ tân khách sạn đều muốn địa chỉ bằng tiếng Hàn. Hãy lưu thành ghi chú và ảnh chụp màn hình trước khi cần.</p></div></details>
+      </div>
     </div>
   </section>
 
@@ -673,8 +759,10 @@ html{color-scheme:light}
 
   <section id="about-strip">
     <div class="wrap about-strip">
-      <div>
-        <h2>Vì sao là những con số này, không phải con số trên các trang khác</h2>
+    <details class="acc-sec">
+      <summary><h2>Vì sao là những con số này, không phải con số trên các trang khác</h2></summary>
+      <div class="acc-body"><div>
+        
         <p>Hàn Quốc đổi quy định cho du khách thường xuyên hơn cả sách hướng dẫn. Climate Card mất gói 30 ngày, T-money trên điện thoại mở lối cho người nước ngoài từ tháng 3 năm 2026, CatchTable bắt đầu thu phí xếp hàng từ xa vào tháng 11, còn Google Maps vẫn chưa chỉ đường đi bộ được. Phần lớn cẩm nang tiếng Anh vẫn mô tả hệ thống cũ.</p>
         <p>Mọi con số trên trang này đều được đối chiếu với trang của chính đơn vị vận hành hoặc một thông báo chính thức có ghi ngày, và mỗi trang đều ghi ngày kiểm tra. Khi hai nguồn chính thức mâu thuẫn, trang sẽ nói rõ. Khi có điều không thể xác nhận, trang ghi "chưa xác nhận" thay vì đoán.</p>
         <p><a href="about.html">Trang này được xây dựng thế nào</a> · <a href="contact.html">Báo thay đổi hoặc lỗi</a></p>
@@ -683,8 +771,9 @@ html{color-scheme:light}
         <h4>Trang này không phải là gì</h4>
         <p>Không liên kết với bất kỳ đơn vị vận hành giao thông, công ty bản đồ hay nền tảng đặt chỗ nào. Không phải công ty du lịch: không có gì được đặt dưới tên bạn ở đây.</p>
         <p>Không đưa ra tư vấn thị thực, pháp lý, y tế hay tài chính. Với câu hỏi về nhập cư, hãy dùng Hi Korea hoặc đại sứ quán Hàn Quốc gần nhất.</p>
-      </div>
-    </div>
+      </div></div>
+    </details>
+  </div>
   </section>
 </main>
 
@@ -742,6 +831,80 @@ html{color-scheme:light}
 
 <script>
 (function(){var d=document.getElementById("lang-dd");if(!d)return;var b=document.getElementById("lang-btn");function c(){d.classList.remove("open");b.setAttribute("aria-expanded","false");}b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});document.addEventListener("click",function(e){if(!d.contains(e.target))c();});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c();b.focus();}});})();
+</script>
+<script id="ktk-acc-js">/* Korea Trip Kit — smooth accordion (2026-12-14) */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function bodyOf(d){
+    for (var i=0;i<d.children.length;i++){
+      var n = d.children[i];
+      if (n.tagName !== 'SUMMARY') return n;
+    }
+    return null;
+  }
+  function openIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = true; return; }
+    d.open = true;
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:'0px',opacity:.35},{height:h+'px',opacity:1}],
+                      {duration:280, easing:'cubic-bezier(.22,.7,.3,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; };
+  }
+  function closeIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = false; return; }
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],
+                      {duration:200, easing:'cubic-bezier(.4,0,.55,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; d.open = false; };
+    else d.open = false;
+  }
+  function toggleFrom(summary){
+    var d = summary.parentElement;
+    if (!d || d.tagName !== 'DETAILS') return false;
+    if (d.open) closeIt(d); else openIt(d);
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('a,button,input,select,textarea,label')) return;
+    var s = t.closest('summary');
+    if (!s) return;
+    if (!s.parentElement || s.parentElement.tagName !== 'DETAILS') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var s = document.activeElement;
+    if (!s || s.tagName !== 'SUMMARY') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  function openHash(){
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(id) || document.getElementsByName(id)[0]; } catch(err){ return; }
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : (el.closest ? el.closest('details') : null);
+    if (d && !d.open) d.open = true;
+    if (el.tagName === 'SECTION'){
+      var f = el.querySelector('details.fold, details.acc-sec');
+      if (f && !f.open) f.open = true;
+    }
+    setTimeout(function(){
+      var scroller = (d && d.closest('.acc-sec')) || d || el;
+      try { scroller.scrollIntoView({block:'start'}); } catch(err2){ }
+    }, 70);
+  }
+  window.addEventListener('hashchange', openHash);
+  if (location.hash) window.addEventListener('load', openHash);
+})();
 </script>
 </body>
 </html>

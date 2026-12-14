@@ -676,6 +676,92 @@ html{color-scheme:light}
 
 /* @@/KTK-SCAN-V2@@ */
 </style>
+<style id="ktk-acc-css">
+/* ===== Korea Trip Kit — bottom accordions (2026-12-14) =====
+   One-line <summary> rows by default on every screen; tap to open the detail. */
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:8px}
+
+/* --- item row: checklist / rules / FAQ / walls --- */
+.acc-list{display:block}
+.acc-row{border:1px solid var(--line,#E2E8F0);border-radius:12px;background:#fff;margin:0 0 8px;padding:0 15px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-row:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-row[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 14px 30px -26px rgba(15,35,65,.5)}
+.acc-row>summary{display:flex;align-items:center;gap:11px;min-height:52px;padding:11px 0;
+  font-size:15px;font-weight:640;line-height:1.32;color:var(--ink,#0F172A);letter-spacing:-.015em}
+.acc-row>summary .acc-t{flex:1 1 auto;min-width:0}
+.acc-row>summary .acc-n{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#2563EB;letter-spacing:.04em;min-width:17px}
+.acc-row>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 2px 3px 0;
+  border-right:1.7px solid #94A3B8;border-bottom:1.7px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-row[open]>summary::after{transform:rotate(-135deg);margin-bottom:-3px;border-color:#2563EB}
+.acc-row>.acc-body{padding:0 0 15px;font-size:14px;line-height:1.62;color:var(--body,#334155)}
+.acc-row>.acc-body>*{margin-top:0}
+.acc-row>.acc-body>*:last-child{margin-bottom:0}
+.acc-row>.acc-body p{margin:0 0 8px}
+.acc-row>.acc-body ul,.acc-row>.acc-body ol{margin:6px 0 8px;padding-left:19px}
+.acc-row>.acc-body li{margin-bottom:5px}
+.acc-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;align-items:start}
+
+/* --- section fold: one-line heading + chevron --- */.acc-sec{border:1px solid var(--line,#E2E8F0);border-radius:14px;background:#fff;margin:0 0 12px;padding:0 19px;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.acc-sec:hover{border-color:var(--line-2,#CBD5E1);background:#FCFDFF}
+.acc-sec[open]{border-color:#C7D6EA;background:#fff;box-shadow:0 18px 38px -32px rgba(15,35,65,.55)}
+.acc-sec>summary{display:flex;align-items:center;gap:16px;padding:16px 0}
+.acc-sec>summary h2{margin:0;flex:1 1 auto;min-width:0;font-size:19px;line-height:1.28;
+  letter-spacing:-.025em;font-weight:700;color:var(--ink,#0F172A)}
+.acc-sec>summary h2::before{display:none!important}
+.acc-sec>summary::after{content:"";flex:0 0 auto;width:9px;height:9px;margin:0 3px 4px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.acc-sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+.acc-sec>.acc-body{padding:0 0 20px}
+.acc-sec>.acc-body>*{margin-top:0}
+.acc-sec>.acc-body>*:last-child{margin-bottom:0}
+.acc-lead{margin:0 0 15px!important;color:var(--muted,#64748B);font-size:14.5px;line-height:1.55;max-width:64ch}
+.acc-prose>summary h2{font-size:18.5px!important;margin:0!important}
+
+/* existing "show the full table" folds: closed on desktop too */
+@media (min-width:641px){
+  details.fold>summary{display:flex!important}
+  details.fold{border-top:1px solid var(--line,#E2E8F0);margin-top:4px;padding-top:0}
+}
+
+/* existing "show the full table" folds use the same chevron */
+.fold>summary::after{content:""!important;flex:0 0 auto;width:9px;height:9px;margin:0 4px 3px 0;
+  border-right:2px solid #94A3B8;border-bottom:2px solid #94A3B8;font-size:0;line-height:0;
+  transform:rotate(45deg);transition:transform .26s cubic-bezier(.22,.7,.3,1),border-color .18s}
+.fold[open]>summary::after{content:""!important;transform:rotate(-135deg);margin-bottom:-4px;border-color:#2563EB}
+
+@media (max-width:820px){
+  .acc-2col{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:640px){
+  .acc-row{padding:0 13px;border-radius:11px;margin-bottom:7px}
+  .acc-row>summary{min-height:48px;padding:10px 0;font-size:14px;gap:9px}
+  .acc-row>.acc-body{padding-bottom:13px;font-size:13.6px;line-height:1.58}
+  .acc-sec{padding:0 15px;border-radius:12px;margin-bottom:10px}
+  .acc-sec>summary{padding:14px 0;gap:11px}
+  .acc-sec>summary h2{font-size:16.5px;line-height:1.3}
+  .acc-sec>.acc-body{padding-bottom:16px}
+  .acc-lead{font-size:13.5px}
+  .acc-prose>summary h2{font-size:15.5px!important}
+}
+
+/* the home "why these numbers" block sits inside a 2-col grid: let it span */
+.about-strip>details{grid-column:1/-1}
+.about-strip>.acc-sec>.acc-body>div:first-child{max-width:64ch}
+
+/* FAQ blocks keep their own container rules — give the rows the card look back */
+.faq .acc-row{padding:0 15px;border-bottom:1px solid var(--line,#E2E8F0)}
+.faq .acc-row>summary{font-size:15px;font-weight:640;letter-spacing:-.015em}
+.faq .acc-row>summary::after,.faq .acc-row[open]>summary::after{content:""!important}
+.faq .acc-row>.acc-body{padding-top:2px}
+@media (max-width:640px){.faq .acc-row{padding:0 13px}}
+
+</style>
 </head>
 <body>
 
@@ -812,11 +898,10 @@ html{color-scheme:light}
 
   <section id="compare">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Bốn loại thẻ, đặt cạnh nhau</h2>
-        <p>Mỗi thẻ là gì, tốn bao nhiêu trước khi bạn đi chuyến đầu tiên, và hết tác dụng ở đâu.</p>
-      </div>
-      <div class="tbl-scroll">
+    <details class="acc-sec">
+      <summary><h2>Bốn loại thẻ, đặt cạnh nhau</h2></summary>
+      <div class="acc-body"><p class="acc-lead">Mỗi thẻ là gì, tốn bao nhiêu trước khi bạn đi chuyến đầu tiên, và hết tác dụng ở đâu.</p>
+        <div class="tbl-scroll">
         <table class="cards-table">
           <thead>
             <tr><th>Thẻ</th><th>Chi phí ban đầu</th><th>Dùng được ở đâu</th><th>Cách nạp tiền</th><th>Phù hợp nhất</th></tr>
@@ -829,8 +914,9 @@ html{color-scheme:light}
             <tr><td class="c-name"><b>NAMANE</b><br><small>thẻ trả trước, hai ví</small></td><td data-label="Chi phí ban đầu">KRW 7,000<br><small>KRW 6,000–10,000 cho thiết kế nhân vật</small></td><td data-label="Dùng được ở đâu">Mua sắm và giao thông toàn quốc, gồm KTX và trạm thu phí. Số dư chuyển giữa hai ví trong ứng dụng.</td><td data-label="Cách nạp tiền">Ứng dụng với Visa, Mastercard hoặc JCB, hoặc tiền mặt tại máy.</td><td data-label="Phù hợp nhất">Người chỉ có Visa, hoặc người muốn thẻ thiết kế riêng.</td></tr>
           </tbody>
         </table>
-      </div>
-    </div>
+      </div></div>
+    </details>
+  </div>
   </section>
 
   <section id="rules">
@@ -839,15 +925,15 @@ html{color-scheme:light}
         <h2>Quy định 2026 làm thay đổi câu trả lời</h2>
         <p>Phần lớn cẩm nang vẫn mô tả hệ thống 2023–24. Đây là những điểm đã khác đi.</p>
       </div>
-      <div class="rules">
-        <div class="rule"><div class="rule-n">01</div><div><h4>Gói Climate Card 30 ngày đã biến mất</h4><p>Cư dân mất gói tháng vào năm 2026 và chuyển sang gói hoàn tiền. Du khách chỉ còn gói 1, 2, 3, 5 và 7 ngày.</p></div></div>
-        <div class="rule"><div class="rule-n">02</div><div><h4>Gói ngắn hạn chỉ còn Seoul</h4><p>Từ ngày 1 tháng 10 năm 2026, gói không còn áp dụng ở Gimpo, Goyang, Gwacheon, Guri, Seongnam, Hanam hay Namyangju — nên tuyến Gimpo Goldline cũng không còn.</p></div></div>
-        <div class="rule"><div class="rule-n">03</div><div><h4>Không quẹt thẻ nước ngoài ở cổng</h4><p>Năm 2026, cổng tàu điện hay xe buýt Seoul sẽ không đọc Visa, Mastercard hay Apple Pay của bạn. T-money cho biết xe buýt Seoul sẽ nhận thẻ nước ngoài không tiếp xúc vào năm 2027, chứ chưa phải bây giờ.</p></div></div>
-        <div class="rule"><div class="rule-n">04</div><div><h4>Máy ở ga nhận thẻ nước ngoài</h4><p>Từ tháng 3 năm 2026, máy mới tại 273 ga trên tuyến 1–8 bán vé lẻ và gói Climate Card bằng Visa, Mastercard, JCB và UnionPay — Amex tham gia từ tháng 10 — cùng Kakao Pay và Naver Pay.</p></div></div>
-        <div class="rule"><div class="rule-n">05</div><div><h4>Nhưng nạp T-money vẫn cần tiền mặt</h4><p>Cửa hàng tiện lợi và máy nạp ở ga chỉ nhận tiền giấy won. Người chỉ dùng thẻ cần WOWPASS, NAMANE hoặc ứng dụng trên điện thoại để khỏi mang tiền mặt.</p></div></div>
-        <div class="rule"><div class="rule-n">06</div><div><h4>Hai ví trên WOWPASS và NAMANE</h4><p>Số dư mua sắm và số dư giao thông tách riêng. Nạp KRW 50,000 cho mua sắm không đưa một won nào lên tàu điện.</p></div></div>
-        <div class="rule"><div class="rule-n">07</div><div><h4>Giá vé Seoul 2026</h4><p>Tàu điện KRW 1,550 khi trả bằng thẻ (KRW 1,650 nếu mua vé lẻ), xe buýt thành phố KRW 1,500, xe buýt làng KRW 1,200. Chuyển tuyến trong 30 phút miễn phí.</p></div></div>
-        <div class="rule"><div class="rule-n">08</div><div><h4>Đồng hồ của gói bắt đầu tại máy</h4><p>Gói ngắn hạn kích hoạt ngay khi bạn nạp và không thể nạp trước. Muốn thì mua thẻ sớm; hãy nạp vào sáng ngày đầu đi.</p></div></div>
+      <div class="acc-list acc-2col">
+        <details class="acc-row"><summary><span class="acc-n">01</span><span class="acc-t">Gói Climate Card 30 ngày đã biến mất</span></summary><div class="acc-body"><p>Cư dân mất gói tháng vào năm 2026 và chuyển sang gói hoàn tiền. Du khách chỉ còn gói 1, 2, 3, 5 và 7 ngày.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">02</span><span class="acc-t">Gói ngắn hạn chỉ còn Seoul</span></summary><div class="acc-body"><p>Từ ngày 1 tháng 10 năm 2026, gói không còn áp dụng ở Gimpo, Goyang, Gwacheon, Guri, Seongnam, Hanam hay Namyangju — nên tuyến Gimpo Goldline cũng không còn.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">03</span><span class="acc-t">Không quẹt thẻ nước ngoài ở cổng</span></summary><div class="acc-body"><p>Năm 2026, cổng tàu điện hay xe buýt Seoul sẽ không đọc Visa, Mastercard hay Apple Pay của bạn. T-money cho biết xe buýt Seoul sẽ nhận thẻ nước ngoài không tiếp xúc vào năm 2027, chứ chưa phải bây giờ.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">04</span><span class="acc-t">Máy ở ga nhận thẻ nước ngoài</span></summary><div class="acc-body"><p>Từ tháng 3 năm 2026, máy mới tại 273 ga trên tuyến 1–8 bán vé lẻ và gói Climate Card bằng Visa, Mastercard, JCB và UnionPay — Amex tham gia từ tháng 10 — cùng Kakao Pay và Naver Pay.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">05</span><span class="acc-t">Nhưng nạp T-money vẫn cần tiền mặt</span></summary><div class="acc-body"><p>Cửa hàng tiện lợi và máy nạp ở ga chỉ nhận tiền giấy won. Người chỉ dùng thẻ cần WOWPASS, NAMANE hoặc ứng dụng trên điện thoại để khỏi mang tiền mặt.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">06</span><span class="acc-t">Hai ví trên WOWPASS và NAMANE</span></summary><div class="acc-body"><p>Số dư mua sắm và số dư giao thông tách riêng. Nạp KRW 50,000 cho mua sắm không đưa một won nào lên tàu điện.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">07</span><span class="acc-t">Giá vé Seoul 2026</span></summary><div class="acc-body"><p>Tàu điện KRW 1,550 khi trả bằng thẻ (KRW 1,650 nếu mua vé lẻ), xe buýt thành phố KRW 1,500, xe buýt làng KRW 1,200. Chuyển tuyến trong 30 phút miễn phí.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">08</span><span class="acc-t">Đồng hồ của gói bắt đầu tại máy</span></summary><div class="acc-body"><p>Gói ngắn hạn kích hoạt ngay khi bạn nạp và không thể nạp trước. Muốn thì mua thẻ sớm; hãy nạp vào sáng ngày đầu đi.</p></div></details>
       </div>
     </div>
   </section>
@@ -857,27 +943,12 @@ html{color-scheme:light}
       <div class="sec-head">
         <h2>Những câu du khách hỏi trước khi mua</h2>
       </div>
-      <div class="faq">
-        <details open>
-          <summary>Gói Climate Card có dùng được từ sân bay Incheon không?</summary>
-          <p>Không dùng được khi vào. Gói có thể dùng để <i>xuống</i> xuống tại nhà ga T1 hoặc T2 sân bay Incheon, nhưng không thể lên tàu ở đó bằng gói này. Hãy đến bằng AREX mua vé lẻ (KRW 4,750 đến ga Seoul, KRW 5,350 từ nhà ga T2) hoặc bằng T-money, rồi bắt đầu gói trong thành phố. Chiều về, gói còn hạn có thể đưa bạn từ Seoul ra sân bay — cứ mang thẻ ra cổng như thường.</p>
-        </details>
-        <details>
-          <summary>Gói Climate Card có rẻ hơn T-money cho 3 đến 5 ngày ở Seoul không?</summary>
-          <p>Thường là có, nếu bạn đi ít nhất hai lượt mỗi ngày. Gói 3 ngày giá KRW 10,000, tức KRW 3,333 mỗi ngày, so với KRW 1,550 mỗi lượt — nên từ khoảng 2,2 lượt/ngày là gói thắng. Gói 7 ngày giá KRW 20,000, tức KRW 2,857 mỗi ngày, thắng từ 1,85 lượt. Nếu chỉ đi một hai lượt mỗi ngày trong chuyến ngắn, T-money trả theo lượt vừa rẻ hơn vừa đơn giản hơn.</p>
-        </details>
-        <details>
-          <summary>Tôi có quẹt được thẻ tín dụng nước ngoài hay Apple Pay trên tàu điện không?</summary>
-          <p>Không. Cổng soát vé và đầu đọc trên xe buýt Hàn Quốc đọc thẻ giao thông, và năm 2026 chúng không nhận Visa, Mastercard hay thẻ Apple Pay nước ngoài. Apple Pay vẫn dùng được ở quầy cửa hàng có đầu đọc không tiếp xúc — cửa hàng tiện lợi, Starbucks, siêu thị lớn. Để đi lại, hãy dùng T-money, thẻ Climate Card, hoặc T-money trong Apple Wallet.</p>
-        </details>
-        <details>
-          <summary>WOWPASS hay Climate Card cho chuyến đi không tiền mặt?</summary>
-          <p>Hai thứ giải quyết hai việc khác nhau. Climate Card biến các chuyến đi ở Seoul thành không giới hạn và là cách rẻ nhất nếu bạn đi nhiều, và bạn có thể mua, nạp bằng thẻ nước ngoài tại máy ở ga. WOWPASS thay thế tiền mặt hoàn toàn: một thẻ cho mua sắm và một ví T-money cho giao thông, với mức phí cố định KRW 5,000–6,000. Nếu đi lại nhiều, hãy chọn gói; nếu chủ yếu mua sắm, ăn uống và đi vài lượt, WOWPASS là chiếc thẻ duy nhất gọn hơn.</p>
-        </details>
-        <details>
-          <summary>T-money có dùng được ở Busan và Jeju không?</summary>
-          <p>Có. T-money là thẻ toàn quốc: tàu điện và xe buýt Busan, xe buýt Jeju, Daegu, Daejeon, Gwangju, và taxi ở hầu hết thành phố. Bạn nạp ở bất kỳ cửa hàng tiện lợi nào, nên một thẻ mua ở Seoul dùng được cả chuyến. Ngược lại, Climate Card chỉ có giá trị ở Seoul.</p>
-        </details>
+      <div class="faq acc-list">
+        <details class="acc-row"><summary><span class="acc-t">Gói Climate Card có dùng được từ sân bay Incheon không?</span></summary><div class="acc-body"><p>Không dùng được khi vào. Gói có thể dùng để <i>xuống</i> xuống tại nhà ga T1 hoặc T2 sân bay Incheon, nhưng không thể lên tàu ở đó bằng gói này. Hãy đến bằng AREX mua vé lẻ (KRW 4,750 đến ga Seoul, KRW 5,350 từ nhà ga T2) hoặc bằng T-money, rồi bắt đầu gói trong thành phố. Chiều về, gói còn hạn có thể đưa bạn từ Seoul ra sân bay — cứ mang thẻ ra cổng như thường.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">Gói Climate Card có rẻ hơn T-money cho 3 đến 5 ngày ở Seoul không?</span></summary><div class="acc-body"><p>Thường là có, nếu bạn đi ít nhất hai lượt mỗi ngày. Gói 3 ngày giá KRW 10,000, tức KRW 3,333 mỗi ngày, so với KRW 1,550 mỗi lượt — nên từ khoảng 2,2 lượt/ngày là gói thắng. Gói 7 ngày giá KRW 20,000, tức KRW 2,857 mỗi ngày, thắng từ 1,85 lượt. Nếu chỉ đi một hai lượt mỗi ngày trong chuyến ngắn, T-money trả theo lượt vừa rẻ hơn vừa đơn giản hơn.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">Tôi có quẹt được thẻ tín dụng nước ngoài hay Apple Pay trên tàu điện không?</span></summary><div class="acc-body"><p>Không. Cổng soát vé và đầu đọc trên xe buýt Hàn Quốc đọc thẻ giao thông, và năm 2026 chúng không nhận Visa, Mastercard hay thẻ Apple Pay nước ngoài. Apple Pay vẫn dùng được ở quầy cửa hàng có đầu đọc không tiếp xúc — cửa hàng tiện lợi, Starbucks, siêu thị lớn. Để đi lại, hãy dùng T-money, thẻ Climate Card, hoặc T-money trong Apple Wallet.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">WOWPASS hay Climate Card cho chuyến đi không tiền mặt?</span></summary><div class="acc-body"><p>Hai thứ giải quyết hai việc khác nhau. Climate Card biến các chuyến đi ở Seoul thành không giới hạn và là cách rẻ nhất nếu bạn đi nhiều, và bạn có thể mua, nạp bằng thẻ nước ngoài tại máy ở ga. WOWPASS thay thế tiền mặt hoàn toàn: một thẻ cho mua sắm và một ví T-money cho giao thông, với mức phí cố định KRW 5,000–6,000. Nếu đi lại nhiều, hãy chọn gói; nếu chủ yếu mua sắm, ăn uống và đi vài lượt, WOWPASS là chiếc thẻ duy nhất gọn hơn.</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">T-money có dùng được ở Busan và Jeju không?</span></summary><div class="acc-body"><p>Có. T-money là thẻ toàn quốc: tàu điện và xe buýt Busan, xe buýt Jeju, Daegu, Daejeon, Gwangju, và taxi ở hầu hết thành phố. Bạn nạp ở bất kỳ cửa hàng tiện lợi nào, nên một thẻ mua ở Seoul dùng được cả chuyến. Ngược lại, Climate Card chỉ có giá trị ở Seoul.</p></div></details>
       </div>
     </div>
   </section>
@@ -912,10 +983,9 @@ html{color-scheme:light}
 
   <section id="method">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Cách tính</h2>
-      </div>
-      <div style="max-width:74ch">
+    <details class="acc-sec">
+      <summary><h2>Cách tính</h2></summary>
+      <div class="acc-body"><div style="max-width:74ch">
         <p>Mỗi lượt đi được tính theo giá cơ bản KRW 1,550 của tàu điện Seoul. Chuyển tuyến miễn phí và phụ phí khoảng cách trên các chặng dài gần như triệt tiêu nhau, và ở Seoul phần lớn chuyến của du khách nằm trong vùng cơ bản 10 km. Những ngày ngoài Seoul được tính theo mức trung bình khu vực.</p>
         <p>Với một kỳ nghỉ ở Seoul, máy tính thử mọi cách kết hợp gói 1, 2, 3, 5 và 7 ngày so với trả theo từng lượt, theo từng ngày, rồi giữ cách rẻ nhất. Phí làm thẻ, tiền ra sân bay và mọi phụ phí thẻ nước ngoài được cộng thêm, vì đó là chi phí thật của chuyến đi dù không phải tiền vé. Gói chỉ được đề xuất khi nó rẻ hơn trả theo lượt.</p>
         <p>Con số đô la dùng tỷ giá 1,340 won mỗi US$1, mức của Ngân hàng Trung ương Hàn Quốc ngày 27 tháng 11 năm 2026. Tỷ giá của ngân hàng phát hành thẻ sẽ khác.</p>
@@ -928,8 +998,9 @@ html{color-scheme:light}
             <li>Hướng dẫn dịch vụ và phần hỏi đáp của WOWPASS; sổ tay thẻ NAMANE</li>
           </ul>
         </p>
-      </div>
-    </div>
+      </div></div>
+    </details>
+  </div>
   </section>
 </main>
 
@@ -1552,6 +1623,80 @@ html{color-scheme:light}
 
 <script>
 (function(){var d=document.getElementById("lang-dd");if(!d)return;var b=document.getElementById("lang-btn");function c(){d.classList.remove("open");b.setAttribute("aria-expanded","false");}b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});document.addEventListener("click",function(e){if(!d.contains(e.target))c();});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c();b.focus();}});})();
+</script>
+<script id="ktk-acc-js">/* Korea Trip Kit — smooth accordion (2026-12-14) */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function bodyOf(d){
+    for (var i=0;i<d.children.length;i++){
+      var n = d.children[i];
+      if (n.tagName !== 'SUMMARY') return n;
+    }
+    return null;
+  }
+  function openIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = true; return; }
+    d.open = true;
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:'0px',opacity:.35},{height:h+'px',opacity:1}],
+                      {duration:280, easing:'cubic-bezier(.22,.7,.3,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; };
+  }
+  function closeIt(d){
+    var c = bodyOf(d);
+    if (!c || reduce.matches){ d.open = false; return; }
+    var h = c.getBoundingClientRect().height;
+    c.style.overflow = 'hidden';
+    var a = c.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],
+                      {duration:200, easing:'cubic-bezier(.4,0,.55,1)'});
+    if (a) a.onfinish = function(){ c.style.overflow = ''; d.open = false; };
+    else d.open = false;
+  }
+  function toggleFrom(summary){
+    var d = summary.parentElement;
+    if (!d || d.tagName !== 'DETAILS') return false;
+    if (d.open) closeIt(d); else openIt(d);
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('a,button,input,select,textarea,label')) return;
+    var s = t.closest('summary');
+    if (!s) return;
+    if (!s.parentElement || s.parentElement.tagName !== 'DETAILS') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var s = document.activeElement;
+    if (!s || s.tagName !== 'SUMMARY') return;
+    e.preventDefault();
+    toggleFrom(s);
+  });
+  function openHash(){
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(id) || document.getElementsByName(id)[0]; } catch(err){ return; }
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : (el.closest ? el.closest('details') : null);
+    if (d && !d.open) d.open = true;
+    if (el.tagName === 'SECTION'){
+      var f = el.querySelector('details.fold, details.acc-sec');
+      if (f && !f.open) f.open = true;
+    }
+    setTimeout(function(){
+      var scroller = (d && d.closest('.acc-sec')) || d || el;
+      try { scroller.scrollIntoView({block:'start'}); } catch(err2){ }
+    }, 70);
+  }
+  window.addEventListener('hashchange', openHash);
+  if (location.hash) window.addEventListener('load', openHash);
+})();
 </script>
 </body>
 </html>
