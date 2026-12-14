@@ -457,6 +457,111 @@ small{font-size:14px;line-height:1.6}
 .app:target{border-color:#93C5FD;box-shadow:0 0 0 3px #EFF6FF}
 @media (max-width:600px){.app{scroll-margin-top:14px}}
 </style>
+
+<style>
+/* KTK visual + mobile compaction 2026-12-14 */
+/* ===== Korea Trip Kit — hero visual + mobile compaction (2026-12-14) ===== */
+html{color-scheme:light}
+
+/* --- hero: Gyeongbokgung (Geunjeongjeon) silhouette behind a dark wash --- */
+.hero{
+  position:relative;overflow:hidden;isolation:isolate;
+  background-color:#0A1120;
+  background-image:
+    linear-gradient(180deg,rgba(8,12,20,.30) 0%,rgba(8,12,20,.62) 48%,rgba(8,12,20,.90) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 420%22 preserveAspectRatio=%22xMidYMax slice%22%3E%3Cdefs%3E%3ClinearGradient id=%22sky%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%230c1526%22/%3E%3Cstop offset=%22.55%22 stop-color=%22%230e1c31%22/%3E%3Cstop offset=%221%22 stop-color=%22%230a1322%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22glow%22 cx=%22.55%22 cy=%221%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%233f6ff2%22 stop-opacity=%22.34%22/%3E%3Cstop offset=%22.5%22 stop-color=%22%232b4fae%22 stop-opacity=%22.10%22/%3E%3Cstop offset=%221%22 stop-color=%22%232b4fae%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3CradialGradient id=%22moon%22 cx=%22.5%22 cy=%22.5%22 r=%22.5%22%3E%3Cstop offset=%220%22 stop-color=%22%23dbe7ff%22 stop-opacity=%22.16%22/%3E%3Cstop offset=%22.72%22 stop-color=%22%23dbe7ff%22 stop-opacity=%22.035%22/%3E%3Cstop offset=%221%22 stop-color=%22%23dbe7ff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3ClinearGradient id=%22roofG%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%232a4767%22/%3E%3Cstop offset=%22.6%22 stop-color=%22%231b3250%22/%3E%3Cstop offset=%221%22 stop-color=%22%23142640%22/%3E%3C/linearGradient%3E%3ClinearGradient id=%22bodyG%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23152741%22/%3E%3Cstop offset=%221%22 stop-color=%22%230d1a2d%22/%3E%3C/linearGradient%3E%3Cpattern id=%22dan%22 width=%2226%22 height=%2226%22 patternUnits=%22userSpaceOnUse%22%3E%3Ccircle cx=%2213%22 cy=%2213%22 r=%228%22 fill=%22none%22 stroke=%22%23c8453e%22 stroke-opacity=%22.26%22 stroke-width=%221.1%22/%3E%3Ccircle cx=%2213%22 cy=%2213%22 r=%222.6%22 fill=%22%235f8dd8%22 fill-opacity=%22.28%22/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=%221200%22 height=%22420%22 fill=%22url(%23sky)%22/%3E%3Crect y=%22110%22 width=%221200%22 height=%22310%22 fill=%22url(%23glow)%22/%3E%3Ccircle cx=%22248%22 cy=%2296%22 r=%22106%22 fill=%22url(%23moon)%22/%3E%3C%21-- distant ridge --%3E%3Cpath d=%22M0 318 L96 298 L182 314 L272 290 L360 312 L452 294 L540 314 L636 292 L724 312 L818 296 L906 314 L1000 294 L1092 310 L1200 298%22%0A        fill=%22none%22 stroke=%22%2323395d%22 stroke-width=%221.4%22 opacity=%22.65%22/%3E%3C%21-- distant skyline --%3E%3Cg fill=%22%2313223c%22 opacity=%22.95%22%3E%3Crect x=%221030%22 y=%22298%22 width=%2212%22 height=%2222%22/%3E%3Crect x=%221048%22 y=%22290%22 width=%229%22 height=%2230%22/%3E%3Crect x=%221062%22 y=%22302%22 width=%2215%22 height=%2218%22/%3E%3Crect x=%221084%22 y=%22294%22 width=%2210%22 height=%2226%22/%3E%3Crect x=%221100%22 y=%22304%22 width=%2213%22 height=%2216%22/%3E%3Crect x=%221120%22 y=%22298%22 width=%229%22 height=%2222%22/%3E%3Crect x=%221136%22 y=%22306%22 width=%2214%22 height=%2214%22/%3E%3C/g%3E%3C%21-- ground --%3E%3Cpath d=%22M0 336 C140 326 240 334 340 326 C452 316 540 330 640 324 C748 318 850 328 952 322 C1050 316 1130 326 1200 322 L1200 420 L0 420 Z%22 fill=%22%230a1322%22/%3E%3C%21-- low palace wall, left --%3E%3Cg%3E%3Cpath d=%22M20 352 H 640 V 360 H 20 Z%22 fill=%22%230e1b30%22/%3E%3Cpath d=%22M20 344 C 120 340 240 340 340 344 C 440 348 540 348 640 344 L 640 352 H 20 Z%22 fill=%22%23152741%22/%3E%3Cg stroke=%22%232f4a70%22 stroke-width=%221.2%22 opacity=%22.6%22%3E%3Cpath d=%22M40 344 v -6 M80 343 v -6 M120 342 v -6 M160 342 v -6 M200 342 v -6 M240 342 v -6 M280 343 v -6 M320 343 v -6 M360 344 v -6 M400 344 v -6 M440 345 v -6 M480 345 v -6 M520 345 v -6 M560 345 v -6 M600 344 v -6%22/%3E%3C/g%3E%3Cpath d=%22M280 352 V 336 H 340 V 352%22 fill=%22%23091220%22 opacity=%22.9%22/%3E%3Cg fill=%22%232f4a70%22 opacity=%22.5%22%3E%3Crect x=%2224%22 y=%22366%22 width=%22600%22 height=%221.6%22/%3E%3C/g%3E%3C/g%3E%3C%21-- Geunjeongjeon: stone base --%3E%3Cg fill=%22%230d1829%22%3E%3Crect x=%22716%22 y=%22352%22 width=%22344%22 height=%2212%22/%3E%3Crect x=%22700%22 y=%22363%22 width=%22376%22 height=%229%22/%3E%3C/g%3E%3Cpath d=%22M846 352 H 930 L 940 376 H 836 Z%22 fill=%22%230a1422%22/%3E%3Cg stroke=%22%232f4a70%22 stroke-width=%221.1%22 opacity=%22.5%22%3E%3Cpath d=%22M700 366 H 1076 M 840 364 H 936 M 832 372 H 944%22/%3E%3C/g%3E%3C%21-- hall body --%3E%3Crect x=%22748%22 y=%22288%22 width=%22280%22 height=%2264%22 fill=%22url(%23bodyG)%22/%3E%3Cg fill=%22%23f2c78a%22 opacity=%22.20%22%3E%3Crect x=%22786%22 y=%22306%22 width=%2226%22 height=%2240%22/%3E%3Crect x=%22842%22 y=%22306%22 width=%2226%22 height=%2240%22/%3E%3Crect x=%22898%22 y=%22306%22 width=%2226%22 height=%2240%22/%3E%3Crect x=%22954%22 y=%22306%22 width=%2226%22 height=%2240%22 opacity=%22.55%22/%3E%3C/g%3E%3Cg stroke=%22%233a5b86%22 stroke-width=%222%22 opacity=%22.85%22%3E%3Cpath d=%22M748 292 V 352 M 788 292 V 352 M 828 292 V 352 M 868 292 V 352 M 908 292 V 352 M 948 292 V 352 M 988 292 V 352 M 1028 292 V 352%22/%3E%3C/g%3E%3Cg stroke=%22%2325405f%22 stroke-width=%221.2%22 opacity=%22.9%22%3E%3Cpath d=%22M748 330 H 1028%22/%3E%3C/g%3E%3C%21-- bracket band with dancheong --%3E%3Crect x=%22740%22 y=%22280%22 width=%22296%22 height=%229%22 fill=%22%231a2d4a%22/%3E%3Cg opacity=%22.55%22%3E%3Crect x=%22740%22 y=%22280%22 width=%22296%22 height=%229%22 fill=%22url(%23dan)%22/%3E%3C/g%3E%3C%21-- roof --%3E%3Cpath d=%22M700 276%0A           C 748 268 774 246 800 214%0A           L 976 214%0A           C 1002 246 1028 268 1076 276%0A           L 1076 286%0A           C 1028 278 1002 258 976 226%0A           L 800 226%0A           C 774 258 748 278 700 286 Z%22 fill=%22url(%23roofG)%22/%3E%3Cpath d=%22M800 214 L976 214%22 stroke=%22%236389bf%22 stroke-width=%221.8%22 opacity=%22.9%22/%3E%3Cpath d=%22M800 215 C 776 247 750 270 704 277%22 fill=%22none%22 stroke=%22%234a6d9e%22 stroke-width=%221.4%22 opacity=%22.7%22/%3E%3Cpath d=%22M976 215 C 1000 247 1026 270 1072 277%22 fill=%22none%22 stroke=%22%234a6d9e%22 stroke-width=%221.4%22 opacity=%22.7%22/%3E%3Cpath d=%22M700 276 c-13 0 -23 -5 -30 -14%22 fill=%22none%22 stroke=%22%236389bf%22 stroke-width=%223%22 stroke-linecap=%22round%22 opacity=%22.9%22/%3E%3Cpath d=%22M1076 276 c13 0 23 -5 30 -14%22 fill=%22none%22 stroke=%22%236389bf%22 stroke-width=%223%22 stroke-linecap=%22round%22 opacity=%22.9%22/%3E%3Cg fill=%22%23122340%22 stroke=%22%236389bf%22 stroke-width=%221%22 opacity=%22.95%22%3E%3Cpath d=%22M800 214 l-7 -14 7 4 7 -4 z%22/%3E%3Cpath d=%22M976 214 l-7 -14 7 4 7 -4 z%22/%3E%3C/g%3E%3Cg stroke=%22%2333517c%22 stroke-width=%221.4%22 opacity=%22.6%22%3E%3Cpath d=%22M846 232 L872 216 M930 232 L904 216 M820 250 L846 232 M956 250 L930 232%22/%3E%3C/g%3E%3C%21-- rafters --%3E%3Cg stroke=%22%232a4266%22 stroke-width=%221.3%22 opacity=%22.55%22%3E%3Cpath d=%22M726 288 v5 M758 289 v5 M790 290 v5 M822 290 v5 M854 290 v5 M886 290 v5 M918 290 v5 M950 290 v5 M982 290 v5 M1014 289 v5 M1046 288 v5%22/%3E%3C/g%3E%3C%21-- dancheong lace, top-right --%3E%3Cg opacity=%22.15%22%3E%3Cpath d=%22M1200 0 V 118 L 1156 92 V 0 Z%22 fill=%22url(%23dan)%22/%3E%3Cpath d=%22M1116 0 V 76 L 1084 56 V 0 Z%22 fill=%22url(%23dan)%22/%3E%3C/g%3E%3C%21-- stone path --%3E%3Cpath d=%22M0 394 H 1200%22 stroke=%22%2326385a%22 stroke-width=%221%22 stroke-dasharray=%2222 13%22 opacity=%22.4%22/%3E%3C/svg%3E");
+  background-size:cover,cover;
+  background-position:center,center bottom;
+  background-repeat:no-repeat;
+  color:#E7EDF7;
+  border-radius:16px;
+  padding-top:46px;padding-bottom:34px;
+  box-shadow:0 18px 40px -30px rgba(8,12,20,.85);
+}
+.hero h1{color:#FFFFFF;text-shadow:0 1px 20px rgba(6,10,18,.55)}
+.hero p.lead{color:#D7E0EE}
+.hero .kicker{color:#8FB4F5}
+.hero .verified span{color:#AEBBCE}
+.hero .verified span::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#3E5C8A;margin-right:7px;vertical-align:middle}
+.hero .verified span:first-child::before{display:none}
+.hero-wm{display:none}
+
+/* --- first screen: tight hero, summary straight after --- */
+@media (max-width:640px){
+  .hero{padding:14px 14px 13px;border-radius:13px;margin:0 0 8px;
+    background-position:center,72% bottom}
+  .hero .verified{max-height:30px;overflow:hidden}
+  .hero .kicker{font-size:9px;letter-spacing:.09em;margin:0 0 5px}
+  .hero h1{font-size:23px;line-height:1.17;letter-spacing:-.03em}
+  .hero p.lead{font-size:13px;line-height:1.42;margin-top:6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hero .verified{margin-top:7px;gap:2px 9px;font-size:9.5px;letter-spacing:0;line-height:1.3}
+  .hero .verified span::before{width:3px;height:3px;margin-right:5px}
+  .note{font-size:13px}
+}
+@media (max-width:400px){
+  .hero h1{font-size:21px}
+  .kicker{font-size:8.5px}
+}
+
+/* --- nav becomes a scrollable strip on phones --- */
+@media (max-width:640px){
+  .site-nav{gap:15px;overflow-x:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 0,#000 86%,rgba(0,0,0,.25) 100%);mask-image:linear-gradient(90deg,#000 0,#000 86%,rgba(0,0,0,.25) 100%)}
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav a{font-size:12.5px;padding:0}
+}
+
+/* --- compact tool/guide cards so the first row is visible without scrolling --- */
+@media (max-width:640px){
+  .tools{padding-top:12px;padding-bottom:6px}
+  .tools-head{margin-bottom:9px}
+  .tools-head h2{font-size:18.5px}
+  .tools-head p{font-size:12.5px;margin-top:1px;line-height:1.4}
+  .tool-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .tool{min-height:0;padding:10px 10px 9px;border-radius:11px;box-shadow:none}
+  .tool-top{margin-bottom:0}
+  .tool-ico{width:26px;height:26px;border-radius:7px}
+  .tool-ico svg{width:14px;height:14px}
+  .tool-n{font-size:10px;letter-spacing:.02em}
+  .tool h3{font-size:13.6px;margin:5px 0 3px;line-height:1.22;letter-spacing:-.02em}
+  .tool p{font-size:11.4px;line-height:1.34;margin:0 0 5px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .tool .go{font-size:11.4px;font-weight:650}
+  .quick{margin-top:12px;padding-top:10px}
+  .quick-lab{font-size:9.5px;margin-bottom:6px}
+  .quick-row{gap:6px}
+  .quick-row a{min-height:34px;padding:0 10px;font-size:12px;gap:5px}
+  .quick-row svg{width:13px;height:13px}
+  .quick-row .sub{display:none}
+}
+
+/* --- tight body rhythm on phones for the existing tool pages --- */
+@media (max-width:640px){
+  section{padding:17px 0}
+  .sec-head{margin-bottom:9px}
+  .sec-head p{font-size:13.5px;line-height:1.45}
+  h2{font-size:19px;line-height:1.28}
+  h3{font-size:16px}
+  .check li{padding:10px 0}
+  .check h4{font-size:14.2px}
+  .check p{font-size:13px;line-height:1.45}
+  .calc{gap:16px}
+  .q{margin-bottom:15px}
+  .cards-table td{font-size:12.8px;line-height:1.45}
+  .cards-table tr{padding:10px 11px 3px}
+  .faq summary{font-size:14.2px}
+  .faq details p{font-size:13.2px}
+  .rules{grid-template-columns:1fr}
+  .rule{padding:10px 0}
+  .rule h4{font-size:14px}
+  .rule p{font-size:13px}
+  .cta-row{padding:11px 0}
+  .cta-title{font-size:14px}
+  .cta-sub{font-size:12px}
+  .about-strip{gap:16px}
+}
+</style>
 </head>
 <body>
 
@@ -477,6 +582,9 @@ small{font-size:14px;line-height:1.6}
       <a href="transit-card-picker.html">交通カード</a>
       <a href="tax-refund-calculator.html">税金還付</a>
       <a href="essential-apps-korea.html" class="on" aria-current="page">アプリ</a>
+      <a href="incheon-layover-guide.html">乗り継ぎ</a>
+      <a href="esim-payment-guide.html">eSIM・決済</a>
+      <a href="booking-without-korean-phone.html">予約</a>
     </nav>
   </div>
 </header>
@@ -930,6 +1038,9 @@ small{font-size:14px;line-height:1.6}
       <a href="transit-card-picker.html">交通カード</a>
       <a href="tax-refund-calculator.html">税金還付</a>
       <a href="essential-apps-korea.html">アプリ</a>
+      <a href="incheon-layover-guide.html">乗り継ぎ</a>
+      <a href="esim-payment-guide.html">eSIM・決済</a>
+      <a href="booking-without-korean-phone.html">予約</a>
       <a href="about.html">このサイトについて</a>
       <a href="contact.html">お問い合わせ</a>
       <a href="privacy.html">プライバシー</a>

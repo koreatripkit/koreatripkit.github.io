@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Korea Trip Kit - sitemap index for the six language editions (42 URLs).
+<!-- Korea Trip Kit - sitemap index for the six language editions (60 URLs).
      sitemap.xml is kept unchanged for the earlier submission. -->
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://koreatripkit.github.io/sitemap-en.xml</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://koreatripkit.github.io/sitemap-ja.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://koreatripkit.github.io/sitemap-zh-tw.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://koreatripkit.github.io/sitemap-zh-cn.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://koreatripkit.github.io/sitemap-vi.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://koreatripkit.github.io/sitemap-th.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </sitemap>
 </sitemapindex>
