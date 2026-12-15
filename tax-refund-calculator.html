@@ -770,6 +770,22 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
 @media (max-width:640px){.faq .acc-row{padding:0 13px}}
 
 </style>
+<style id="ktk-nav-2026-12-15">
+/* ===== top nav, ten entries (2026-12-15): wrap, never clip ===== */
+.site-nav{gap:18px}
+.site-nav a{white-space:nowrap}
+@media (max-width:900px){.site-nav{gap:15px}}
+@media (max-width:640px){
+  .site-nav{flex-wrap:wrap;gap:6px 6px;overflow:visible;padding:8px 0 9px;
+    border-top:1px solid var(--line);-webkit-mask-image:none;mask-image:none}
+  .site-nav a{font-size:11.8px;min-height:28px;padding:0 9px;border:1px solid var(--line);
+    border-radius:999px;background:#fff;color:#475569;margin:0;letter-spacing:-.01em;line-height:1}
+  .site-nav a.on,.site-nav a[aria-current="page"]{color:var(--ink);border-color:#2563EB;background:#EFF6FF;font-weight:700}
+  .site-nav a:hover{border-color:var(--line-2)}
+  .site-header{position:relative}
+  .foot-nav{display:flex;flex-wrap:wrap;gap:4px 12px}
+}
+</style>
 </head>
 <body>
 
@@ -778,7 +794,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <div class="brand-row">
       <a class="brand" href="./"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
       <div class="header-right">
-        <div class="header-meta">Updated 29 Nov 2026</div>
+        <div class="header-meta">Updated 15 Dec 2026</div>
         <div class="lang-dd" id="lang-dd">
           <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language"><span class="globe" aria-hidden="true">🌐</span><span class="cur">English</span><span class="caret" aria-hidden="true">▾</span></button>
           <ul class="lang-menu" id="lang-menu"><li><a href="tax-refund-calculator.html" class="on" aria-current="page">English</a></li><li><a href="ja/tax-refund-calculator.html">日本語</a></li><li><a href="zh-tw/tax-refund-calculator.html">繁體中文</a></li><li><a href="zh-cn/tax-refund-calculator.html">简体中文</a></li><li><a href="vi/tax-refund-calculator.html">Tiếng Việt</a></li><li><a href="th/tax-refund-calculator.html">ภาษาไทย</a></li></ul>
@@ -787,12 +803,15 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     </div>
     <nav class="site-nav" aria-label="Site">
       <a href="./">Home</a>
-      <a href="transit-card-picker.html">Transit Cards</a>
-      <a href="tax-refund-calculator.html" class="on" aria-current="page">Tax Refund</a>
+      <a href="transit-card-picker.html">Cards</a>
+      <a href="tax-refund-calculator.html" class="on" aria-current="page">Refund</a>
       <a href="essential-apps-korea.html">Apps</a>
       <a href="incheon-layover-guide.html">Layover</a>
-      <a href="esim-payment-guide.html">eSIM &amp; Cards</a>
+      <a href="esim-payment-guide.html">eSIM</a>
       <a href="booking-without-korean-phone.html">Booking</a>
+      <a href="ski-shuttle-guide.html">Ski</a>
+      <a href="yearend-holiday-hours-guide.html">Holidays</a>
+      <a href="winter-packing-padding-guide.html">Winter gear</a>
     </nav>
   </div>
 </header>
@@ -829,7 +848,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <div class="verified">
       <span>Rules: Special Cases Regulations, in force 2 Jan 2026</span>
       <span>Refund table: Global Tax Free, Aug 2026</span>
-      <span>Updated 29 Nov 2026</span>
+      <span>Updated 15 Dec 2026</span>
     </div>
   </div>
 
@@ -1025,7 +1044,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
           <span><span class="cta-title">AREX ticket to Incheon Airport</span><div class="cta-sub">Leave a buffer on departure day: the customs desk sits before check-in, and that queue is the one that costs refunds.</div></span>
         </div>
       </div>
-      <p class="assume" style="margin-top:16px">Also in this series: the <a href="transit-card-picker.html">Korea transit card picker</a> — T-money, Climate Card, WOWPASS and NAMANE in 2026.</p>
+      <p class="assume" style="margin-top:16px">Also in this series: the <a href="transit-card-picker.html">Korea transit card picker</a> — <a href="https://www.tmoney.co.kr" target="_blank" rel="noopener">T-money</a>, Climate Card, <a href="https://www.wowpass.io" target="_blank" rel="noopener">WOWPASS</a> and NAMANE in 2026.</p>
     </div>
   </section>
 
@@ -1034,17 +1053,17 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <details class="acc-sec">
       <summary><h2>How this is calculated</h2></summary>
       <div class="acc-body"><div style="max-width:74ch">
-        <p>Each receipt is priced with Global Tax Free's published refund table (August 2026) — the operator behind a large share of Korean tax-free receipts — with receipts of KRW 6,000,000 or more paid at 90% of the VAT rounded down to KRW 1,000. Other operators pay slightly differently, so treat the figure as an estimate within a few thousand won. Shops may take the operator's approved fee out of the amount, which the table already reflects.</p>
+        <p>Each receipt is priced with <a href="https://www.globaltaxfree.com" target="_blank" rel="noopener">Global Tax Free</a>'s published refund table (August 2026) — the operator behind a large share of Korean tax-free receipts — with receipts of KRW 6,000,000 or more paid at 90% of the VAT rounded down to KRW 1,000. Other operators pay slightly differently, so treat the figure as an estimate within a few thousand won. Shops may take the operator's approved fee out of the amount, which the table already reflects.</p>
         <p>The calculator treats the receipts you describe as purchases made since you entered Korea and counts them against the KRW 5,000,000 trip cap for immediate refunds. The "total shopping this trip" box is read as the worst case: everything else you bought may also have used an immediate refund, which matters once the trip passes KRW 5,000,000. Above that line the calculator moves the excess receipts to the airport route, where there is no cap.</p>
         <p>Duty-free shops are not a refund at all: the price already excludes VAT and customs duty, so the refund is zero and the saving shows up in the sticker. The comparison to a domestic price in the result is VAT only — imported goods also skip customs duty, which varies by item.</p>
         <p>Dollar figures use KRW 1,340 per US$1, the Bank of Korea reference rate on 28 November 2026. Your card issuer's rate will differ, and refunds paid in cash at the airport are in won (T1 also pays dollars and yen).</p>
-        <p class="sources">Sources checked 29 November 2026:
+        <p class="sources">Sources checked 15 December 2026:
           <ul>
             <li>「외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정」, in force 2 January 2026 — Articles 6, 8, 9 and 10-2, and its Enforcement Rule, Article 2</li>
-            <li>Korea Tourism Organization, VisitKorea tax refund guide (updated 20 October 2025)</li>
-            <li>Incheon International Airport Corporation, domestic-tax refund procedure and counter hours, <a href="https://www.airport.kr/ap_en/1425/subview.do" target="_blank" rel="noopener noreferrer">airport.kr</a></li>
+            <li><a href="https://english.visitkorea.or.kr" target="_blank" rel="noopener">Korea Tourism Organization</a>, VisitKorea tax refund guide (updated 20 October 2025)</li>
+            <li><a href="https://www.airport.kr" target="_blank" rel="noopener">Incheon International Airport</a> Corporation, domestic-tax refund procedure and counter hours, <a href="https://www.airport.kr/ap_en/1425/subview.do" target="_blank" rel="noopener noreferrer">airport.kr</a></li>
             <li>Global Tax Free refund rate table (merchant guide and IR book, 2026); CubeRefund published table for comparison</li>
-            <li>Ministry of Patriots and Veterans Affairs / Korea Customs Service release, 3 April 2026 — cruise passengers and refund routes</li>
+            <li><a href="https://www.mpva.go.kr" target="_blank" rel="noopener">Ministry of Patriots</a> and Veterans Affairs / <a href="https://www.customs.go.kr" target="_blank" rel="noopener">Korea Customs Service</a> release, 3 April 2026 — cruise passengers and refund routes</li>
             <li>National Assembly bill 2218234 (10 April 2026) and 2220579 (13 August 2026) on cosmetic-procedure VAT refunds — both in committee</li>
           </ul>
         </p>
@@ -1065,11 +1084,15 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       <a href="incheon-layover-guide.html">Layover</a>
       <a href="esim-payment-guide.html">eSIM &amp; Cards</a>
       <a href="booking-without-korean-phone.html">Booking</a>
+      <a href="ski-shuttle-guide.html">Ski Shuttle</a>
+      <a href="yearend-holiday-hours-guide.html">Holiday Hours</a>
+      <a href="winter-packing-padding-guide.html">Winter Gear</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
     </div>
-    <p style="margin-top:10px">Korea Trip Kit · Updated 29 November 2026</p>
+    <p style="margin-top:10px">Korea Trip Kit · Updated 15 December 2026</p>
   </div>
 </footer>
 
@@ -1091,7 +1114,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       "inLanguage": "en",
       "browserRequirements": "Requires JavaScript",
       "description": "A calculator that estimates the VAT refund on a Korean shopping receipt, the effective refund rate, and whether the purchase can be refunded at the till, claimed at the airport, or is duty-free.",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-15",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
       "featureList": [
         "Refund amount in KRW and USD for a given receipt",

@@ -617,6 +617,22 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
 @media (max-width:640px){.faq .acc-row{padding:0 13px}}
 
 </style>
+<style id="ktk-nav-2026-12-15">
+/* ===== top nav, ten entries (2026-12-15): wrap, never clip ===== */
+.site-nav{gap:18px}
+.site-nav a{white-space:nowrap}
+@media (max-width:900px){.site-nav{gap:15px}}
+@media (max-width:640px){
+  .site-nav{flex-wrap:wrap;gap:6px 6px;overflow:visible;padding:8px 0 9px;
+    border-top:1px solid var(--line);-webkit-mask-image:none;mask-image:none}
+  .site-nav a{font-size:11.8px;min-height:28px;padding:0 9px;border:1px solid var(--line);
+    border-radius:999px;background:#fff;color:#475569;margin:0;letter-spacing:-.01em;line-height:1}
+  .site-nav a.on,.site-nav a[aria-current="page"]{color:var(--ink);border-color:#2563EB;background:#EFF6FF;font-weight:700}
+  .site-nav a:hover{border-color:var(--line-2)}
+  .site-header{position:relative}
+  .foot-nav{display:flex;flex-wrap:wrap;gap:4px 12px}
+}
+</style>
 </head>
 <body>
 
@@ -625,17 +641,24 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <div class="brand-row">
       <a class="brand" href="./"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
       <div class="header-right">
-        <div class="header-meta">2026年11月29日更新</div>
+        <div class="header-meta">2026年12月15日更新</div>
         <div class="lang-dd" id="lang-dd">
           <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="語言"><span class="globe" aria-hidden="true">🌐</span><span class="cur">繁體中文</span><span class="caret" aria-hidden="true">▾</span></button>
           <ul class="lang-menu" id="lang-menu"><li><a href="../">English</a></li><li><a href="../ja/">日本語</a></li><li><a href="./" class="on" aria-current="page">繁體中文</a></li><li><a href="../zh-cn/">简体中文</a></li><li><a href="../vi/">Tiếng Việt</a></li><li><a href="../th/">ภาษาไทย</a></li></ul>
         </div>
       </div>
     </div>
-    <nav class="site-nav" aria-label="網站導覽"><a href="./" class="on" aria-current="page">首頁</a><a href="transit-card-picker.html">交通卡</a><a href="tax-refund-calculator.html">退稅</a><a href="essential-apps-korea.html">App</a>
+    <nav class="site-nav" aria-label="網站導覽">
+      <a href="./" class="on" aria-current="page">首頁</a>
+      <a href="transit-card-picker.html">交通卡</a>
+      <a href="tax-refund-calculator.html">退稅</a>
+      <a href="essential-apps-korea.html">App</a>
       <a href="incheon-layover-guide.html">轉機</a>
-      <a href="esim-payment-guide.html">eSIM 與支付</a>
+      <a href="esim-payment-guide.html">eSIM</a>
       <a href="booking-without-korean-phone.html">預約</a>
+      <a href="ski-shuttle-guide.html">滑雪</a>
+      <a href="yearend-holiday-hours-guide.html">年末</a>
+      <a href="winter-packing-padding-guide.html">保暖</a>
     </nav>
   </div>
 </header>
@@ -719,6 +742,24 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
         <p>CatchTable、NAVER 護照認證與診所預約。</p>
         <span class="go">開啟 →</span>
       </a>
+      <a class="tool" href="ski-shuttle-guide.html">
+        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span><span class="tool-n">07</span></span>
+        <h3>滑雪接駁與一日遊</h3>
+        <p>維瓦爾第、龍平、High1、伊利希安：可預約的接駁車、KTX 與雪上一天的費用。</p>
+        <span class="go">安排滑雪日 →</span>
+      </a>
+      <a class="tool" href="yearend-holiday-hours-guide.html">
+        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span><span class="tool-n">08</span></span>
+        <h3>聖誕與新年營業時間</h3>
+        <p>12/25 與 1/1 哪裡關門、普信閣鐘聲、光之祭與 07:47 的日出。</p>
+        <span class="go">查看營業時間 →</span>
+      </a>
+      <a class="tool" href="winter-packing-padding-guide.html">
+        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span><span class="tool-n">09</span></span>
+        <h3>冬季穿著與羽絨外套</h3>
+        <p>零下 8 度的三層穿法、95/100/105 尺寸，明洞、弘大 ₩8–23 萬的長版羽絨外套。</p>
+        <span class="go">準備冬裝 →</span>
+      </a>
     </div>
     <div class="quick">
       <p class="quick-lab">快速直達</p>
@@ -745,9 +786,9 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
         <details class="acc-row"><summary><span class="acc-n">03</span><span class="acc-t">在家裡先裝好 App</span></summary><div class="acc-body"><p>Naver 地圖、KakaoMap、Papago（含韓文離線包）、k.ride 或 Uber。用 Wi-Fi 裝，趁手機號碼還能收簡訊的時候。</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">04</span><span class="acc-t">留一個能收簡訊的號碼</span></summary><div class="acc-body"><p>純上網的 eSIM 沒有號碼，驗證碼永遠收不到。保留原本的 SIM 卡可收訊，或在機場買可通話的 SIM。</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">05</span><span class="acc-t">決定交通卡</span></summary><div class="acc-body"><p>在首爾待三天以上？比較氣候同行卡與單程付費。<a href="transit-card-picker.html">選擇器</a>五下就算完。</p></div></details>
-        <details class="acc-row"><summary><span class="acc-n">06</span><span class="acc-t">就算不想帶現金，也準備一點現金</span></summary><div class="acc-body"><p>閘門讀不了海外的感應卡，T-money 加值只收韓元現鈔。WOWPASS 或 5 萬韓元現金就能解決。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">06</span><span class="acc-t">就算不想帶現金，也準備一點現金</span></summary><div class="acc-body"><p>閘門讀不了海外的感應卡，<a href="https://www.tmoney.co.kr" target="_blank" rel="noopener">T-money</a> 加值只收韓元現鈔。<a href="https://www.wowpass.io" target="_blank" rel="noopener">WOWPASS</a> 或 5 萬韓元現金就能解決。</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">07</span><span class="acc-t">記住退稅門檻</span></summary><div class="acc-body"><p>每張收據 15,000 韓元起，而且櫃檯要看<b>實體護照</b>，手機裡的照片不行。<a href="tax-refund-calculator.html">算算會退多少</a>。</p></div></details>
-        <details class="acc-row"><summary><span class="acc-n">08</span><span class="acc-t">長途火車提早訂</span></summary><div class="acc-body"><p>KTX 自 2026 年 10 月 1 日起改為出發前兩個月 07:00 開賣。Korail 英文網站不用註冊，只要電子郵件與密碼。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-n">08</span><span class="acc-t">長途火車提早訂</span></summary><div class="acc-body"><p>KTX 自 2026 年 10 月 1 日起改為出發前兩個月 07:00 開賣。<a href="https://www.letskorail.com" target="_blank" rel="noopener">Korail</a> 英文網站不用註冊，只要電子郵件與密碼。</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">09</span><span class="acc-t">存好求助電話</span></summary><div class="acc-body"><p>1330 是韓國旅遊熱線，24 小時提供英語服務。報警 112，火警與救護車 119。</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">10</span><span class="acc-t">把地址存成韓文</span></summary><div class="acc-body"><p>計程車司機、外送 App、飯店櫃檯都要韓文地址。需要之前先存成備忘錄與截圖。</p></div></details>
       </div>
@@ -785,12 +826,22 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   <div class="wrap">
     <p>Korea Trip Kit 是一份獨立指南，說明造訪韓國時真正實用的細節——交通卡、退稅、App，以及旅客最容易踩到的規則。票價、手續費與 App 的行為隨時可能變動，出發當天請再確認營運單位公告。部分外部連結為聯盟連結，您透過連結購買時本站可能獲得佣金，您支付的價格不會因此改變。</p>
     <div class="foot-nav">
-      <a href="./" class="on" aria-current="page">首頁</a><a href="transit-card-picker.html">交通卡</a><a href="tax-refund-calculator.html">退稅</a><a href="essential-apps-korea.html">App</a>
+      <a href="./">首頁</a>
+      <a href="transit-card-picker.html">交通卡</a>
+      <a href="tax-refund-calculator.html">退稅</a>
+      <a href="essential-apps-korea.html">App</a>
       <a href="incheon-layover-guide.html">轉機</a>
       <a href="esim-payment-guide.html">eSIM 與支付</a>
-      <a href="booking-without-korean-phone.html">預約</a><a href="about.html">關於</a><a href="contact.html">聯絡</a><a href="privacy.html">隱私</a>
+      <a href="booking-without-korean-phone.html">預約</a>
+      <a href="ski-shuttle-guide.html">滑雪接駁</a>
+      <a href="yearend-holiday-hours-guide.html">年末營業</a>
+      <a href="winter-packing-padding-guide.html">保暖衣物</a>
+      <a href="about.html">關於</a>
+      <a href="contact.html">聯絡</a>
+      <a href="privacy.html">隱私</a>
+      <a href="terms.html">使用條款</a>
     </div>
-    <p style="margin-top:10px">Korea Trip Kit · 2026年11月29日更新</p>
+    <p style="margin-top:10px">Korea Trip Kit · 2026年12月15日更新</p>
   </div>
 </footer>
 

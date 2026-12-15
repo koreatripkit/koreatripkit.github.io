@@ -720,6 +720,22 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
 @media (max-width:640px){.faq .acc-row{padding:0 13px}}
 
 </style>
+<style id="ktk-nav-2026-12-15">
+/* ===== top nav, ten entries (2026-12-15): wrap, never clip ===== */
+.site-nav{gap:18px}
+.site-nav a{white-space:nowrap}
+@media (max-width:900px){.site-nav{gap:15px}}
+@media (max-width:640px){
+  .site-nav{flex-wrap:wrap;gap:6px 6px;overflow:visible;padding:8px 0 9px;
+    border-top:1px solid var(--line);-webkit-mask-image:none;mask-image:none}
+  .site-nav a{font-size:11.8px;min-height:28px;padding:0 9px;border:1px solid var(--line);
+    border-radius:999px;background:#fff;color:#475569;margin:0;letter-spacing:-.01em;line-height:1}
+  .site-nav a.on,.site-nav a[aria-current="page"]{color:var(--ink);border-color:#2563EB;background:#EFF6FF;font-weight:700}
+  .site-nav a:hover{border-color:var(--line-2)}
+  .site-header{position:relative}
+  .foot-nav{display:flex;flex-wrap:wrap;gap:4px 12px}
+}
+</style>
 </head>
 <body>
 
@@ -728,7 +744,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <div class="brand-row">
       <a class="brand" href="./"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
       <div class="header-right">
-        <div class="header-meta">Updated 29 Nov 2026</div>
+        <div class="header-meta">Updated 15 Dec 2026</div>
         <div class="lang-dd" id="lang-dd">
           <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language"><span class="globe" aria-hidden="true">🌐</span><span class="cur">English</span><span class="caret" aria-hidden="true">▾</span></button>
           <ul class="lang-menu" id="lang-menu"><li><a href="essential-apps-korea.html" class="on" aria-current="page">English</a></li><li><a href="ja/essential-apps-korea.html">日本語</a></li><li><a href="zh-tw/essential-apps-korea.html">繁體中文</a></li><li><a href="zh-cn/essential-apps-korea.html">简体中文</a></li><li><a href="vi/essential-apps-korea.html">Tiếng Việt</a></li><li><a href="th/essential-apps-korea.html">ภาษาไทย</a></li></ul>
@@ -737,12 +753,15 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     </div>
     <nav class="site-nav" aria-label="Site">
       <a href="./">Home</a>
-      <a href="transit-card-picker.html">Transit Cards</a>
-      <a href="tax-refund-calculator.html">Tax Refund</a>
+      <a href="transit-card-picker.html">Cards</a>
+      <a href="tax-refund-calculator.html">Refund</a>
       <a href="essential-apps-korea.html" class="on" aria-current="page">Apps</a>
       <a href="incheon-layover-guide.html">Layover</a>
-      <a href="esim-payment-guide.html">eSIM &amp; Cards</a>
+      <a href="esim-payment-guide.html">eSIM</a>
       <a href="booking-without-korean-phone.html">Booking</a>
+      <a href="ski-shuttle-guide.html">Ski</a>
+      <a href="yearend-holiday-hours-guide.html">Holidays</a>
+      <a href="winter-packing-padding-guide.html">Winter gear</a>
     </nav>
   </div>
 </header>
@@ -777,7 +796,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <h1>Half of Korea's apps won't let you in. Here are the ones that will.</h1>
     <p class="lead">Three walls decide which apps open: a Korean number, an ARC, a Korean card.</p>
     <div class="verified">
-      <span>Checked against operator pages, 29 November 2026</span>
+      <span>Checked against operator pages, 15 December 2026</span>
       <span>16 apps · 3 walls</span>
     </div>
   </div>
@@ -1000,7 +1019,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
             <div><dt>Payment</dt><dd>Cash in 16 currencies at a kiosk, or a foreign card in the app</dd></div>
           </dl>
           <p class="app-note">Under the card terms in force from 25 November 2026, a kiosk card holds ₩500,000 until you pass a passport scan and live face match in the app, which raises it to ₩1,000,000. App top-ups are capped at ₩200,000 per transaction and ₩1,000,000 a month. The card fee is quoted as ₩6,000 in WOWPASS's FAQ and as ₩5,000 at a kiosk in its service guide, so read the screen before you pay.</p>
-          <p class="app-pit"><b>Watch out.</b> The shop balance never pays for the subway — load the T-money wallet separately. Kiosks inside Incheon Airport take won cash only, and withdrawing leftover money costs ₩1,000 a time.</p>
+          <p class="app-pit"><b>Watch out.</b> The shop balance never pays for the subway — load the T-money wallet separately. Kiosks inside <a href="https://www.airport.kr" target="_blank" rel="noopener">Incheon Airport</a> take won cash only, and withdrawing leftover money costs ₩1,000 a time.</p>
           <p class="app-link"><a href="https://www.wowpass.com" target="_blank" rel="noopener">wowpass.com</a></p>
         </article>
 
@@ -1146,19 +1165,19 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <details class="acc-sec">
       <summary><h2>How this was checked</h2></summary>
       <div class="acc-body"><div style="max-width:74ch">
-        <p>Each entry was checked against the operator's own pages, its app-store listing, or a dated news report — not against another travel blog. Where two official pages disagree, this page says so instead of choosing silently; the WOWPASS card fee is one example.</p>
+        <p>Each entry was checked against the operator's own pages, its app-store listing, or a dated news report — not against another travel blog. Where two official pages disagree, this page says so instead of choosing silently; the <a href="https://www.wowpass.io" target="_blank" rel="noopener">WOWPASS</a> card fee is one example.</p>
         <p>App screens change without notice, and a sign-up flow can differ by country, by phone and by the week. Where a step could not be confirmed, the entry says "unconfirmed" rather than guessing. If a screen asks you for something this page does not mention, follow the screen and <a href="contact.html">tell us</a>.</p>
-        <p class="sources">Sources checked 25–29 November 2026:
+        <p class="sources">Sources checked 8–15 December 2026:
           <ul>
-            <li>Ministry of Land, Infrastructure and Transport: map-data export approval (27 Feb 2026) and compliance confirmation (13 Nov 2026); Korea Herald and Korea JoongAng Daily reports on Google Maps in Korea</li>
-            <li>NAVER Map language help; Kakao Map service pages; NAVER Papago offline-translation help</li>
-            <li>Tmoney: Mobile T-money foreigner guide (18 Mar 2026 update); Tmoney login centre verification methods; Korea Herald report on Korean-issued card policy (1 Jul 2026)</li>
-            <li>Kakao Mobility: k.ride terms and app listing; Kakao T help centre card list; VisitKorea ride-hailing guide; Uber Korea taxi pages</li>
-            <li>WOWPASS service guide and FAQ; WOWPASS card terms effective 25 Nov 2026; Financial Services Commission designation (15 Jul 2026)</li>
-            <li>Korail English ticketing guide; Korail notice of 18 Sep 2026 (booking window); KORAIL+ app rename (3 Aug 2026)</li>
-            <li>Woowa Brothers announcements on Baemin (4 Feb, 31 May, 5 Aug 2026); Baemin visitor page; Shuttle app listing and FAQ; Coupang newsroom FAQ</li>
-            <li>CatchTable Global terms effective 12 Nov 2026; Korea Tourism Organization guide to CatchTable Global</li>
-            <li>Ministry of Justice K-ETA exemption extension (23 Nov 2026); e-Arrival Card guide at <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a></li>
+            <li><a href="https://www.molit.go.kr" target="_blank" rel="noopener">Ministry of Land</a>, Infrastructure and Transport: map-data export approval (27 Feb 2026) and compliance confirmation (13 Nov 2026); Korea Herald and Korea JoongAng Daily reports on Google Maps in Korea</li>
+            <li><a href="https://map.naver.com" target="_blank" rel="noopener">NAVER Map</a> language help; <a href="https://map.kakao.com" target="_blank" rel="noopener">Kakao Map</a> service pages; NAVER <a href="https://papago.naver.com" target="_blank" rel="noopener">Papago</a> offline-translation help</li>
+            <li><a href="https://www.tmoney.co.kr" target="_blank" rel="noopener">Tmoney</a>: Mobile T-money foreigner guide (18 Mar 2026 update); Tmoney login centre verification methods; Korea Herald report on Korean-issued card policy (1 Jul 2026)</li>
+            <li><a href="https://www.kakaomobility.com" target="_blank" rel="noopener">Kakao Mobility</a>: k.ride terms and app listing; Kakao T help centre card list; <a href="https://english.visitkorea.or.kr" target="_blank" rel="noopener">VisitKorea</a> ride-hailing guide; Uber Korea taxi pages</li>
+            <li>WOWPASS service guide and FAQ; WOWPASS card terms effective 25 Nov 2026; <a href="https://www.fsc.go.kr" target="_blank" rel="noopener">Financial Services Commission</a> designation (15 Jul 2026)</li>
+            <li><a href="https://www.letskorail.com" target="_blank" rel="noopener">Korail</a> English ticketing guide; Korail notice of 18 Sep 2026 (booking window); KORAIL+ app rename (3 Aug 2026)</li>
+            <li><a href="https://www.baemin.com" target="_blank" rel="noopener">Woowa Brothers</a> announcements on Baemin (4 Feb, 31 May, 5 Aug 2026); Baemin visitor page; Shuttle app listing and FAQ; Coupang newsroom FAQ</li>
+            <li><a href="https://www.catchtable.co.kr" target="_blank" rel="noopener">CatchTable</a> Global terms effective 12 Nov 2026; Korea Tourism Organization guide to CatchTable Global</li>
+            <li>Ministry of Justice <a href="https://www.k-eta.go.kr" target="_blank" rel="noopener">K-ETA</a> exemption extension (23 Nov 2026); <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener">e-Arrival</a> Card guide at <a href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer">e-arrivalcard.go.kr</a></li>
           </ul>
         </p>
       </div></div>
@@ -1178,11 +1197,15 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       <a href="incheon-layover-guide.html">Layover</a>
       <a href="esim-payment-guide.html">eSIM &amp; Cards</a>
       <a href="booking-without-korean-phone.html">Booking</a>
+      <a href="ski-shuttle-guide.html">Ski Shuttle</a>
+      <a href="yearend-holiday-hours-guide.html">Holiday Hours</a>
+      <a href="winter-packing-padding-guide.html">Winter Gear</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
     </div>
-    <p style="margin-top:10px">Korea Trip Kit · Updated 29 November 2026</p>
+    <p style="margin-top:10px">Korea Trip Kit · Updated 15 December 2026</p>
   </div>
 </footer>
 
@@ -1204,7 +1227,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       "inLanguage": "en",
       "browserRequirements": "Works without JavaScript; the filter needs it",
       "description": "A filterable list of the apps a visitor to Korea actually needs in 2026, sorted by trip stage and by the three verification walls: a Korean phone number, an alien registration card, and a card issued outside Korea.",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-15",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
       "featureList": [
         "Filter 16 apps by trip stage: before departure, at the airport, in Korea",
