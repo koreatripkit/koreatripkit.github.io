@@ -529,6 +529,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   .foot-nav{display:flex;flex-wrap:wrap;gap:4px 12px}
 }
 </style>
+<link rel="stylesheet" href="../assets/ktk-search.css">
 </head>
 <body>
 
@@ -538,6 +539,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       <a class="brand" href="./"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
       <div class="header-right">
         <div class="header-meta">2026年12月16日更新</div>
+        <button type="button" class="ktk-search-btn" id="ktk-search-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="ktk-search-modal" aria-label="搜索" title="搜索 (/)"><svg class="ktk-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span class="ktk-search-label">搜索</span><kbd class="ktk-search-kbd" aria-hidden="true">/</kbd></button>
         <div class="lang-dd" id="lang-dd">
           <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="语言"><span class="globe" aria-hidden="true">🌐</span><span class="cur">简体中文</span><span class="caret" aria-hidden="true">▾</span></button>
           <ul class="lang-menu" id="lang-menu"><li><a href="../contact.html">English</a></li><li><a href="../ja/contact.html">日本語</a></li><li><a href="../zh-tw/contact.html">繁體中文</a></li><li><a href="contact.html" class="on" aria-current="page">简体中文</a></li><li><a href="../vi/contact.html">Tiếng Việt</a></li><li><a href="../th/contact.html">ภาษาไทย</a></li></ul>
@@ -742,5 +744,6 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   if (location.hash) window.addEventListener('load', openHash);
 })();
 </script>
+<script src="../assets/ktk-search.js" defer></script>
 </body>
 </html>
