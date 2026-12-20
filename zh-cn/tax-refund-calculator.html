@@ -1044,7 +1044,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       </div>
       <div class="faq acc-list">
         <details class="acc-row"><summary><span class="acc-t">退税真的会退我付的 10% 吗？</span></summary><div class="acc-body"><p>不会。韩国价格已含增值税，所以 100,000 韩元收据里的税是 9,091 韩元（价格 ÷ 11），不是 10,000 韩元。退税运营商再从中保留约 15–34% 的核准手续费。按 Global Tax Free 的退税表，多数收据退回价格的 6–8%：100,000 韩元退 7,000、500,000 韩元退 35,000、1,000,000 韩元退 75,000。只有 6,000,000 韩元以上的收据才会到增值税的 90%。</p></div></details>
-        <details class="acc-row"><summary><span class="acc-t">可以用护照照片代替正本吗？</span></summary><div class="acc-body"><p>现场退税不行。店家以不含税价出售时必须确认护照，Olive Young 的英文公告要求实体护照——照片、复印件或电子身份证都不行。你也可以付全额、拿退税单据，但还是要带著正本：机场自助机会读取正本，海关也可能连同商品一起查验。</p></div></details>
+        <details class="acc-row"><summary><span class="acc-t">可以用护照照片代替正本吗？</span></summary><div class="acc-body"><p>现场退税不行。店家以不含税价出售时必须确认护照，Olive Young 的英文公告要求实体护照——照片、复印件或电子身份证都不行。你也可以付全额、拿退税单据，但还是要带着正本：机场自助机会读取正本，海关也可能连同商品一起查验。</p></div></details>
         <details class="acc-row"><summary><span class="acc-t">如果一张收据超过 1,000,000 韩元会怎样？</span></summary><div class="acc-body"><p>失去的是现场退税，不是退税本身。柜台那条路只涵盖单笔未满 1,000,000 韩元的交易。付全额、拿单据，到机场申请，那里没有上限。甚至可能更划算：按退税表，999,999 韩元退 68,000，而 1,000,000 韩元退 75,000。</p></div></details>
         <details class="acc-row"><summary><span class="acc-t">已经在柜台退了，还要过海关吗？</span></summary><div class="acc-body"><p>出口仍须确认。店家会以电子方式申报你的消费，所以多数游客可以直接通关，但海关可以指定查验，要求看护照与未使用的商品。请保持包装完整，情况允许就放在手提行李。若出口一直没有确认，退税款可以从你的信用卡扣回。</p></div></details>
         <details class="acc-row"><summary><span class="acc-t">免税店比申请退税便宜吗？</span></summary><div class="acc-body"><p>要比最终价格，而不是看标签。免税店价格不含增值税与关税，所以之后不会退任何东西，也没有 15,000 韩元门槛——但市区店与网络订单必须在出境审查后到机场取货。遇到折扣时，国内店家加上 6–8% 退税仍可能更便宜，而且商品当场就在你包里，也还能退换。</p></div></details>
@@ -1067,7 +1067,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       </div>
       <div class="cta-strip">
         <div class="cta-row">
-          <span><span class="cta-title">Olive Young——可现场退税的门市</span><div class="cta-sub">15,000 韩元起，带著护照在柜台直接扣税。不是每间分店都有。</div></span>
+          <span><span class="cta-title">Olive Young——可现场退税的门市</span><div class="cta-sub">15,000 韩元起，带着护照在柜台直接扣税。不是每间分店都有。</div></span>
         </div>
         <div class="cta-row">
           <span><span class="cta-title">在机场也能上网的 eSIM</span><div class="cta-sub">退税柜台在管制区内、队伍会动；手机能上网，才拿得到自助机 App 与你的单据。</div></span>
@@ -1300,7 +1300,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     return {
       title: krw(m.totalRefund) + " 在机场退回",
       why: (m.s.passport === "photo"
-        ? "没有护照正本，店家无法以不含税价出售，所以你会付全额、到仁川申请——但那里的自助机也要读正本。这笔消费只有在护照跟著你走的时候才退得到。"
+        ? "没有护照正本，店家无法以不含税价出售，所以你会付全额、到仁川申请——但那里的自助机也要读正本。这笔消费只有在护照跟着你走的时候才退得到。"
         : "这笔消费不在现场退税的范围内，所以付全额、拿单据，过了出境审查再申请。"),
       big: m.totalRefund, label: "在机场",
       routeName: "机场退税——仁川，出境审查后",
@@ -1333,7 +1333,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       steps.push("付含税全额，并在柜台索取退税单据与收据——一旦没拿就走，那笔退税就没了。");
       steps.push("商品保持未使用、原包装。必须在购买日起三个月内离开韩国。");
       steps.push("在仁川先值机，并告知航空公司退税商品在托运行李里。他们会挂牌后把行李还给你——不要让行李在海关看到之前就消失。");
-      steps.push("带著护照、单据与未使用商品，到三楼出发大厅的海关自助机（1号航站楼在 E 值机柜台附近，2号航站楼在 F、G 柜台附近）。被标记就到旁边的海关柜台，之后行李走大型行李传送带。");
+      steps.push("带着护照、单据与未使用商品，到三楼出发大厅的海关自助机（1号航站楼在 E 值机柜台附近，2号航站楼在 F、G 柜台附近）。被标记就到旁边的海关柜台，之后行李走大型行李传送带。");
       steps.push("过出境审查后到退税柜台领钱：1号航站楼在 28 号登机口附近（07:00–22:00），2号航站楼在 250 号门对面、253 号旁（07:00–21:30）。那里的自助机 24 小时开放，可退韩元、美元或日元。");
     }
 
@@ -1615,7 +1615,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
           "name": "可以用护照照片代替正本吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "现场退税不行。店家以不含税价出售时必须确认护照，Olive Young 的英文公告要求实体护照——照片、复印件或电子身份证都不行。你也可以付全额、拿退税单据，但还是要带著正本：机场自助机会读取正本，海关也可能连同商品一起查验。"
+            "text": "现场退税不行。店家以不含税价出售时必须确认护照，Olive Young 的英文公告要求实体护照——照片、复印件或电子身份证都不行。你也可以付全额、拿退税单据，但还是要带着正本：机场自助机会读取正本，海关也可能连同商品一起查验。"
           }
         },
         {

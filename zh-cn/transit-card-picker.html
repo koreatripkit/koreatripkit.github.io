@@ -1306,7 +1306,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       return "票券大约要一天搭两趟才划算。以每天 " + krw(m.context.payPerDay) + " 计算，你的车费共 " +
              krw(m.context.payPerDay * m.context.days) + "，比任何票券组合都便宜。";
     }
-    if (id === "wowpass") return "购物与交通一张卡，不用现金，充值也不收溢价。比带著两张卡便宜。";
+    if (id === "wowpass") return "购物与交通一张卡，不用现金，充值也不收溢价。比带着两张卡便宜。";
     if (id === "namane") return "充值接受 Visa，不必特地找取款机。店家也收同一张卡。";
     return "不用买卡、不用带现金。每次充值比韩元价格贵约 4.5%。";
   }
@@ -1331,11 +1331,11 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
         "在柜台用韩元现金充值——大约 " + krw(m.context.payPerDay * Math.min(m.context.days,3)) + " 就够三天搭乘。",
         "搭地铁与公交时，上下车都要刷卡。",
         "余额不足时，在任何便利店柜台充值，几秒就好。",
-        "离开前在店家把余额退成现金（手续费 500 韩元），或留著下次再用。"
+        "离开前在店家把余额退成现金（手续费 500 韩元），或留着下次再用。"
       ];
     } else if (id === "wowpass"){
       steps = [
-        "带著护照到 WOWPASS 机台办卡（5,000–6,000 韩元；在 App 预订更便宜）。机台设在首尔站、弘大、明洞等 300 多处。",
+        "带着护照到 WOWPASS 机台办卡（5,000–6,000 韩元；在 App 预订更便宜）。机台设在首尔站、弘大、明洞等 300 多处。",
         "在机台用 16 种货币的现金充值购物钱包，或在 App 用海外卡充值。",
         "T-money 钱包要另外充值：在便利店用韩元现金，或在 App 用 NFC 从 WOWPASS 余额转入。",
         "在 App 注册卡片，遗失时可以暂停使用，也能看到两个钱包的余额。",
@@ -1371,7 +1371,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       add(true, "不含新盆唐线与 GTX",
           "往江南、亭子的红线与 GTX 都不能用。在首尔上车、在首尔以外（例如仁德院）出站，闸机会收全额。");
       add(true, "2026 年 10 月 1 日起首尔限定",
-          "金浦、高阳、果川、九里、城南、河南与南杨州都退出了——金浦黄金线也跟著排除。");
+          "金浦、高阳、果川、九里、城南、河南与南杨州都退出了——金浦黄金线也跟着排除。");
       add(true, "充值那一刻开始计时",
           "票券不能预先充值，效期到最后一天的末班车为止。开始搭车的那个早上再充值。");
       add(s.pay === "cashless", "还是可能需要一点现金",
