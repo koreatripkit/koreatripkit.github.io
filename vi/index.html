@@ -639,6 +639,69 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       document.head.appendChild(script);
   })();
 </script>
+<style id="ktk-stage-2026-12-23">
+/* ===== Home 2026-12-23: trip-stage tool groups, hero search bar, taxi address card ===== */
+.hero-search{display:flex;align-items:center;gap:10px;width:100%;max-width:460px;min-height:48px;margin:16px 0 0;padding:0 8px 0 14px;
+  border:1px solid #C9D6E8;border-radius:12px;background:#fff;color:#4B5D78;font:inherit;font-size:15px;font-weight:600;letter-spacing:-.01em;
+  text-align:left;cursor:pointer;box-shadow:0 2px 8px rgba(16,32,56,.06);-webkit-tap-highlight-color:transparent}
+.hero-search:hover{border-color:#2563EB;background:#F8FBFF;color:#17253C}
+.hero-search:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.hero-search .hs-ico{width:18px;height:18px;flex:none;color:#2563EB;display:block}
+.hero-search .hs-text{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hero-search .hs-kbd{flex:none;font:inherit;font-size:11px;font-weight:700;color:#2563EB;background:#EFF6FF;border:1px solid #DBEAFE;border-radius:6px;padding:2px 7px;line-height:1.4}
+.tools-head{display:block}
+.tools-head p{margin-top:4px;max-width:72ch}
+
+.stage{margin:0 0 22px}
+.stage-head{display:flex;align-items:flex-start;gap:12px;margin:0 0 12px}
+.stage-num{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;
+  background:#EFF6FF;border:1px solid #DBEAFE;color:#1D4ED8;font-size:14px;font-weight:800;letter-spacing:0;line-height:1;margin-top:1px}
+.stage-copy{min-width:0}
+.stage-title{margin:0;font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.025em;color:#0B1220}
+.stage-sub{margin:3px 0 0;font-size:14.5px;line-height:1.45;color:#475569;max-width:66ch}
+.stage-note{margin:10px 0 0;font-size:14px;line-height:1.45}
+.stage-note a{display:inline-block;padding:4px 0;font-weight:650;border-bottom:1px solid rgba(37,99,235,.25)}
+
+.addr-card{margin:18px 0 0;padding:18px 20px;border:1px solid #D9E3F0;border-radius:12px;background:#F8FAFC}
+.addr-head h3{margin:0 0 4px;font-size:18px;line-height:1.3;font-weight:800;letter-spacing:-.02em;color:#0B1220}
+.addr-head p{margin:0 0 12px;font-size:14px;line-height:1.5;color:#475569;max-width:68ch}
+.addr-lab{display:block;margin:0 0 5px;font-size:12.5px;font-weight:700;color:#475569}
+.addr-input{display:block;width:100%;min-height:64px;resize:vertical;border:1px solid #CBD5E1;border-radius:9px;padding:10px 12px;
+  font:inherit;font-size:16px;line-height:1.45;color:#0B1220;background:#fff;letter-spacing:0}
+.addr-input:focus{outline:2px solid #2563EB;outline-offset:1px;border-color:#2563EB}
+.addr-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0 0}
+.addr-btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border:0;border-radius:9px;background:#2563EB;color:#fff;
+  font:inherit;font-size:14.5px;font-weight:700;letter-spacing:-.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.addr-btn:hover{background:#1D4ED8}
+.addr-btn:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.addr-status{font-size:13px;font-weight:650;color:#1D4ED8;min-height:1.2em}
+.addr-big{margin:12px 0 0;padding:14px 16px;border:2px solid #2563EB;border-radius:10px;background:#fff}
+.addr-big[hidden]{display:none}
+.addr-big-lab{display:block;margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#1D4ED8}
+.addr-big-text{margin:0;font-size:clamp(22px,5vw,30px);font-weight:800;line-height:1.3;letter-spacing:-.01em;color:#0B1220;
+  overflow-wrap:anywhere;word-break:keep-all}
+
+@media (max-width:640px){
+  .hero-search{min-height:42px;margin-top:10px;padding:0 6px 0 11px;font-size:13.5px;gap:8px;border-radius:10px}
+  .hero-search .hs-ico{width:16px;height:16px}
+  .hero-search .hs-kbd{font-size:10px;padding:1px 5px}
+  .stage{margin-bottom:18px}
+  .stage-head{gap:9px;margin-bottom:9px}
+  .stage-num{width:26px;height:26px;border-radius:8px;font-size:12.5px}
+  .stage-title{font-size:17px}
+  .stage-sub{font-size:12.8px;line-height:1.42;margin-top:2px}
+  .stage-note{font-size:13px;margin-top:8px}
+  .addr-card{margin-top:14px;padding:14px 13px;border-radius:11px}
+  .addr-head h3{font-size:16.5px}
+  .addr-head p{font-size:12.8px;line-height:1.45;margin-bottom:10px}
+  .addr-lab{font-size:12px}
+  .addr-input{font-size:16px;min-height:58px;padding:9px 10px}
+  .addr-btn{min-height:40px;padding:0 14px;font-size:13.8px}
+  .addr-status{font-size:12.2px}
+  .addr-big{padding:11px 12px}
+  .addr-big-text{font-size:26px;line-height:1.35}
+}
+</style>
 </head>
 <body>
 
@@ -647,7 +710,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <div class="brand-row">
       <a class="brand" href="./"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
             <div class="header-right">
-        <div class="header-meta">Cập nhật 21 thg 12, 2026</div>
+        <div class="header-meta">Cập nhật 23 thg 12, 2026</div>
         <button type="button" class="ktk-search-btn" id="ktk-search-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="ktk-search-modal" aria-label="Tìm kiếm" title="Tìm kiếm (/)"><svg class="ktk-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span class="ktk-search-label">Tìm kiếm</span><kbd class="ktk-search-kbd" aria-hidden="true">/</kbd></button>
         <div class="lang-dd" id="lang-dd">
           <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Ngôn ngữ"><span class="globe" aria-hidden="true">🌐</span><span class="cur">Tiếng Việt</span><span class="caret" aria-hidden="true">▾</span></button>
@@ -703,6 +766,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <h1>Hàn Quốc, không cần đoán mò.</h1>
     <p class="lead">Thẻ, hoàn thuế, ứng dụng — rõ trước khi hạ cánh.</p>
     <div class="hero-chips"><a href="transit-card-picker.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.75"/><path d="M2.75 9.75h18.5"/><rect x="6" y="12.25" width="3.4" height="2.9" rx="0.8"/><path d="M16.4 13.7h1.7"/></svg>Thẻ giao thông</a><a href="tax-refund-calculator.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.25h12v17.5l-3-1.7-3 1.7-3-1.7-3 1.7z"/><path d="M9.3 11.2l1.7 1.8 3.6-3.8"/></svg>Hoàn thuế</a><a href="essential-apps-korea.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.75" y="2.75" width="10.5" height="18.5" rx="2.75"/><path d="M10.6 18.45h2.8"/><path d="M9 7.4h2.6M12.7 7.4h2.3M9 10.9h2.6M12.7 10.9h2.3"/></svg>Ứng dụng thiết yếu</a></div>
+    <button type="button" class="hero-search" id="hero-search" aria-haspopup="dialog" aria-controls="ktk-search-modal" aria-label="Mở tìm kiếm"><svg class="hs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span class="hs-text">Tìm cẩm nang &amp; công cụ…</span><span class="hs-kbd" aria-hidden="true">/</span></button>
     <div class="verified">
       <span>Giá và quy định đã kiểm tra 21 tháng 12 năm 2026</span>
       <span>Seoul và toàn quốc</span>
@@ -712,135 +776,189 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
 
   <div class="wrap tools" id="tools">
     <div class="tools-head">
-      <h2>Chọn một công cụ</h2>
-      <p>Mỗi công cụ mở trong một lần chạm, chạy trên điện thoại và không cần tài khoản.</p>
+      <h2>Chọn công cụ theo chặng đường</h2>
+      <p>Năm chặng, từ trước khi bay đến chuyến đi đặc biệt. Mỗi công cụ mở trong một lần chạm, chạy trên điện thoại và không cần tài khoản.</p>
     </div>
-    <div class="tool-grid">
-      <a class="tool" href="transit-card-picker.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.75"/><path d="M2.75 9.75h18.5"/><rect x="6" y="12.25" width="3.4" height="2.9" rx="0.8"/><path d="M16.4 13.7h1.7"/></svg></span><span class="tool-n">01</span></span>
-        <h3>Công cụ chọn thẻ giao thông</h3>
-        <p>T-money, thẻ Climate Card, WOWPASS hay NAMANE — năm lần chạm là ra cách kết hợp rẻ nhất cho số ngày, số lượt đi và chuyến ra sân bay của bạn.</p>
-        <span class="go">Mở công cụ →</span>
-      </a>
-      <a class="tool" href="tax-refund-calculator.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3.25h12v17.5l-3-1.7-3 1.7-3-1.7-3 1.7z"/><path d="M9.3 11.2l1.7 1.8 3.6-3.8"/></svg></span><span class="tool-n">02</span></span>
-        <h3>Máy tính hoàn thuế</h3>
-        <p>Bạn thật sự được trả lại bao nhiêu khi mua hàng, bằng won và đô la — và nên lấy ngay tại quầy hay đòi ở sân bay.</p>
-        <span class="go">Mở máy tính →</span>
-      </a>
-      <a class="tool" href="essential-apps-korea.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.75" y="2.75" width="10.5" height="18.5" rx="2.75"/><path d="M10.6 18.45h2.8"/><path d="M9 7.4h2.6M12.7 7.4h2.3M9 10.9h2.6M12.7 10.9h2.3"/></svg></span><span class="tool-n">03</span></span>
-        <h3>Bảng ứng dụng thiết yếu</h3>
-        <p>16 ứng dụng quan trọng, lọc theo rào cản bạn đang gặp: không có số Hàn Quốc, không có ARC, hay chỉ có thẻ quốc tế.</p>
-        <span class="go">Mở bảng ứng dụng →</span>
-      </a>
-      <a class="tool" href="incheon-layover-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 3.2L3.4 10l6.1 2.5M21 3.2l-6.4 17.2-3-7.6"/><path d="M9.5 12.5l4.3 4.3"/></svg></span><span class="tool-n">04</span></span>
-        <h3>Quá cảnh &amp; đến khuya</h3>
-        <p>Chuyến tàu cuối, xe buýt đêm và chỗ ngủ nếu hạ cánh sau 23:00.</p>
-        <span class="go">Mở →</span>
-      </a>
-      <a class="tool" href="esim-payment-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.4" y="2.8" width="11.2" height="18.4" rx="2.6"/><path d="M9.6 8.2h4.8M9.6 12h4.8"/><path d="M11 17.6h2"/></svg></span><span class="tool-n">05</span></span>
-        <h3>eSIM &amp; thẻ nước ngoài</h3>
-        <p>eSIM nào giữ số 010, và cách xử lý khi thẻ bị từ chối.</p>
-        <span class="go">Mở →</span>
-      </a>
-      <a class="tool" href="booking-without-korean-phone.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3.4" y="5.2" width="17.2" height="15.2" rx="2.6"/><path d="M3.4 9.8h17.2M8.2 3v4.2M15.8 3v4.2"/></svg></span><span class="tool-n">06</span></span>
-        <h3>Đặt chỗ không cần số</h3>
-        <p>CatchTable, xác thực hộ chiếu NAVER và đặt lịch phòng khám.</p>
-        <span class="go">Mở →</span>
-      </a>
-      <a class="tool" href="ski-shuttle-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span><span class="tool-n">07</span></span>
-        <h3>Xe đưa đón trượt tuyết</h3>
-        <p>Vivaldi, Yongpyong, High1 và Elysian từ Seoul: xe đặt được, KTX và chi phí một ngày trên tuyết.</p>
-        <span class="go">Lên kế hoạch →</span>
-      </a>
-      <a class="tool" href="yearend-holiday-hours-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span><span class="tool-n">08</span></span>
-        <h3>Giờ mở cửa lễ Tết</h3>
-        <p>Ngày 25/12 và 01/01 chỗ nào đóng, chuông Bosingak, lễ đèn lồng và bình minh 07:47.</p>
-        <span class="go">Xem giờ mở cửa →</span>
-      </a>
-      <a class="tool" href="winter-packing-padding-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span><span class="tool-n">09</span></span>
-        <h3>Đồ đông và áo phao</h3>
-        <p>Ba lớp cho -8°C, size 95/100/105 nghĩa là gì, áo phao dài ₩80.000-230.000 ở Myeongdong hay Hongdae.</p>
-        <span class="go">Chuẩn bị đồ đông →</span>
-      </a>
-      <a class="tool" href="allergy-vegan-korean-food-card.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13a0 0 0 0 1 0 0c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span><span class="tool-n">10</span></span>
-        <h3>Thẻ ăn uống &amp; dị ứng</h3>
-        <p>Tiếng Hàn cho mười hai chất gây dị ứng, nước dùng và mắm giấu trong kimchi, và cách đọc nhãn halal.</p>
-        <span class="go">Đặt món an toàn →</span>
-      </a>
-      <a class="tool" href="delivery-kiosk-foreign-cards-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.6" cy="17.4" r="2.2"/><circle cx="18.4" cy="17.4" r="2.2"/><path d="M7.8 17.4h8.4M3.4 17.4V9.6h6.2l3 7.8"/><path d="M11.2 9.6h4.4l2.8 7.8"/><path d="M15.6 9.6V6.8h2.6"/><rect x="16.6" y="4.6" width="4" height="3.4" rx=".8"/></svg></span><span class="tool-n">11</span></span>
-        <h3>Giao hàng &amp; kiosk</h3>
-        <p>Baemin tiếng Anh với thẻ nước ngoài, Shuttle với PayPal, và năm bước khi kiosk từ chối.</p>
-        <span class="go">Đặt món →</span>
-      </a>
-      <a class="tool" href="ktx-bus-luggage-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="5" y="3.4" width="14" height="13.6" rx="3.4"/><path d="M5 10.6h14"/><path d="M9.2 7h5.6M8.4 20.6l2-3.6M15.6 20.6l-2-3.6"/><circle cx="9" cy="13.9" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="13.9" r=".9" fill="currentColor" stroke="none"/></svg></span><span class="tool-n">12</span></span>
-        <h3>KTX, xe khách &amp; hành lý</h3>
-        <p>KTX trước hai tháng bằng thẻ nước ngoài, tủ gửi từ 2.200 won, giao hành lý trong ngày từ Incheon.</p>
-        <span class="go">Lên kế hoạch →</span>
-      </a>
-      <a class="tool" href="pharmacy-clinic-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4.2v15.6M4.2 12h15.6" opacity=".25"/><rect x="4.2" y="6.4" width="15.6" height="11.2" rx="3.2"/><path d="M12 9.4v5.2M9.4 12h5.2"/></svg></span><span class="tool-n">13</span></span>
-        <h3>Nhà thuốc &amp; phòng khám</h3>
-        <p>Mười ba loại thuốc cửa hàng tiện lợi bán, thẻ triệu chứng tiếng Hàn, giấy tờ bảo hiểm cần.</p>
-        <span class="go">Tìm trợ giúp →</span>
-      </a>
-      <a class="tool" href="entry-keta-arrival-card-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.6" y="3" width="14.8" height="18" rx="2.4"/><circle cx="12" cy="9.6" r="2.6"/><path d="M8.6 16.4c.9-1.6 2-2.3 3.4-2.3s2.5.7 3.4 2.3"/><path d="M15.6 16.4h1.8" opacity=".55"/></svg></span><span class="tool-n">14</span></span>
-        <h3>Nhập cảnh &amp; K-ETA</h3>
-        <p>K-ETA ₩10,000, ai vẫn phải khai tờ khai nhập cảnh, thời gian ngừng tờ khai điện tử và hai hàng ở Incheon.</p>
-        <span class="go">Kiểm tra trước khi bay →</span>
-      </a>
-      <a class="tool" href="airport-limousine-vs-arex-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span><span class="tool-n">15</span></span>
-        <h3>Bus sân bay hay AREX</h3>
-        <p>AREX Express 43 phút ₩13,000 hay xe limousine ₩17,000 tới Gangnam, Myeongdong, Hongdae.</p>
-        <span class="go">Chọn cách đi →</span></a>
-      <a class="tool" href="solo-dining-ordering-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span><span class="tool-n">16</span></span>
-        <h3>Ăn một mình & gọi món</h3>
-        <p>Gọi món bằng cách chỉ tay và nói «igeo juseyo», nước và món phụ miễn phí, máy kiosk, biển «tối thiểu 2 phần».</p>
-        <span class="go">Gọi món không ngại →</span>
-      </a>
-      <a class="tool" href="dmz-daytrip-ktx-weekend-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span><span class="tool-n">17</span></span>
-        <h3>DMZ & cuối tuần KTX</h3>
-        <p>Tình trạng JSA Bàn Môn Điếm, giá tour DMZ Paju 2027, và Gangneung, Sokcho, Gyeongju hay Jeonju trong một đêm.</p>
-        <span class="go">Lên kế hoạch cuối tuần →</span>
-      </a>
-      <a class="tool" href="seoul-with-toddlers-lantern-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3v2"/><path d="M7.5 5h9"/><path d="M8.5 5c-1.7 2.1-2.3 4.2-2.3 6s.6 3.9 2.3 6"/><path d="M15.5 5c1.7 2.1 2.3 4.2 2.3 6s-.6 3.9-2.3 6"/><path d="M8.5 17h7"/><path d="M12 17v4"/></svg></span><span class="tool-n">18</span></span>
-        <h3>Seoul với trẻ nhỏ (0–5 tuổi)</h3>
-        <p>Thang máy tàu điện, lối đi xe đẩy ở lễ hội đèn lồng, phòng cho bú và chỗ chơi trong nhà khi trời lạnh.</p>
-        <span class="go">Đi với con nhỏ →</span>
-      </a>
-      <a class="tool" href="spring-weather-cherry-blossom-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span><span class="tool-n">19</span></span>
-        <h3>Thời tiết mùa xuân &amp; hoa anh đào</h3>
-        <p>Nhiệt độ tháng 3–4, cách mặc nhiều lớp, thời điểm hoa nở ở Seoul, Busan, Jinhae, Gyeongju và Jeju, và cách tránh bụi vàng.</p>
-        <span class="go">Lên kế hoạch mùa xuân →</span>
-      </a>
-      <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span><span class="tool-n">20</span></span>
-        <h3>Lịch trình 10–12 ngày &amp; IDP Jeju</h3>
-        <p>Seoul, Gyeongju, Busan và Jeju bằng KTX và máy bay — giá vé, thời gian di chuyển, hành lý, và ba loại giấy tờ cần để thuê xe ở Jeju.</p>
-        <span class="go">Dựng lộ trình →</span>
-      </a>
-      <a class="tool" href="glasses-contacts-photo-studio-korea-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="7" cy="14.4" r="3.1"/><circle cx="17" cy="14.4" r="3.1"/><path d="M10.1 14.4h3.8"/><path d="M3.9 14.4L5.5 9.2a1.8 1.8 0 0 1 1.7-1.2h1.2"/><path d="M20.1 14.4l-1.6-5.2a1.8 1.8 0 0 0-1.7-1.2h-1.2"/></svg></span><span class="tool-n">21</span></span>
-        <h3>Kính, kính áp tròng &amp; ảnh thẻ</h3>
-        <p>Đo mắt miễn phí và kính làm trong ngày, mua kính áp tròng tại quầy, và ảnh hộ chiếu, visa hoặc CV được chỉnh sửa đúng cách.</p>
-        <span class="go">Đi làm ngay →</span>
-      </a>
+    <div class="stage" id="before-you-fly" role="group" aria-labelledby="before-you-fly-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">1</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="before-you-fly-title">Trước khi bay</h3>
+          <p class="stage-sub">Quy định nhập cảnh, ứng dụng cần cài và đường truyền — xong hết ở nhà.</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="entry-keta-arrival-card-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.6" y="3" width="14.8" height="18" rx="2.4"/><circle cx="12" cy="9.6" r="2.6"/><path d="M8.6 16.4c.9-1.6 2-2.3 3.4-2.3s2.5.7 3.4 2.3"/><path d="M15.6 16.4h1.8" opacity=".55"/></svg></span></span>
+          <h3>Nhập cảnh &amp; K-ETA</h3>
+          <p>K-ETA ₩10,000, ai vẫn phải khai tờ khai nhập cảnh, thời gian ngừng tờ khai điện tử và hai hàng ở Incheon.</p>
+          <span class="go">Kiểm tra trước khi bay →</span>
+        </a>
+        <a class="tool" href="essential-apps-korea.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.75" y="2.75" width="10.5" height="18.5" rx="2.75"/><path d="M10.6 18.45h2.8"/><path d="M9 7.4h2.6M12.7 7.4h2.3M9 10.9h2.6M12.7 10.9h2.3"/></svg></span></span>
+          <h3>Bảng ứng dụng thiết yếu</h3>
+          <p>16 ứng dụng quan trọng, lọc theo rào cản bạn đang gặp: không có số Hàn Quốc, không có ARC, hay chỉ có thẻ quốc tế.</p>
+          <span class="go">Mở bảng ứng dụng →</span>
+        </a>
+        <a class="tool" href="esim-payment-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.4" y="2.8" width="11.2" height="18.4" rx="2.6"/><path d="M9.6 8.2h4.8M9.6 12h4.8"/><path d="M11 17.6h2"/></svg></span></span>
+          <h3>eSIM &amp; thẻ nước ngoài</h3>
+          <p>eSIM nào giữ số 010, và cách xử lý khi thẻ bị từ chối.</p>
+          <span class="go">Mở →</span>
+        </a>
+        <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span></span>
+          <h3>Lịch trình 10–12 ngày &amp; IDP Jeju</h3>
+          <p>Seoul, Gyeongju, Busan và Jeju bằng KTX và máy bay — giá vé, thời gian di chuyển, hành lý, và ba loại giấy tờ cần để thuê xe ở Jeju.</p>
+          <span class="go">Dựng lộ trình →</span>
+        </a>
+      </div>
+    </div>
+    <div class="stage" id="airport-getting-around" role="group" aria-labelledby="airport-getting-around-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">2</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="airport-getting-around-title">Sân bay &amp; đi lại</h3>
+          <p class="stage-sub">Từ cửa đến tới khách sạn, và tàu, xe khách giữa các thành phố.</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="airport-limousine-vs-arex-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span></span>
+          <h3>Bus sân bay hay AREX</h3>
+          <p>AREX Express 43 phút ₩13,000 hay xe limousine ₩17,000 tới Gangnam, Myeongdong, Hongdae.</p>
+          <span class="go">Chọn cách đi →</span></a>
+        <a class="tool" href="incheon-layover-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 3.2L3.4 10l6.1 2.5M21 3.2l-6.4 17.2-3-7.6"/><path d="M9.5 12.5l4.3 4.3"/></svg></span></span>
+          <h3>Quá cảnh &amp; đến khuya</h3>
+          <p>Chuyến tàu cuối, xe buýt đêm và chỗ ngủ nếu hạ cánh sau 23:00.</p>
+          <span class="go">Mở →</span>
+        </a>
+        <a class="tool" href="transit-card-picker.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.75"/><path d="M2.75 9.75h18.5"/><rect x="6" y="12.25" width="3.4" height="2.9" rx="0.8"/><path d="M16.4 13.7h1.7"/></svg></span></span>
+          <h3>Công cụ chọn thẻ giao thông</h3>
+          <p>T-money, thẻ Climate Card, WOWPASS hay NAMANE — năm lần chạm là ra cách kết hợp rẻ nhất cho số ngày, số lượt đi và chuyến ra sân bay của bạn.</p>
+          <span class="go">Mở công cụ →</span>
+        </a>
+        <a class="tool" href="ktx-bus-luggage-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="5" y="3.4" width="14" height="13.6" rx="3.4"/><path d="M5 10.6h14"/><path d="M9.2 7h5.6M8.4 20.6l2-3.6M15.6 20.6l-2-3.6"/><circle cx="9" cy="13.9" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="13.9" r=".9" fill="currentColor" stroke="none"/></svg></span></span>
+          <h3>KTX, xe khách &amp; hành lý</h3>
+          <p>KTX trước hai tháng bằng thẻ nước ngoài, tủ gửi từ 2.200 won, giao hành lý trong ngày từ Incheon.</p>
+          <span class="go">Lên kế hoạch →</span>
+        </a>
+      </div>
+      <p class="stage-note"><a href="airport-limousine-vs-arex-guide.html#late-arrival">Hạ cánh sau 22 giờ? Tàu cuối, xe buýt đêm và nhận phòng muộn →</a></p>
+    </div>
+    <div class="stage" id="money-booking-refunds" role="group" aria-labelledby="money-booking-refunds-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">3</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="money-booking-refunds-title">Tiền, đặt chỗ &amp; hoàn thuế</h3>
+          <p class="stage-sub">Được trả lại bao nhiêu ở quầy hay sân bay, đặt chỗ không cần số Hàn, và cách gọi hàng.</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="tax-refund-calculator.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3.25h12v17.5l-3-1.7-3 1.7-3-1.7-3 1.7z"/><path d="M9.3 11.2l1.7 1.8 3.6-3.8"/></svg></span></span>
+          <h3>Máy tính hoàn thuế</h3>
+          <p>Bạn thật sự được trả lại bao nhiêu khi mua hàng, bằng won và đô la — và nên lấy ngay tại quầy hay đòi ở sân bay.</p>
+          <span class="go">Mở máy tính →</span>
+        </a>
+        <a class="tool" href="booking-without-korean-phone.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3.4" y="5.2" width="17.2" height="15.2" rx="2.6"/><path d="M3.4 9.8h17.2M8.2 3v4.2M15.8 3v4.2"/></svg></span></span>
+          <h3>Đặt chỗ không cần số</h3>
+          <p>CatchTable, xác thực hộ chiếu NAVER và đặt lịch phòng khám.</p>
+          <span class="go">Mở →</span>
+        </a>
+        <a class="tool" href="delivery-kiosk-foreign-cards-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.6" cy="17.4" r="2.2"/><circle cx="18.4" cy="17.4" r="2.2"/><path d="M7.8 17.4h8.4M3.4 17.4V9.6h6.2l3 7.8"/><path d="M11.2 9.6h4.4l2.8 7.8"/><path d="M15.6 9.6V6.8h2.6"/><rect x="16.6" y="4.6" width="4" height="3.4" rx=".8"/></svg></span></span>
+          <h3>Giao hàng &amp; kiosk</h3>
+          <p>Baemin tiếng Anh với thẻ nước ngoài, Shuttle với PayPal, và năm bước khi kiosk từ chối.</p>
+          <span class="go">Đặt món →</span>
+        </a>
+      </div>
+    </div>
+    <div class="stage" id="food-health-everyday" role="group" aria-labelledby="food-health-everyday-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">4</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="food-health-everyday-title">Ăn uống, sức khỏe &amp; đời thường</h3>
+          <p class="stage-sub">Gọi món một mình, thẻ nói món không ăn được, nhà thuốc và làm kính.</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="solo-dining-ordering-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span></span>
+          <h3>Ăn một mình & gọi món</h3>
+          <p>Gọi món bằng cách chỉ tay và nói «igeo juseyo», nước và món phụ miễn phí, máy kiosk, biển «tối thiểu 2 phần».</p>
+          <span class="go">Gọi món không ngại →</span>
+        </a>
+        <a class="tool" href="allergy-vegan-korean-food-card.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13a0 0 0 0 1 0 0c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span></span>
+          <h3>Thẻ ăn uống &amp; dị ứng</h3>
+          <p>Tiếng Hàn cho mười hai chất gây dị ứng, nước dùng và mắm giấu trong kimchi, và cách đọc nhãn halal.</p>
+          <span class="go">Đặt món an toàn →</span>
+        </a>
+        <a class="tool" href="pharmacy-clinic-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4.2v15.6M4.2 12h15.6" opacity=".25"/><rect x="4.2" y="6.4" width="15.6" height="11.2" rx="3.2"/><path d="M12 9.4v5.2M9.4 12h5.2"/></svg></span></span>
+          <h3>Nhà thuốc &amp; phòng khám</h3>
+          <p>Mười ba loại thuốc cửa hàng tiện lợi bán, thẻ triệu chứng tiếng Hàn, giấy tờ bảo hiểm cần.</p>
+          <span class="go">Tìm trợ giúp →</span>
+        </a>
+        <a class="tool" href="glasses-contacts-photo-studio-korea-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="7" cy="14.4" r="3.1"/><circle cx="17" cy="14.4" r="3.1"/><path d="M10.1 14.4h3.8"/><path d="M3.9 14.4L5.5 9.2a1.8 1.8 0 0 1 1.7-1.2h1.2"/><path d="M20.1 14.4l-1.6-5.2a1.8 1.8 0 0 0-1.7-1.2h-1.2"/></svg></span></span>
+          <h3>Kính, kính áp tròng &amp; ảnh thẻ</h3>
+          <p>Đo mắt miễn phí và kính làm trong ngày, mua kính áp tròng tại quầy, và ảnh hộ chiếu, visa hoặc CV được chỉnh sửa đúng cách.</p>
+          <span class="go">Đi làm ngay →</span>
+        </a>
+      </div>
+    </div>
+    <div class="stage" id="seasons-special-trips" role="group" aria-labelledby="seasons-special-trips-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">5</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="seasons-special-trips-title">Theo mùa &amp; chuyến đi đặc biệt</h3>
+          <p class="stage-sub">Đồ chống lạnh, ngày trượt tuyết, lịch đóng cửa cuối năm, hoa anh đào, DMZ và đi với trẻ nhỏ.</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="winter-packing-padding-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span></span>
+          <h3>Đồ đông và áo phao</h3>
+          <p>Ba lớp cho -8°C, size 95/100/105 nghĩa là gì, áo phao dài ₩80.000-230.000 ở Myeongdong hay Hongdae.</p>
+          <span class="go">Chuẩn bị đồ đông →</span>
+        </a>
+        <a class="tool" href="ski-shuttle-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span></span>
+          <h3>Xe đưa đón trượt tuyết</h3>
+          <p>Vivaldi, Yongpyong, High1 và Elysian từ Seoul: xe đặt được, KTX và chi phí một ngày trên tuyết.</p>
+          <span class="go">Lên kế hoạch →</span>
+        </a>
+        <a class="tool" href="yearend-holiday-hours-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span></span>
+          <h3>Giờ mở cửa lễ Tết</h3>
+          <p>Ngày 25/12 và 01/01 chỗ nào đóng, chuông Bosingak, lễ đèn lồng và bình minh 07:47.</p>
+          <span class="go">Xem giờ mở cửa →</span>
+        </a>
+        <a class="tool" href="spring-weather-cherry-blossom-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span></span>
+          <h3>Thời tiết mùa xuân &amp; hoa anh đào</h3>
+          <p>Nhiệt độ tháng 3–4, cách mặc nhiều lớp, thời điểm hoa nở ở Seoul, Busan, Jinhae, Gyeongju và Jeju, và cách tránh bụi vàng.</p>
+          <span class="go">Lên kế hoạch mùa xuân →</span>
+        </a>
+        <a class="tool" href="dmz-daytrip-ktx-weekend-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span></span>
+          <h3>DMZ & cuối tuần KTX</h3>
+          <p>Tình trạng JSA Bàn Môn Điếm, giá tour DMZ Paju 2027, và Gangneung, Sokcho, Gyeongju hay Jeonju trong một đêm.</p>
+          <span class="go">Lên kế hoạch cuối tuần →</span>
+        </a>
+        <a class="tool" href="seoul-with-toddlers-lantern-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3v2"/><path d="M7.5 5h9"/><path d="M8.5 5c-1.7 2.1-2.3 4.2-2.3 6s.6 3.9 2.3 6"/><path d="M15.5 5c1.7 2.1 2.3 4.2 2.3 6s-.6 3.9-2.3 6"/><path d="M8.5 17h7"/><path d="M12 17v4"/></svg></span></span>
+          <h3>Seoul với trẻ nhỏ (0–5 tuổi)</h3>
+          <p>Thang máy tàu điện, lối đi xe đẩy ở lễ hội đèn lồng, phòng cho bú và chỗ chơi trong nhà khi trời lạnh.</p>
+          <span class="go">Đi với con nhỏ →</span>
+        </a>
+      </div>
     </div>
     <div class="quick">
       <p class="quick-lab">Lối tắt</p>
@@ -872,6 +990,22 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
         <details class="acc-row"><summary><span class="acc-n">08</span><span class="acc-t">Đặt vé tàu đường dài sớm</span></summary><div class="acc-body"><p>Vé KTX mở bán trước hai tháng, từ 07:00, kể từ ngày 1 tháng 10 năm 2026. Trang <a href="https://www.letskorail.com" target="_blank" rel="noopener">Korail</a> tiếng Anh không cần tài khoản, chỉ cần email và mật khẩu.</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">09</span><span class="acc-t">Lưu các số hỗ trợ</span></summary><div class="acc-body"><p>1330 là đường dây nóng du lịch Hàn Quốc, có tiếng Anh, 24 giờ. 112 cho cảnh sát, 119 cho cứu hỏa và cấp cứu.</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">10</span><span class="acc-t">Lưu địa chỉ của bạn bằng tiếng Hàn</span></summary><div class="acc-body"><p>Tài xế taxi, ứng dụng giao hàng và lễ tân khách sạn đều muốn địa chỉ bằng tiếng Hàn. Hãy lưu thành ghi chú và ảnh chụp màn hình trước khi cần.</p></div></details>
+      </div>
+      <div class="addr-card" id="address-card">
+        <div class="addr-head">
+          <h3>Thẻ địa chỉ cho tài xế taxi</h3>
+          <p>Dán địa chỉ khách sạn bằng tiếng Anh hay tiếng Hàn. Dữ liệu chỉ nằm trên máy này, dùng được khi ngoại tuyến và không gửi đi đâu.</p>
+        </div>
+        <label class="addr-lab" for="addr-input">Địa chỉ khách sạn</label>
+        <textarea id="addr-input" class="addr-input" rows="2" placeholder="VD: 123 Myeongdong-gil, Jung-gu, Seoul" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+        <div class="addr-actions">
+          <button type="button" class="addr-btn" id="addr-copy">Sao chép địa chỉ</button>
+          <span class="addr-status" id="addr-status" role="status" aria-live="polite"></span>
+        </div>
+        <div class="addr-big" id="addr-big" hidden>
+          <span class="addr-big-lab">Đưa cho tài xế xem</span>
+          <p class="addr-big-text" id="addr-big-text" lang="ko"></p>
+        </div>
       </div>
     </div>
   </section>
@@ -928,7 +1062,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       <a href="privacy.html">Quyền riêng tư</a>
       <a href="terms.html">Điều khoản</a>
     </div>
-    <p style="margin-top:10px">Korea Trip Kit · Cập nhật 21 tháng 12, 2026</p>
+    <p style="margin-top:10px">Korea Trip Kit · Cập nhật 23 tháng 12, 2026</p>
   </div>
 </footer>
 
@@ -1040,6 +1174,26 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   }
   window.addEventListener('hashchange', openHash);
   if (location.hash) window.addEventListener('load', openHash);
+})();
+</script>
+<script id="ktk-home-2026-12-23">
+(function(){
+  var hs=document.getElementById('hero-search');
+  if(hs&&!hs.getAttribute('data-bound')){hs.setAttribute('data-bound','1');hs.addEventListener('click',function(){var b=document.getElementById('ktk-search-btn');if(b&&b.click)b.click();});}
+  var inp=document.getElementById('addr-input'),big=document.getElementById('addr-big'),bigT=document.getElementById('addr-big-text'),cp=document.getElementById('addr-copy'),st=document.getElementById('addr-status');
+  if(!inp||!big||!bigT||!cp||!st)return;
+  var L={"copied": "Đã sao chép", "empty": "Hãy dán địa chỉ trước", "fail": "Không sao chép được — nhấn giữ đoạn chữ để sao chép"};
+  var tm=null;
+  function sync(){var v=inp.value.replace(/\r/g,'').trim();if(v){bigT.textContent=v;big.hidden=false;}else{bigT.textContent='';big.hidden=true;}}
+  function say(msg){st.textContent=msg;if(tm)clearTimeout(tm);tm=setTimeout(function(){st.textContent='';},2600);}
+  function done(ok){say(ok?L.copied:L.fail);}
+  inp.addEventListener('input',sync);sync();
+  cp.addEventListener('click',function(){
+    var v=inp.value.trim();
+    if(!v){say(L.empty);return;}
+    function fb(){var ok=false;try{inp.focus();inp.select();inp.setSelectionRange(0,v.length);ok=document.execCommand('copy');}catch(e){}done(!!ok);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(function(){done(true);},fb);}else{fb();}
+  });
 })();
 </script>
 <script src="../assets/ktk-search.js" defer></script>

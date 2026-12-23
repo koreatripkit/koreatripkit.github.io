@@ -663,6 +663,69 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       document.head.appendChild(script);
   })();
 </script>
+<style id="ktk-stage-2026-12-23">
+/* ===== Home 2026-12-23: trip-stage tool groups, hero search bar, taxi address card ===== */
+.hero-search{display:flex;align-items:center;gap:10px;width:100%;max-width:460px;min-height:48px;margin:16px 0 0;padding:0 8px 0 14px;
+  border:1px solid #C9D6E8;border-radius:12px;background:#fff;color:#4B5D78;font:inherit;font-size:15px;font-weight:600;letter-spacing:-.01em;
+  text-align:left;cursor:pointer;box-shadow:0 2px 8px rgba(16,32,56,.06);-webkit-tap-highlight-color:transparent}
+.hero-search:hover{border-color:#2563EB;background:#F8FBFF;color:#17253C}
+.hero-search:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.hero-search .hs-ico{width:18px;height:18px;flex:none;color:#2563EB;display:block}
+.hero-search .hs-text{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hero-search .hs-kbd{flex:none;font:inherit;font-size:11px;font-weight:700;color:#2563EB;background:#EFF6FF;border:1px solid #DBEAFE;border-radius:6px;padding:2px 7px;line-height:1.4}
+.tools-head{display:block}
+.tools-head p{margin-top:4px;max-width:72ch}
+
+.stage{margin:0 0 22px}
+.stage-head{display:flex;align-items:flex-start;gap:12px;margin:0 0 12px}
+.stage-num{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;
+  background:#EFF6FF;border:1px solid #DBEAFE;color:#1D4ED8;font-size:14px;font-weight:800;letter-spacing:0;line-height:1;margin-top:1px}
+.stage-copy{min-width:0}
+.stage-title{margin:0;font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.025em;color:#0B1220}
+.stage-sub{margin:3px 0 0;font-size:14.5px;line-height:1.45;color:#475569;max-width:66ch}
+.stage-note{margin:10px 0 0;font-size:14px;line-height:1.45}
+.stage-note a{display:inline-block;padding:4px 0;font-weight:650;border-bottom:1px solid rgba(37,99,235,.25)}
+
+.addr-card{margin:18px 0 0;padding:18px 20px;border:1px solid #D9E3F0;border-radius:12px;background:#F8FAFC}
+.addr-head h3{margin:0 0 4px;font-size:18px;line-height:1.3;font-weight:800;letter-spacing:-.02em;color:#0B1220}
+.addr-head p{margin:0 0 12px;font-size:14px;line-height:1.5;color:#475569;max-width:68ch}
+.addr-lab{display:block;margin:0 0 5px;font-size:12.5px;font-weight:700;color:#475569}
+.addr-input{display:block;width:100%;min-height:64px;resize:vertical;border:1px solid #CBD5E1;border-radius:9px;padding:10px 12px;
+  font:inherit;font-size:16px;line-height:1.45;color:#0B1220;background:#fff;letter-spacing:0}
+.addr-input:focus{outline:2px solid #2563EB;outline-offset:1px;border-color:#2563EB}
+.addr-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0 0}
+.addr-btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border:0;border-radius:9px;background:#2563EB;color:#fff;
+  font:inherit;font-size:14.5px;font-weight:700;letter-spacing:-.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.addr-btn:hover{background:#1D4ED8}
+.addr-btn:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.addr-status{font-size:13px;font-weight:650;color:#1D4ED8;min-height:1.2em}
+.addr-big{margin:12px 0 0;padding:14px 16px;border:2px solid #2563EB;border-radius:10px;background:#fff}
+.addr-big[hidden]{display:none}
+.addr-big-lab{display:block;margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#1D4ED8}
+.addr-big-text{margin:0;font-size:clamp(22px,5vw,30px);font-weight:800;line-height:1.3;letter-spacing:-.01em;color:#0B1220;
+  overflow-wrap:anywhere;word-break:keep-all}
+
+@media (max-width:640px){
+  .hero-search{min-height:42px;margin-top:10px;padding:0 6px 0 11px;font-size:13.5px;gap:8px;border-radius:10px}
+  .hero-search .hs-ico{width:16px;height:16px}
+  .hero-search .hs-kbd{font-size:10px;padding:1px 5px}
+  .stage{margin-bottom:18px}
+  .stage-head{gap:9px;margin-bottom:9px}
+  .stage-num{width:26px;height:26px;border-radius:8px;font-size:12.5px}
+  .stage-title{font-size:17px}
+  .stage-sub{font-size:12.8px;line-height:1.42;margin-top:2px}
+  .stage-note{font-size:13px;margin-top:8px}
+  .addr-card{margin-top:14px;padding:14px 13px;border-radius:11px}
+  .addr-head h3{font-size:16.5px}
+  .addr-head p{font-size:12.8px;line-height:1.45;margin-bottom:10px}
+  .addr-lab{font-size:12px}
+  .addr-input{font-size:16px;min-height:58px;padding:9px 10px}
+  .addr-btn{min-height:40px;padding:0 14px;font-size:13.8px}
+  .addr-status{font-size:12.2px}
+  .addr-big{padding:11px 12px}
+  .addr-big-text{font-size:26px;line-height:1.35}
+}
+</style>
 </head>
 <body>
 
@@ -671,7 +734,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <div class="brand-row">
       <a class="brand" href="./"><svg class="brand-mark" viewBox="-12 -12 24 24" aria-hidden="true" focusable="false"><path d="M-10 0 A10 10 0 0 1 10 0 A5 5 0 0 1 0 0 A5 5 0 0 0 -10 0 Z" fill="#DC2626"/><path d="M10 0 A10 10 0 0 1 -10 0 A5 5 0 0 0 0 0 A5 5 0 0 1 10 0 Z" fill="#2563EB"/></svg>Korea Trip Kit</a>
       <div class="header-right">
-        <div class="header-meta">2026年12月21日更新</div>
+        <div class="header-meta">2026年12月23日更新</div>
         <button type="button" class="ktk-search-btn" id="ktk-search-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="ktk-search-modal" aria-label="検索" title="検索 (/)"><svg class="ktk-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span class="ktk-search-label">検索</span><kbd class="ktk-search-kbd" aria-hidden="true">/</kbd></button>
         <div class="lang-dd" id="lang-dd">
           <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="言語"><span class="globe" aria-hidden="true">🌐</span><span class="cur">日本語</span><span class="caret" aria-hidden="true">▾</span></button>
@@ -727,6 +790,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
     <h1>勘に頼らず、韓国を旅する。</h1>
     <p class="lead">カード・免税・アプリ。着く前に、この3つだけ片づける。</p>
     <div class="hero-chips"><a href="transit-card-picker.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.75"/><path d="M2.75 9.75h18.5"/><rect x="6" y="12.25" width="3.4" height="2.9" rx="0.8"/><path d="M16.4 13.7h1.7"/></svg>交通カード</a><a href="tax-refund-calculator.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.25h12v17.5l-3-1.7-3 1.7-3-1.7-3 1.7z"/><path d="M9.3 11.2l1.7 1.8 3.6-3.8"/></svg>税金還付</a><a href="essential-apps-korea.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.75" y="2.75" width="10.5" height="18.5" rx="2.75"/><path d="M10.6 18.45h2.8"/><path d="M9 7.4h2.6M12.7 7.4h2.3M9 10.9h2.6M12.7 10.9h2.3"/></svg>必須アプリ</a></div>
+    <button type="button" class="hero-search" id="hero-search" aria-haspopup="dialog" aria-controls="ktk-search-modal" aria-label="検索を開く"><svg class="hs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><span class="hs-text">ガイド・ツールを検索…</span><span class="hs-kbd" aria-hidden="true">/</span></button>
     <div class="verified">
       <span>料金・制度の確認：2026年12月21日</span>
       <span>ソウルおよび全国</span>
@@ -736,135 +800,189 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
 
   <div class="wrap tools" id="tools">
     <div class="tools-head">
-      <h2>ツールを選ぶ</h2>
-      <p>どれもタップですぐ開け、スマホで動き、アカウントは要りません。</p>
+      <h2>旅の段階からツールを選ぶ</h2>
+      <p>出発前から特別な旅まで5つの段階。どれもタップですぐ開け、スマホで動き、アカウントは要りません。</p>
     </div>
-    <div class="tool-grid">
-      <a class="tool" href="transit-card-picker.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.75"/><path d="M2.75 9.75h18.5"/><rect x="6" y="12.25" width="3.4" height="2.9" rx="0.8"/><path d="M16.4 13.7h1.7"/></svg></span><span class="tool-n">01</span></span>
-        <h3>交通・決済カード診断</h3>
-        <p>T-money、気候同行カード、WOWPASS、NAMANE。5つの質問に答えるだけで、滞在日数・乗車回数・空港移動に合わせた一番安い組み合わせが出ます。</p>
-        <span class="go">診断をはじめる →</span>
-      </a>
-      <a class="tool" href="tax-refund-calculator.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3.25h12v17.5l-3-1.7-3 1.7-3-1.7-3 1.7z"/><path d="M9.3 11.2l1.7 1.8 3.6-3.8"/></svg></span><span class="tool-n">02</span></span>
-        <h3>税金還付シミュレーター</h3>
-        <p>買い物で実際にいくら戻るのかをウォンとドルで表示。レジで受け取るべきか、空港で申請すべきかもわかります。</p>
-        <span class="go">計算する →</span>
-      </a>
-      <a class="tool" href="essential-apps-korea.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.75" y="2.75" width="10.5" height="18.5" rx="2.75"/><path d="M10.6 18.45h2.8"/><path d="M9 7.4h2.6M12.7 7.4h2.3M9 10.9h2.6M12.7 10.9h2.3"/></svg></span><span class="tool-n">03</span></span>
-        <h3>必須アプリ一覧</h3>
-        <p>本当に必要な16本のアプリを、あなたの壁（韓国の電話番号がない、ARCがない、海外発行カードしかない）で絞り込めます。</p>
-        <span class="go">一覧を見る →</span>
-      </a>
-      <a class="tool" href="incheon-layover-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 3.2L3.4 10l6.1 2.5M21 3.2l-6.4 17.2-3-7.6"/><path d="M9.5 12.5l4.3 4.3"/></svg></span><span class="tool-n">04</span></span>
-        <h3>乗り継ぎ・深夜到着</h3>
-        <p>終電、深夜バス、23時以降に着いたときの泊まり方。</p>
-        <span class="go">開く →</span>
-      </a>
-      <a class="tool" href="esim-payment-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.4" y="2.8" width="11.2" height="18.4" rx="2.6"/><path d="M9.6 8.2h4.8M9.6 12h4.8"/><path d="M11 17.6h2"/></svg></span><span class="tool-n">05</span></span>
-        <h3>eSIMと海外カード</h3>
-        <p>010番号が残るeSIMと、カードが断られたときの対処。</p>
-        <span class="go">開く →</span>
-      </a>
-      <a class="tool" href="booking-without-korean-phone.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3.4" y="5.2" width="17.2" height="15.2" rx="2.6"/><path d="M3.4 9.8h17.2M8.2 3v4.2M15.8 3v4.2"/></svg></span><span class="tool-n">06</span></span>
-        <h3>番号なしで予約</h3>
-        <p>CatchTable、NAVERのパスポート認証、クリニックの予約。</p>
-        <span class="go">開く →</span>
-      </a>
-      <a class="tool" href="ski-shuttle-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span><span class="tool-n">07</span></span>
-        <h3>スキーシャトル</h3>
-        <p>ビバルディ・龍平・ハイワン・エリシアンへ車なしで。予約できるシャトル、KTX、雪の上の一日の費用。</p>
-        <span class="go">スキーの一日を組む →</span>
-      </a>
-      <a class="tool" href="yearend-holiday-hours-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span><span class="tool-n">08</span></span>
-        <h3>年末年始の営業時間</h3>
-        <p>12月25日と1月1日に閉まる場所、普信閣の鐘、光の祭り、07:47の日の出。</p>
-        <span class="go">営業時間を見る →</span>
-      </a>
-      <a class="tool" href="winter-packing-padding-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span><span class="tool-n">09</span></span>
-        <h3>冬の服装とパディング</h3>
-        <p>-8度のための三層、95/100/105の意味、明洞・弘大で원8万〜23万のロングパディング。</p>
-        <span class="go">-8度の支度をする →</span>
-      </a>
-      <a class="tool" href="allergy-vegan-korean-food-card.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13a0 0 0 0 1 0 0c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span><span class="tool-n">10</span></span>
-        <h3>食事・アレルギーカード</h3>
-        <p>12種のアレルギーを伝える韓国語、キムチに隠れた出汁と塩辛、ハラル表示の読み方。</p>
-        <span class="go">安全に注文する →</span>
-      </a>
-      <a class="tool" href="delivery-kiosk-foreign-cards-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.6" cy="17.4" r="2.2"/><circle cx="18.4" cy="17.4" r="2.2"/><path d="M7.8 17.4h8.4M3.4 17.4V9.6h6.2l3 7.8"/><path d="M11.2 9.6h4.4l2.8 7.8"/><path d="M15.6 9.6V6.8h2.6"/><rect x="16.6" y="4.6" width="4" height="3.4" rx=".8"/></svg></span><span class="tool-n">11</span></span>
-        <h3>出前・無人券売機</h3>
-        <p>海外カードで使えるペミンの英語版、PayPalのShuttle、券売機に断られたときの五手順。</p>
-        <span class="go">注文する →</span>
-      </a>
-      <a class="tool" href="ktx-bus-luggage-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="5" y="3.4" width="14" height="13.6" rx="3.4"/><path d="M5 10.6h14"/><path d="M9.2 7h5.6M8.4 20.6l2-3.6M15.6 20.6l-2-3.6"/><circle cx="9" cy="13.9" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="13.9" r=".9" fill="currentColor" stroke="none"/></svg></span><span class="tool-n">12</span></span>
-        <h3>KTX・バス・手荷物</h3>
-        <p>2か月前から海外カードでKTX、2,200ウォンのロッカー、仁川からの当日配送。</p>
-        <span class="go">移動を組む →</span>
-      </a>
-      <a class="tool" href="pharmacy-clinic-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4.2v15.6M4.2 12h15.6" opacity=".25"/><rect x="4.2" y="6.4" width="15.6" height="11.2" rx="3.2"/><path d="M12 9.4v5.2M9.4 12h5.2"/></svg></span><span class="tool-n">13</span></span>
-        <h3>薬局・病院</h3>
-        <p>コンビニで買える13品目、症状を伝える韓国語カード、保険に出す書類。</p>
-        <span class="go">助けを求める →</span>
-      </a>
-      <a class="tool" href="entry-keta-arrival-card-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.6" y="3" width="14.8" height="18" rx="2.4"/><circle cx="12" cy="9.6" r="2.6"/><path d="M8.6 16.4c.9-1.6 2-2.3 3.4-2.3s2.5.7 3.4 2.3"/><path d="M15.6 16.4h1.8" opacity=".55"/></svg></span><span class="tool-n">14</span></span>
-        <h3>入国・K-ETA</h3>
-        <p>K-ETA ₩10,000、入国申告書が必要な人、電子申告書の停止、仁川の2つの列。</p>
-        <span class="go">出発前に確認 →</span>
-      </a>
-      <a class="tool" href="airport-limousine-vs-arex-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span><span class="tool-n">15</span></span>
-        <h3>空港バス・AREX</h3>
-        <p>AREX直通は43分・₩13,000。リムジンは₩17,000で江南・明洞・弘大へ。</p>
-        <span class="go">移動を選ぶ →</span></a>
-      <a class="tool" href="solo-dining-ordering-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span><span class="tool-n">16</span></span>
-        <h3>一人飯・注文の基本</h3>
-        <p>「イゴ ジュセヨ」の指差し注文、無料の水とおかず、キオスク、2人前以上の表示の見分け方。</p>
-        <span class="go">安心して注文する →</span>
-      </a>
-      <a class="tool" href="dmz-daytrip-ktx-weekend-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span><span class="tool-n">17</span></span>
-        <h3>DMZ・KTX週末旅</h3>
-        <p>板門店JSAの現状、坡州DMZツアーの2027年料金、江陵・束草・慶州・全州の1泊2日。</p>
-        <span class="go">週末を組む →</span>
-      </a>
-      <a class="tool" href="seoul-with-toddlers-lantern-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3v2"/><path d="M7.5 5h9"/><path d="M8.5 5c-1.7 2.1-2.3 4.2-2.3 6s.6 3.9 2.3 6"/><path d="M15.5 5c1.7 2.1 2.3 4.2 2.3 6s-.6 3.9-2.3 6"/><path d="M8.5 17h7"/><path d="M12 17v4"/></svg></span><span class="tool-n">18</span></span>
-        <h3>幼児連れソウル（0〜5歳）</h3>
-        <p>地下鉄エレベーター、光の祭りのベビーカー動線、授乳室と寒い日の屋内スポット。</p>
-        <span class="go">子どもと回る →</span>
-      </a>
-      <a class="tool" href="spring-weather-cherry-blossom-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span><span class="tool-n">19</span></span>
-        <h3>春の天気と桜</h3>
-        <p>3〜4月の気温と重ね着、ソウル・釜山・鎮海・慶州・済州の桜開花、黄砂と微細粉塵を避ける計画の立て方。</p>
-        <span class="go">春の旅を計画 →</span>
-      </a>
-      <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span><span class="tool-n">20</span></span>
-        <h3>10〜12日周遊と済州IDP</h3>
-        <p>ソウル・慶州・釜山・済州をKTXと国内線で。運賃、移動の実時間、荷物、済州レンタカーに必要な三つの書類。</p>
-        <span class="go">ルートを組む →</span>
-      </a>
-      <a class="tool" href="glasses-contacts-photo-studio-korea-guide.html">
-        <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="7" cy="14.4" r="3.1"/><circle cx="17" cy="14.4" r="3.1"/><path d="M10.1 14.4h3.8"/><path d="M3.9 14.4L5.5 9.2a1.8 1.8 0 0 1 1.7-1.2h1.2"/><path d="M20.1 14.4l-1.6-5.2a1.8 1.8 0 0 0-1.7-1.2h-1.2"/></svg></span><span class="tool-n">21</span></span>
-        <h3>メガネ・コンタクト・証明写真</h3>
-        <p>無料の視力検査と即日メガネ、店頭で買えるコンタクトレンズ、そしてK-ETA・ビザ・履歴書用写真の正しい撮り方。</p>
-        <span class="go">作ってもらう →</span>
-      </a>
+    <div class="stage" id="before-you-fly" role="group" aria-labelledby="before-you-fly-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">1</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="before-you-fly-title">出発前の準備</h3>
+          <p class="stage-sub">入国ルール、入れておくアプリ、通信回線。家で片づけておく。</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="entry-keta-arrival-card-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.6" y="3" width="14.8" height="18" rx="2.4"/><circle cx="12" cy="9.6" r="2.6"/><path d="M8.6 16.4c.9-1.6 2-2.3 3.4-2.3s2.5.7 3.4 2.3"/><path d="M15.6 16.4h1.8" opacity=".55"/></svg></span></span>
+          <h3>入国・K-ETA</h3>
+          <p>K-ETA ₩10,000、入国申告書が必要な人、電子申告書の停止、仁川の2つの列。</p>
+          <span class="go">出発前に確認 →</span>
+        </a>
+        <a class="tool" href="essential-apps-korea.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.75" y="2.75" width="10.5" height="18.5" rx="2.75"/><path d="M10.6 18.45h2.8"/><path d="M9 7.4h2.6M12.7 7.4h2.3M9 10.9h2.6M12.7 10.9h2.3"/></svg></span></span>
+          <h3>必須アプリ一覧</h3>
+          <p>本当に必要な16本のアプリを、あなたの壁（韓国の電話番号がない、ARCがない、海外発行カードしかない）で絞り込めます。</p>
+          <span class="go">一覧を見る →</span>
+        </a>
+        <a class="tool" href="esim-payment-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="6.4" y="2.8" width="11.2" height="18.4" rx="2.6"/><path d="M9.6 8.2h4.8M9.6 12h4.8"/><path d="M11 17.6h2"/></svg></span></span>
+          <h3>eSIMと海外カード</h3>
+          <p>010番号が残るeSIMと、カードが断られたときの対処。</p>
+          <span class="go">開く →</span>
+        </a>
+        <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span></span>
+          <h3>10〜12日周遊と済州IDP</h3>
+          <p>ソウル・慶州・釜山・済州をKTXと国内線で。運賃、移動の実時間、荷物、済州レンタカーに必要な三つの書類。</p>
+          <span class="go">ルートを組む →</span>
+        </a>
+      </div>
+    </div>
+    <div class="stage" id="airport-getting-around" role="group" aria-labelledby="airport-getting-around-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">2</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="airport-getting-around-title">空港・移動</h3>
+          <p class="stage-sub">到着ロビーからホテルまで、そして都市間の電車とバス。</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="airport-limousine-vs-arex-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span></span>
+          <h3>空港バス・AREX</h3>
+          <p>AREX直通は43分・₩13,000。リムジンは₩17,000で江南・明洞・弘大へ。</p>
+          <span class="go">移動を選ぶ →</span></a>
+        <a class="tool" href="incheon-layover-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 3.2L3.4 10l6.1 2.5M21 3.2l-6.4 17.2-3-7.6"/><path d="M9.5 12.5l4.3 4.3"/></svg></span></span>
+          <h3>乗り継ぎ・深夜到着</h3>
+          <p>終電、深夜バス、23時以降に着いたときの泊まり方。</p>
+          <span class="go">開く →</span>
+        </a>
+        <a class="tool" href="transit-card-picker.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2.75"/><path d="M2.75 9.75h18.5"/><rect x="6" y="12.25" width="3.4" height="2.9" rx="0.8"/><path d="M16.4 13.7h1.7"/></svg></span></span>
+          <h3>交通・決済カード診断</h3>
+          <p>T-money、気候同行カード、WOWPASS、NAMANE。5つの質問に答えるだけで、滞在日数・乗車回数・空港移動に合わせた一番安い組み合わせが出ます。</p>
+          <span class="go">診断をはじめる →</span>
+        </a>
+        <a class="tool" href="ktx-bus-luggage-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="5" y="3.4" width="14" height="13.6" rx="3.4"/><path d="M5 10.6h14"/><path d="M9.2 7h5.6M8.4 20.6l2-3.6M15.6 20.6l-2-3.6"/><circle cx="9" cy="13.9" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="13.9" r=".9" fill="currentColor" stroke="none"/></svg></span></span>
+          <h3>KTX・バス・手荷物</h3>
+          <p>2か月前から海外カードでKTX、2,200ウォンのロッカー、仁川からの当日配送。</p>
+          <span class="go">移動を組む →</span>
+        </a>
+      </div>
+      <p class="stage-note"><a href="airport-limousine-vs-arex-guide.html#late-arrival">22時以降に着くなら：終電・深夜バス・遅いチェックイン →</a></p>
+    </div>
+    <div class="stage" id="money-booking-refunds" role="group" aria-labelledby="money-booking-refunds-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">3</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="money-booking-refunds-title">お金・予約・還付</h3>
+          <p class="stage-sub">レジや空港でいくら戻るか、韓国の番号なしで予約する方法、注文のしかた。</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="tax-refund-calculator.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3.25h12v17.5l-3-1.7-3 1.7-3-1.7-3 1.7z"/><path d="M9.3 11.2l1.7 1.8 3.6-3.8"/></svg></span></span>
+          <h3>税金還付シミュレーター</h3>
+          <p>買い物で実際にいくら戻るのかをウォンとドルで表示。レジで受け取るべきか、空港で申請すべきかもわかります。</p>
+          <span class="go">計算する →</span>
+        </a>
+        <a class="tool" href="booking-without-korean-phone.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3.4" y="5.2" width="17.2" height="15.2" rx="2.6"/><path d="M3.4 9.8h17.2M8.2 3v4.2M15.8 3v4.2"/></svg></span></span>
+          <h3>番号なしで予約</h3>
+          <p>CatchTable、NAVERのパスポート認証、クリニックの予約。</p>
+          <span class="go">開く →</span>
+        </a>
+        <a class="tool" href="delivery-kiosk-foreign-cards-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.6" cy="17.4" r="2.2"/><circle cx="18.4" cy="17.4" r="2.2"/><path d="M7.8 17.4h8.4M3.4 17.4V9.6h6.2l3 7.8"/><path d="M11.2 9.6h4.4l2.8 7.8"/><path d="M15.6 9.6V6.8h2.6"/><rect x="16.6" y="4.6" width="4" height="3.4" rx=".8"/></svg></span></span>
+          <h3>出前・無人券売機</h3>
+          <p>海外カードで使えるペミンの英語版、PayPalのShuttle、券売機に断られたときの五手順。</p>
+          <span class="go">注文する →</span>
+        </a>
+      </div>
+    </div>
+    <div class="stage" id="food-health-everyday" role="group" aria-labelledby="food-health-everyday-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">4</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="food-health-everyday-title">食事・健康・暮らし</h3>
+          <p class="stage-sub">一人での注文、食べられないものを伝えるカード、薬局、メガネづくり。</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="solo-dining-ordering-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span></span>
+          <h3>一人飯・注文の基本</h3>
+          <p>「イゴ ジュセヨ」の指差し注文、無料の水とおかず、キオスク、2人前以上の表示の見分け方。</p>
+          <span class="go">安心して注文する →</span>
+        </a>
+        <a class="tool" href="allergy-vegan-korean-food-card.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 11.5h13a0 0 0 0 1 0 0c0 3.3-2.7 6-6 6h-1c-3.3 0-6-2.7-6-6z"/><path d="M16.5 12.4h1.6a2.4 2.4 0 0 1 0 4.8h-2.3"/><path d="M6.8 8.2c.9-.8.9-1.6 0-2.4M10.2 8.2c.9-.8.9-1.6 0-2.4"/><path d="M19.8 5.2l1.7 1.7M21.5 5.2l-1.7 1.7" opacity=".55"/></svg></span></span>
+          <h3>食事・アレルギーカード</h3>
+          <p>12種のアレルギーを伝える韓国語、キムチに隠れた出汁と塩辛、ハラル表示の読み方。</p>
+          <span class="go">安全に注文する →</span>
+        </a>
+        <a class="tool" href="pharmacy-clinic-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4.2v15.6M4.2 12h15.6" opacity=".25"/><rect x="4.2" y="6.4" width="15.6" height="11.2" rx="3.2"/><path d="M12 9.4v5.2M9.4 12h5.2"/></svg></span></span>
+          <h3>薬局・病院</h3>
+          <p>コンビニで買える13品目、症状を伝える韓国語カード、保険に出す書類。</p>
+          <span class="go">助けを求める →</span>
+        </a>
+        <a class="tool" href="glasses-contacts-photo-studio-korea-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="7" cy="14.4" r="3.1"/><circle cx="17" cy="14.4" r="3.1"/><path d="M10.1 14.4h3.8"/><path d="M3.9 14.4L5.5 9.2a1.8 1.8 0 0 1 1.7-1.2h1.2"/><path d="M20.1 14.4l-1.6-5.2a1.8 1.8 0 0 0-1.7-1.2h-1.2"/></svg></span></span>
+          <h3>メガネ・コンタクト・証明写真</h3>
+          <p>無料の視力検査と即日メガネ、店頭で買えるコンタクトレンズ、そしてK-ETA・ビザ・履歴書用写真の正しい撮り方。</p>
+          <span class="go">作ってもらう →</span>
+        </a>
+      </div>
+    </div>
+    <div class="stage" id="seasons-special-trips" role="group" aria-labelledby="seasons-special-trips-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">5</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="seasons-special-trips-title">季節・特別な旅</h3>
+          <p class="stage-sub">防寒具、スキー、年末年始の休業、桜、DMZ、幼児連れの旅。</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="winter-packing-padding-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span></span>
+          <h3>冬の服装とパディング</h3>
+          <p>-8度のための三層、95/100/105の意味、明洞・弘大で원8万〜23万のロングパディング。</p>
+          <span class="go">-8度の支度をする →</span>
+        </a>
+        <a class="tool" href="ski-shuttle-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span></span>
+          <h3>スキーシャトル</h3>
+          <p>ビバルディ・龍平・ハイワン・エリシアンへ車なしで。予約できるシャトル、KTX、雪の上の一日の費用。</p>
+          <span class="go">スキーの一日を組む →</span>
+        </a>
+        <a class="tool" href="yearend-holiday-hours-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span></span>
+          <h3>年末年始の営業時間</h3>
+          <p>12月25日と1月1日に閉まる場所、普信閣の鐘、光の祭り、07:47の日の出。</p>
+          <span class="go">営業時間を見る →</span>
+        </a>
+        <a class="tool" href="spring-weather-cherry-blossom-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span></span>
+          <h3>春の天気と桜</h3>
+          <p>3〜4月の気温と重ね着、ソウル・釜山・鎮海・慶州・済州の桜開花、黄砂と微細粉塵を避ける計画の立て方。</p>
+          <span class="go">春の旅を計画 →</span>
+        </a>
+        <a class="tool" href="dmz-daytrip-ktx-weekend-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span></span>
+          <h3>DMZ・KTX週末旅</h3>
+          <p>板門店JSAの現状、坡州DMZツアーの2027年料金、江陵・束草・慶州・全州の1泊2日。</p>
+          <span class="go">週末を組む →</span>
+        </a>
+        <a class="tool" href="seoul-with-toddlers-lantern-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3v2"/><path d="M7.5 5h9"/><path d="M8.5 5c-1.7 2.1-2.3 4.2-2.3 6s.6 3.9 2.3 6"/><path d="M15.5 5c1.7 2.1 2.3 4.2 2.3 6s-.6 3.9-2.3 6"/><path d="M8.5 17h7"/><path d="M12 17v4"/></svg></span></span>
+          <h3>幼児連れソウル（0〜5歳）</h3>
+          <p>地下鉄エレベーター、光の祭りのベビーカー動線、授乳室と寒い日の屋内スポット。</p>
+          <span class="go">子どもと回る →</span>
+        </a>
+      </div>
     </div>
     <div class="quick">
       <p class="quick-lab">すぐに開く</p>
@@ -896,6 +1014,22 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
         <details class="acc-row"><summary><span class="acc-n">08</span><span class="acc-t">長距離列車は早めに予約する</span></summary><div class="acc-body"><p>2026年10月1日から、KTXのきっぷは2か月前の07:00に発売されます。<a href="https://www.letskorail.com" target="_blank" rel="noopener">Korail</a>の英語サイトはアカウント不要で、メールアドレスとパスワードだけで予約できます。</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">09</span><span class="acc-t">困ったときの番号を控えておく</span></summary><div class="acc-body"><p>1330は韓国観光ホットライン（英語・24時間）。警察は112、消防・救急は119です。</p></div></details>
         <details class="acc-row"><summary><span class="acc-n">10</span><span class="acc-t">住所は韓国語でも控えておく</span></summary><div class="acc-body"><p>タクシーの運転手、フードデリバリー、ホテルのフロントは、どこも韓国語の住所を求めます。必要になる前にメモとスクリーンショットで残しておきましょう。</p></div></details>
+      </div>
+      <div class="addr-card" id="address-card">
+        <div class="addr-head">
+          <h3>タクシー用 住所カード</h3>
+          <p>ホテルの住所を英語か韓国語で貼り付けてください。この端末の中だけで動き、オフラインでも使えて、どこにも送信されません。</p>
+        </div>
+        <label class="addr-lab" for="addr-input">ホテルの住所</label>
+        <textarea id="addr-input" class="addr-input" rows="2" placeholder="例：ソウル市中区明洞キル123" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+        <div class="addr-actions">
+          <button type="button" class="addr-btn" id="addr-copy">住所をコピー</button>
+          <span class="addr-status" id="addr-status" role="status" aria-live="polite"></span>
+        </div>
+        <div class="addr-big" id="addr-big" hidden>
+          <span class="addr-big-lab">運転手に見せる</span>
+          <p class="addr-big-text" id="addr-big-text" lang="ko"></p>
+        </div>
       </div>
     </div>
   </section>
@@ -952,7 +1086,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       <a href="privacy.html">プライバシー</a>
       <a href="terms.html">利用規約</a>
     </div>
-    <p style="margin-top:10px">Korea Trip Kit · 2026年12月21日更新</p>
+    <p style="margin-top:10px">Korea Trip Kit · 2026年12月23日更新</p>
   </div>
 </footer>
 
@@ -1064,6 +1198,26 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   }
   window.addEventListener('hashchange', openHash);
   if (location.hash) window.addEventListener('load', openHash);
+})();
+</script>
+<script id="ktk-home-2026-12-23">
+(function(){
+  var hs=document.getElementById('hero-search');
+  if(hs&&!hs.getAttribute('data-bound')){hs.setAttribute('data-bound','1');hs.addEventListener('click',function(){var b=document.getElementById('ktk-search-btn');if(b&&b.click)b.click();});}
+  var inp=document.getElementById('addr-input'),big=document.getElementById('addr-big'),bigT=document.getElementById('addr-big-text'),cp=document.getElementById('addr-copy'),st=document.getElementById('addr-status');
+  if(!inp||!big||!bigT||!cp||!st)return;
+  var L={"copied": "コピーしました", "empty": "先に住所を貼り付けてください", "fail": "コピーできませんでした — テキストを長押ししてコピーしてください"};
+  var tm=null;
+  function sync(){var v=inp.value.replace(/\r/g,'').trim();if(v){bigT.textContent=v;big.hidden=false;}else{bigT.textContent='';big.hidden=true;}}
+  function say(msg){st.textContent=msg;if(tm)clearTimeout(tm);tm=setTimeout(function(){st.textContent='';},2600);}
+  function done(ok){say(ok?L.copied:L.fail);}
+  inp.addEventListener('input',sync);sync();
+  cp.addEventListener('click',function(){
+    var v=inp.value.trim();
+    if(!v){say(L.empty);return;}
+    function fb(){var ok=false;try{inp.focus();inp.select();inp.setSelectionRange(0,v.length);ok=document.execCommand('copy');}catch(e){}done(!!ok);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(function(){done(true);},fb);}else{fb();}
+  });
 })();
 </script>
 <script src="../assets/ktk-search.js" defer></script>
