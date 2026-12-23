@@ -1160,14 +1160,10 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       "applicationCategory": "TravelApplication",
       "operatingSystem": "Any",
       "inLanguage": "ja",
+      "isAccessibleForFree": true,
       "browserRequirements": "Requires JavaScript",
       "description": "韓国の買い物レシートのVAT還付額、実質の還付率、そしてレジで還付できるのか、空港で申請するのか、免税店なのかを推定する計算ツール。",
       "dateModified": "2026-12-16",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "KRW"
-      },
       "featureList": [
         "レシートごとの還付額（ウォンとドル）",
         "価格に含まれる9.09%のVATに対する実質還付率",
@@ -1181,42 +1177,42 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is the tax refund really 10% of what I paid?",
+          "name": "税金の還付は、払った額の10%ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Korean prices include VAT, so the tax inside a KRW 100,000 receipt is KRW 9,091 (the price ÷ 11), not KRW 10,000. The refund operator then keeps an approved fee of roughly 15–34% of that. On the Global Tax Free table most receipts get 6–8% of the price back: KRW 7,000 on KRW 100,000, KRW 35,000 on KRW 500,000, KRW 75,000 on KRW 1,000,000. Only receipts of KRW 6,000,000 or more reach 90% of the VAT."
+            "text": "いいえ。韓国の価格はVAT込みなので、₩100,000のレシートに含まれる税は₩9,091（価格÷11）で、₩10,000ではありません。さらに還付事業者が、その15〜34%ほどを手数料として差し引きます。Global Tax Freeの表では、ほとんどのレシートで価格の6〜8%が戻ります。₩100,000なら₩7,000、₩500,000なら₩35,000、₩1,000,000なら₩75,000です。VATの90%が戻るのは、₩6,000,000以上のレシートだけです。"
           }
         },
         {
           "@type": "Question",
-          "name": "Can I use a photo of my passport instead of the original?",
+          "name": "パスポートの写真でも還付を受けられますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not for an immediate refund. The shop has to confirm your passport when it sells at the tax-off price, and Olive Young's English notice asks for the physical passport — a photo, a copy or a mobile ID will not do. Pay full price and take the tax-free voucher instead, but plan on carrying the original anyway: the airport kiosk reads it, and customs can ask for it with the goods."
+            "text": "即時還付では受けられません。免税価格で売るとき、店はパスポートを確認する必要があり、Olive Youngの英語の案内も原本を求めています。写真・コピー・スマホの身分証では通りません。いったん全額を払って免税の書類を受け取る方法もありますが、どちらにしても原本は持ち歩いてください。空港のキオスクも原本を読み取り、税関が商品と一緒に提示を求めることもあります。"
           }
         },
         {
           "@type": "Question",
-          "name": "What happens if one receipt is KRW 1,000,000 or more?",
+          "name": "レシート1枚が₩1,000,000以上だとどうなりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You lose the instant refund, not the refund itself. The till route only covers a single transaction ₩1,000,000未満. Pay the full price, take the voucher, and claim at the airport, which has no upper limit. It can even pay better: at the table KRW 999,999 comes back as KRW 68,000, while KRW 1,000,000 comes back as KRW 75,000."
+            "text": "即時還付が使えなくなるだけで、還付そのものは受けられます。レジでの手続きは、1回の取引が₩1,000,000未満のときだけです。全額を払って書類を受け取り、上限のない空港で申請してください。むしろ得になることもあります。表では₩999,999は₩68,000、₩1,000,000は₩75,000です。"
           }
         },
         {
           "@type": "Question",
-          "name": "I already got the refund at the till. Do I still see customs?",
+          "name": "レジで還付を受けました。それでも税関に行く必要はありますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The export still has to be confirmed. The shop files your purchase electronically, so most travellers walk straight through, but customs can select you and ask for the passport and the unused goods. Keep them sealed and, if you can, in your hand luggage. If the export is never confirmed, the refund can be taken back from your card."
+            "text": "持ち出しの確認は必要です。店が購入情報を電子的に送信しているので、多くの人はそのまま通過できますが、税関が呼び止めて、パスポートと未使用の商品の提示を求めることがあります。未開封のまま、できれば機内持ち込みの手荷物に入れておきましょう。持ち出しが確認されないと、還付分がカードから引き落とされることがあります。"
           }
         },
         {
           "@type": "Question",
-          "name": "Is duty-free cheaper than claiming the refund?",
+          "name": "免税店で買うほうが、還付を受けるより安いですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Compare the final price, not the label. A duty-free price excludes VAT and customs duty, so nothing is refunded later and there is no KRW 15,000 minimum — but downtown and online orders have to be collected at the airport after immigration. A domestic shop with a 6–8% refund can still beat it in a sale, and you leave with the item in your bag and a return option."
+            "text": "表示ではなく、最終的な支払額で比べてください。免税店の価格はVATと関税が抜かれているので、後から戻るものはなく、₩15,000の下限もありません。ただし市内店舗やオンラインの注文は、出国審査の後に空港で受け取ることになります。国内の店でもセール中なら、6〜8%の還付で免税店より安くなることはありますし、商品をその場で持ち帰れて返品もできます。"
           }
         }
       ]

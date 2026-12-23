@@ -1279,14 +1279,10 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       "applicationCategory": "TravelApplication",
       "operatingSystem": "Any",
       "inLanguage": "ja",
+      "isAccessibleForFree": true,
       "browserRequirements": "Works without JavaScript; the filter needs it",
       "description": "2026年に韓国を訪れる人が実際に必要とするアプリを、旅行の段階と3つの壁（韓国の電話番号、外国人登録証、海外発行のカード）で絞り込める一覧。",
       "dateModified": "2026-12-16",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "KRW"
-      },
       "featureList": [
         "旅行の段階（出発前・空港・韓国）で16本のアプリを絞り込み",
         "自分がぶつかっている壁（韓国の番号なし・ARCなし・海外カードのみ）で絞り込み",
@@ -1299,42 +1295,42 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can I use Korean apps without a Korean phone number?",
+          "name": "韓国の電話番号なしで、韓国のアプリは使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes for most of what a trip needs. Maps, Papago, k.ride, Uber, CatchTable Global, Shuttle, Korail and WOWPASS all work with no Korean number, and Baemin takes a guest order after a text to your home number. What fails is the resident layer: Tmoney GO, bank apps, a full Baemin account, Coupang Eats verification, and any site asking for bonin-injeung identity verification. If something asks you to choose a mobile carrier, you are on the resident path."
+            "text": "旅行に必要なもののほとんどは大丈夫です。地図、Papago、k.ride、Uber、CatchTable Global、Shuttle、Korail、WOWPASSは韓国の番号なしで動きますし、Baeminも自国の番号にSMSが届けばゲスト注文ができます。使えないのは居住者向けの層です。Tmoney GO、銀行アプリ、通常のBaeminアカウント、Coupang Eatsの本人確認、そして本人認証（본인인증）を求めるサイト全般。通信会社を選ばされたら、それは居住者向けの道です。戻って、外国人向け・ゲスト向けの選択肢を探してください。"
           }
         },
         {
           "@type": "Question",
-          "name": "Is a data eSIM enough, or do I need a Korean SIM?",
+          "name": "データeSIMで足りますか？韓国のSIMが必要ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A data eSIM is enough for maps, translation, taxis and email, and it is the cheapest option for a short trip. It cannot receive a text message, because it has no number, which matters for Kakao T sign-up, Baemin guest orders and any verification code. Either keep your home SIM active for texts or buy a voice SIM at the airport. A Korean tourist SIM with a 010 number will still usually fail bank and government identity checks."
+            "text": "地図・翻訳・タクシー・メールならデータeSIMで足り、短期旅行では一番安い選択です。できないのはSMSの受信で、番号がないためです。Kakao Tの登録、Baeminのゲスト注文、各種の認証コードで響きます。自国のSIMをSMS用に生かしておくか、空港で音声SIMを買ってください。010から始まる韓国の旅行者用SIMでも、銀行や行政の本人確認は通常通り落ちます。"
           }
         },
         {
           "@type": "Question",
-          "name": "Why won't Google Maps give me a walking route in Seoul?",
+          "name": "なぜソウルでGoogleマップの徒歩ルートが出ないのですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Google still lacks the high-precision map data it needs for turn-by-turn routes in Korea. Public transit works, place search works, and the walking leg of a transit route appears as a dotted line. Korea conditionally approved the export of 1:5,000 map data in February 2026 and confirmed in November 2026 that Google met the security conditions, and Google says walking and driving directions should launch early next year. Until then NAVER Map and KakaoMap are the walking apps."
+            "text": "韓国でのターンバイターンのルートに必要な高精度の地図データが、Googleにまだないためです。公共交通と場所の検索は動き、公共交通ルートの徒歩区間は点線で表示されます。韓国は2026年2月に5千分の1の地図データの持ち出しを条件付きで承認し、2026年11月にはGoogleが保安条件を満たしたと確認しました。Googleは徒歩と車のルートを来年前半に提供するとしています。それまでは、徒歩はNAVER MapとKakaoMapの出番です。"
           }
         },
         {
           "@type": "Question",
-          "name": "Is Tmoney GO the app for tourists?",
+          "name": "Tmoney GOは旅行者向けのアプリですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Tmoney GO is the app for Korean residents: sign-up requires Toss, KakaoBank, a mobile line in your own name or i-PIN, and the operator has said it will keep accepting only Korean-issued cards. The tourist route is the plastic T-money card from any convenience store, or Mobile T-money on an iPhone with its Foreigner button."
+            "text": "違います。Tmoney GOは韓国在住者向けのアプリで、登録にはToss、KakaoBank、本人名義の携帯回線、またはi-PINが必要です。運営は韓国発行のカードだけを受け付け続けるとしています。旅行者が使うのは、コンビニで買うプラスチックのT-moneyカードか、iPhoneのモバイルT-moneyの「Foreigner」ボタンです。ブランドが同じだけで、別物です。"
           }
         },
         {
           "@type": "Question",
-          "name": "How do I get a table at a busy restaurant in Korea?",
+          "name": "人気店の席はどうやって取りますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use CatchTable Global, the app with GLOBAL on the icon, not the Korean app. Sign up with Google, Apple, LINE or email, then look at the bottom of the restaurant page: Reserve means bookable slots, Join Remote Waitlist means you can queue from wherever you are. Deposits are paid with a card issued abroad, and cancellation terms are set by each restaurant. Many places also run a free tablet queue at the door."
+            "text": "アイコンにGLOBALとあるCatchTable Globalを使ってください。韓国版の「캐치테이블」ではありません。Google・Apple・LINE・メールで登録し、店のページの下を見ます。「Reserve」は予約枠、「Join Remote Waitlist」はどこからでも順番待ちに参加できるという意味です。デポジットは海外発行のカードで払い、キャンセル条件は店ごとに決まっています。払う前に必ず読んでください。店頭の無料のタブレット受付を併用している店も多くあります。"
           }
         }
       ]

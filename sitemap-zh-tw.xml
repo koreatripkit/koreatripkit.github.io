@@ -1,160 +1,355 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Korea Trip Kit - Chinese (Traditional) sitemap (26 URLs). Listed in sitemap-index.xml. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!-- Korea Trip Kit - Traditional Chinese sitemap (27 URLs). Listed in sitemap-index.xml. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/transit-card-picker.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/transit-card-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/transit-card-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/transit-card-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/transit-card-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/transit-card-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/transit-card-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/transit-card-picker.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/tax-refund-calculator.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/tax-refund-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/tax-refund-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/tax-refund-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/tax-refund-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/tax-refund-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/tax-refund-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/tax-refund-calculator.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/essential-apps-korea.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/essential-apps-korea.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/essential-apps-korea.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/essential-apps-korea.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/essential-apps-korea.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/essential-apps-korea.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/essential-apps-korea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/essential-apps-korea.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/incheon-layover-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/incheon-layover-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/incheon-layover-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/incheon-layover-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/incheon-layover-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/incheon-layover-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/incheon-layover-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/incheon-layover-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/esim-payment-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/esim-payment-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/esim-payment-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/esim-payment-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/esim-payment-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/esim-payment-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/esim-payment-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/esim-payment-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/booking-without-korean-phone.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/booking-without-korean-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/booking-without-korean-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/booking-without-korean-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/booking-without-korean-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/booking-without-korean-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/booking-without-korean-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/booking-without-korean-phone.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/ski-shuttle-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/ski-shuttle-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/ski-shuttle-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/ski-shuttle-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/ski-shuttle-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/ski-shuttle-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/ski-shuttle-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/ski-shuttle-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/yearend-holiday-hours-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/yearend-holiday-hours-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/yearend-holiday-hours-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/yearend-holiday-hours-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/yearend-holiday-hours-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/yearend-holiday-hours-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/winter-packing-padding-guide.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/winter-packing-padding-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/winter-packing-padding-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/winter-packing-padding-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/winter-packing-padding-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/winter-packing-padding-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/allergy-vegan-korean-food-card.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/allergy-vegan-korean-food-card.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/allergy-vegan-korean-food-card.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/allergy-vegan-korean-food-card.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/allergy-vegan-korean-food-card.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/allergy-vegan-korean-food-card.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/allergy-vegan-korean-food-card.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/allergy-vegan-korean-food-card.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/delivery-kiosk-foreign-cards-guide.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/delivery-kiosk-foreign-cards-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/delivery-kiosk-foreign-cards-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/delivery-kiosk-foreign-cards-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/delivery-kiosk-foreign-cards-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/delivery-kiosk-foreign-cards-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/delivery-kiosk-foreign-cards-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/delivery-kiosk-foreign-cards-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/ktx-bus-luggage-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/ktx-bus-luggage-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/ktx-bus-luggage-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/ktx-bus-luggage-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/ktx-bus-luggage-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/ktx-bus-luggage-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/ktx-bus-luggage-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/ktx-bus-luggage-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/pharmacy-clinic-guide.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/pharmacy-clinic-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/pharmacy-clinic-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/pharmacy-clinic-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/pharmacy-clinic-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/pharmacy-clinic-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/pharmacy-clinic-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/pharmacy-clinic-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/entry-keta-arrival-card-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/entry-keta-arrival-card-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/entry-keta-arrival-card-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/entry-keta-arrival-card-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/entry-keta-arrival-card-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/entry-keta-arrival-card-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/entry-keta-arrival-card-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/entry-keta-arrival-card-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/airport-limousine-vs-arex-guide.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/airport-limousine-vs-arex-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/airport-limousine-vs-arex-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/airport-limousine-vs-arex-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/airport-limousine-vs-arex-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/airport-limousine-vs-arex-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/airport-limousine-vs-arex-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/airport-limousine-vs-arex-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/about.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/about.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/about.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/contact.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/contact.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/privacy.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/privacy.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/terms.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/terms.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/solo-dining-ordering-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/solo-dining-ordering-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/solo-dining-ordering-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/solo-dining-ordering-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/solo-dining-ordering-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/solo-dining-ordering-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/solo-dining-ordering-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/solo-dining-ordering-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/dmz-daytrip-ktx-weekend-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/dmz-daytrip-ktx-weekend-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/dmz-daytrip-ktx-weekend-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/dmz-daytrip-ktx-weekend-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/dmz-daytrip-ktx-weekend-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/dmz-daytrip-ktx-weekend-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/dmz-daytrip-ktx-weekend-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/dmz-daytrip-ktx-weekend-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/seoul-with-toddlers-lantern-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/seoul-with-toddlers-lantern-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/seoul-with-toddlers-lantern-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/seoul-with-toddlers-lantern-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/seoul-with-toddlers-lantern-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/seoul-with-toddlers-lantern-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/seoul-with-toddlers-lantern-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/seoul-with-toddlers-lantern-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/spring-weather-cherry-blossom-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/spring-weather-cherry-blossom-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/spring-weather-cherry-blossom-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/spring-weather-cherry-blossom-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/spring-weather-cherry-blossom-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/spring-weather-cherry-blossom-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/spring-weather-cherry-blossom-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/spring-weather-cherry-blossom-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/korea-10-12-day-itinerary-jeju-idp-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/korea-10-12-day-itinerary-jeju-idp-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/korea-10-12-day-itinerary-jeju-idp-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/korea-10-12-day-itinerary-jeju-idp-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/korea-10-12-day-itinerary-jeju-idp-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/korea-10-12-day-itinerary-jeju-idp-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/korea-10-12-day-itinerary-jeju-idp-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/korea-10-12-day-itinerary-jeju-idp-guide.html"/>
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/glasses-contacts-photo-studio-korea-guide.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/glasses-contacts-photo-studio-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/glasses-contacts-photo-studio-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/glasses-contacts-photo-studio-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/glasses-contacts-photo-studio-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/glasses-contacts-photo-studio-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/glasses-contacts-photo-studio-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/glasses-contacts-photo-studio-korea-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/zh-tw/departure-day-checklist-guide.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/departure-day-checklist-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/departure-day-checklist-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/departure-day-checklist-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/departure-day-checklist-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/departure-day-checklist-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
   </url>
 </urlset>
