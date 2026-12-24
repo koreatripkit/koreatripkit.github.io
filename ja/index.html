@@ -725,6 +725,12 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   .addr-big{padding:11px 12px}
   .addr-big-text{font-size:26px;line-height:1.35}
 }
+.sbadge{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:750;letter-spacing:.01em;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap;line-height:1.25}
+.s-spring{color:#BE185D;background:#FDF2F8;border-color:#FBCFE8}
+.s-summer{color:#B45309;background:#FFFBEB;border-color:#FDE68A}
+.s-autumn{color:#C2410C;background:#FFF7ED;border-color:#FED7AA}
+.s-winter{color:#1D4ED8;background:#EFF6FF;border-color:#BFDBFE}
+@media (max-width:640px){.sbadge{font-size:9.5px;padding:2px 6px}}
 </style>
 </head>
 <body>
@@ -801,7 +807,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   <div class="wrap tools" id="tools">
     <div class="tools-head">
       <h2>旅の段階からツールを選ぶ</h2>
-      <p>出発前から帰国まで6つの段階。どれもタップですぐ開け、スマホで動き、アカウントは要りません。</p>
+      <p>出発前から帰国まで7つの段階。どれもタップですぐ開け、スマホで動き、アカウントは要りません。</p>
     </div>
     <div class="stage" id="before-you-fly" role="group" aria-labelledby="before-you-fly-title">
       <div class="stage-head">
@@ -829,12 +835,6 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
           <h3>eSIMと海外カード</h3>
           <p>010番号が残るeSIMと、カードが断られたときの対処。</p>
           <span class="go">開く →</span>
-        </a>
-        <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span></span>
-          <h3>10〜12日周遊と済州IDP</h3>
-          <p>ソウル・慶州・釜山・済州をKTXと国内線で。運賃、移動の実時間、荷物、済州レンタカーに必要な三つの書類。</p>
-          <span class="go">ルートを組む →</span>
         </a>
       </div>
     </div>
@@ -935,40 +935,81 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
           <p>無料の視力検査と即日メガネ、店頭で買えるコンタクトレンズ、そしてK-ETA・ビザ・履歴書用写真の正しい撮り方。</p>
           <span class="go">作ってもらう →</span>
         </a>
+        <a class="tool" href="muslim-halal-korea-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M17.4 14.8a6.6 6.6 0 1 1-7.4-9.6 5.2 5.2 0 1 0 7.4 9.6z"/><path d="M18.9 5.4l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span></span>
+          <h3>ムスリム・ハラール旅行</h3>
+          <p>梨泰院、明洞、釜山、済州、ハラール表示、祈祷室、食卓で見せるカード。</p>
+          <span class="go">ハラールを探す →</span>
+        </a>
+        <a class="tool" href="seoul-late-night-food-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M19.6 14.6A8 8 0 0 1 9.4 4.4a8.2 8.2 0 1 0 10.2 10.2z"/><path d="M17 4.2v2.2M15.9 5.3h2.2" opacity=".6"/></svg></span></span>
+          <h3>ソウル深夜グルメ</h3>
+          <p>弘大・明洞・東大門・鍾路の真夜中以降、終電とNバス。</p>
+          <span class="go">夜食を探す →</span>
+        </a>
       </div>
     </div>
-    <div class="stage" id="seasons-special-trips" role="group" aria-labelledby="seasons-special-trips-title">
+        <div class="stage" id="by-season" role="group" aria-labelledby="by-season-title">
       <div class="stage-head">
         <span class="stage-num" aria-hidden="true">5</span>
         <div class="stage-copy">
-          <h3 class="stage-title" id="seasons-special-trips-title">季節・特別な旅</h3>
-          <p class="stage-sub">防寒具、スキー、年末年始の休業、桜、DMZ、幼児連れの旅。</p>
+          <h3 class="stage-title" id="by-season-title">季節から選ぶ</h3>
+          <p class="stage-sub">春の桜、夏の梅雨、秋の紅葉、冬の防寒——季節ごとに必要な準備。</p>
         </div>
       </div>
       <div class="tool-grid">
+        <a class="tool" href="spring-weather-cherry-blossom-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span><span class="sbadge s-spring">🌸 春</span></span>
+          <h3>春の天気と桜</h3>
+          <p>3〜4月の気温と重ね着、ソウル・釜山・鎮海・慶州・済州の桜開花、黄砂と微細粉塵を避ける計画の立て方。</p>
+          <span class="go">春の旅を計画 →</span>
+        </a>
+        <a class="tool" href="summer-monsoon-typhoon-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4.1"/><path d="M12 3.2v2.1M12 18.7v2.1M3.2 12h2.1M18.7 12h2.1M5.8 5.8l1.5 1.5M16.7 16.7l1.5 1.5M18.2 5.8l-1.5 1.5M7.3 16.7l-1.5 1.5"/></svg></span><span class="sbadge s-summer">☀️ 夏</span></span>
+          <h3>韓国 夏ガイド（6〜8月）</h3>
+          <p>梅雨の時期、台風と欠航時の対処、暑さと屋内ルート。</p>
+          <span class="go">夏の計画 →</span>
+        </a>
+        <a class="tool" href="autumn-foliage-chuseok-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 19c2.5-6.2 6.4-10.6 13.5-13.5-1 6.5-4.6 11-11 12.4"/><path d="M5 19l5.4-5.4"/><path d="M14.6 8.2l1.2 1.2M11.2 11.1l1 1"/></svg></span><span class="sbadge s-autumn">🍁 秋</span></span>
+          <h3>韓国 秋ガイド（9〜11月）</h3>
+          <p>紅葉の見ごろ、チュソク2027の日程、予約のしかた、秋のルート。</p>
+          <span class="go">秋の計画 →</span>
+        </a>
         <a class="tool" href="winter-packing-padding-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span></span>
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span><span class="sbadge s-winter">❄️ 冬</span></span>
           <h3>冬の服装とパディング</h3>
           <p>-8度のための三層、95/100/105の意味、明洞・弘大で원8万〜23万のロングパディング。</p>
           <span class="go">-8度の支度をする →</span>
         </a>
         <a class="tool" href="ski-shuttle-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span></span>
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span><span class="sbadge s-winter">❄️ 冬</span></span>
           <h3>スキーシャトル</h3>
           <p>ビバルディ・龍平・ハイワン・エリシアンへ車なしで。予約できるシャトル、KTX、雪の上の一日の費用。</p>
           <span class="go">スキーの一日を組む →</span>
         </a>
         <a class="tool" href="yearend-holiday-hours-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span></span>
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span><span class="sbadge s-winter">❄️ 冬</span></span>
           <h3>年末年始の営業時間</h3>
           <p>12月25日と1月1日に閉まる場所、普信閣の鐘、光の祭り、07:47の日の出。</p>
           <span class="go">営業時間を見る →</span>
         </a>
-        <a class="tool" href="spring-weather-cherry-blossom-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span></span>
-          <h3>春の天気と桜</h3>
-          <p>3〜4月の気温と重ね着、ソウル・釜山・鎮海・慶州・済州の桜開花、黄砂と微細粉塵を避ける計画の立て方。</p>
-          <span class="go">春の旅を計画 →</span>
+      </div>
+    </div>
+    <div class="stage" id="by-trip-type" role="group" aria-labelledby="by-trip-type-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">6</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="by-trip-type-title">旅のタイプから選ぶ</h3>
+          <p class="stage-sub">DMZ、10〜12日のルート、幼児連れの旅。</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span></span>
+          <h3>10〜12日周遊と済州IDP</h3>
+          <p>ソウル・慶州・釜山・済州をKTXと国内線で。運賃、移動の実時間、荷物、済州レンタカーに必要な三つの書類。</p>
+          <span class="go">ルートを組む →</span>
         </a>
         <a class="tool" href="dmz-daytrip-ktx-weekend-guide.html">
           <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span></span>
@@ -984,9 +1025,9 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
         </a>
       </div>
     </div>
-    <div class="stage" id="before-you-leave" role="group" aria-labelledby="before-you-leave-title">
+<div class="stage" id="before-you-leave" role="group" aria-labelledby="before-you-leave-title">
       <div class="stage-head">
-        <span class="stage-num" aria-hidden="true">6</span>
+        <span class="stage-num" aria-hidden="true">7</span>
         <div class="stage-copy">
           <h3 class="stage-title" id="before-you-leave-title">帰る前に</h3>
           <p class="stage-sub">カードの残高を戻し、税金還付と免税品を済ませ、フライト時刻から逆算する。</p>

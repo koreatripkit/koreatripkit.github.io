@@ -701,6 +701,12 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   .addr-big{padding:11px 12px}
   .addr-big-text{font-size:26px;line-height:1.35}
 }
+.sbadge{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:750;letter-spacing:.01em;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap;line-height:1.25}
+.s-spring{color:#BE185D;background:#FDF2F8;border-color:#FBCFE8}
+.s-summer{color:#B45309;background:#FFFBEB;border-color:#FDE68A}
+.s-autumn{color:#C2410C;background:#FFF7ED;border-color:#FED7AA}
+.s-winter{color:#1D4ED8;background:#EFF6FF;border-color:#BFDBFE}
+@media (max-width:640px){.sbadge{font-size:9.5px;padding:2px 6px}}
 </style>
 </head>
 <body>
@@ -777,7 +783,7 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
   <div class="wrap tools" id="tools">
     <div class="tools-head">
       <h2>Chọn công cụ theo chặng đường</h2>
-      <p>Sáu chặng, từ trước khi bay đến ngày về. Mỗi công cụ mở trong một lần chạm, chạy trên điện thoại và không cần tài khoản.</p>
+      <p>Bảy chặng, từ trước khi bay đến ngày về. Mỗi công cụ mở trong một lần chạm, chạy trên điện thoại và không cần tài khoản.</p>
     </div>
     <div class="stage" id="before-you-fly" role="group" aria-labelledby="before-you-fly-title">
       <div class="stage-head">
@@ -805,12 +811,6 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
           <h3>eSIM &amp; thẻ nước ngoài</h3>
           <p>eSIM nào giữ số 010, và cách xử lý khi thẻ bị từ chối.</p>
           <span class="go">Mở →</span>
-        </a>
-        <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span></span>
-          <h3>Lịch trình 10–12 ngày &amp; IDP Jeju</h3>
-          <p>Seoul, Gyeongju, Busan và Jeju bằng KTX và máy bay — giá vé, thời gian di chuyển, hành lý, và ba loại giấy tờ cần để thuê xe ở Jeju.</p>
-          <span class="go">Dựng lộ trình →</span>
         </a>
       </div>
     </div>
@@ -911,40 +911,81 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
           <p>Đo mắt miễn phí và kính làm trong ngày, mua kính áp tròng tại quầy, và ảnh hộ chiếu, visa hoặc CV được chỉnh sửa đúng cách.</p>
           <span class="go">Đi làm ngay →</span>
         </a>
+        <a class="tool" href="muslim-halal-korea-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M17.4 14.8a6.6 6.6 0 1 1-7.4-9.6 5.2 5.2 0 1 0 7.4 9.6z"/><path d="M18.9 5.4l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span></span>
+          <h3>Du lịch Hồi giáo &amp; halal</h3>
+          <p>Itaewon, Myeongdong, Busan, Jeju, nhãn halal, phòng cầu nguyện và thẻ gọi món.</p>
+          <span class="go">Tìm món halal →</span>
+        </a>
+        <a class="tool" href="seoul-late-night-food-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M19.6 14.6A8 8 0 0 1 9.4 4.4a8.2 8.2 0 1 0 10.2 10.2z"/><path d="M17 4.2v2.2M15.9 5.3h2.2" opacity=".6"/></svg></span></span>
+          <h3>Ăn khuya ở Seoul</h3>
+          <p>Hongdae, Myeongdong, Dongdaemun, Jongno sau nửa đêm, chuyến tàu cuối và xe buýt N.</p>
+          <span class="go">Ăn khuya →</span>
+        </a>
       </div>
     </div>
-    <div class="stage" id="seasons-special-trips" role="group" aria-labelledby="seasons-special-trips-title">
+        <div class="stage" id="by-season" role="group" aria-labelledby="by-season-title">
       <div class="stage-head">
         <span class="stage-num" aria-hidden="true">5</span>
         <div class="stage-copy">
-          <h3 class="stage-title" id="seasons-special-trips-title">Theo mùa &amp; chuyến đi đặc biệt</h3>
-          <p class="stage-sub">Đồ chống lạnh, ngày trượt tuyết, lịch đóng cửa cuối năm, hoa anh đào, DMZ và đi với trẻ nhỏ.</p>
+          <h3 class="stage-title" id="by-season-title">Theo mùa</h3>
+          <p class="stage-sub">Hoa anh đào mùa xuân, mưa mùa hè, lá thu và đồ mùa đông — mỗi mùa cần chuẩn bị gì.</p>
         </div>
       </div>
       <div class="tool-grid">
+        <a class="tool" href="spring-weather-cherry-blossom-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span><span class="sbadge s-spring">🌸 Xuân</span></span>
+          <h3>Thời tiết mùa xuân &amp; hoa anh đào</h3>
+          <p>Nhiệt độ tháng 3–4, cách mặc nhiều lớp, thời điểm hoa nở ở Seoul, Busan, Jinhae, Gyeongju và Jeju, và cách tránh bụi vàng.</p>
+          <span class="go">Lên kế hoạch mùa xuân →</span>
+        </a>
+        <a class="tool" href="summer-monsoon-typhoon-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4.1"/><path d="M12 3.2v2.1M12 18.7v2.1M3.2 12h2.1M18.7 12h2.1M5.8 5.8l1.5 1.5M16.7 16.7l1.5 1.5M18.2 5.8l-1.5 1.5M7.3 16.7l-1.5 1.5"/></svg></span><span class="sbadge s-summer">☀️ Hè</span></span>
+          <h3>Cẩm nang mùa hè Hàn Quốc (tháng 6–8)</h3>
+          <p>Mốc mùa mưa, bão và hủy chuyến, nắng nóng và lịch trình trong nhà.</p>
+          <span class="go">Lên kế hoạch mùa hè →</span>
+        </a>
+        <a class="tool" href="autumn-foliage-chuseok-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 19c2.5-6.2 6.4-10.6 13.5-13.5-1 6.5-4.6 11-11 12.4"/><path d="M5 19l5.4-5.4"/><path d="M14.6 8.2l1.2 1.2M11.2 11.1l1 1"/></svg></span><span class="sbadge s-autumn">🍁 Thu</span></span>
+          <h3>Cẩm nang mùa thu Hàn Quốc (tháng 9–11)</h3>
+          <p>Thời điểm lá đẹp, ngày Chuseok 2027, cách đặt vé và tuyến mùa thu.</p>
+          <span class="go">Lên kế hoạch mùa thu →</span>
+        </a>
         <a class="tool" href="winter-packing-padding-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span></span>
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9.1 3.6L12 6l2.9-2.4 4.1 2.7-2.1 3.2v10.9H7.1V9.5L5 6.3z"/><path d="M12 6.6v13.8M10.4 9.4h3.2"/></svg></span><span class="sbadge s-winter">❄️ Đông</span></span>
           <h3>Đồ đông và áo phao</h3>
           <p>Ba lớp cho -8°C, size 95/100/105 nghĩa là gì, áo phao dài ₩80.000-230.000 ở Myeongdong hay Hongdae.</p>
           <span class="go">Chuẩn bị đồ đông →</span>
         </a>
         <a class="tool" href="ski-shuttle-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span></span>
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2.75 19.25h18.5"/><path d="M3.75 19.25l5.1-8.2 3.3 4.4 2.6-3.4 4.5 7.2"/><circle cx="17.2" cy="6.4" r="1.9"/></svg></span><span class="sbadge s-winter">❄️ Đông</span></span>
           <h3>Xe đưa đón trượt tuyết</h3>
           <p>Vivaldi, Yongpyong, High1 và Elysian từ Seoul: xe đặt được, KTX và chi phí một ngày trên tuyết.</p>
           <span class="go">Lên kế hoạch →</span>
         </a>
         <a class="tool" href="yearend-holiday-hours-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span></span>
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10.2h18"/><circle cx="12" cy="15.4" r="1.6"/></svg></span><span class="sbadge s-winter">❄️ Đông</span></span>
           <h3>Giờ mở cửa lễ Tết</h3>
           <p>Ngày 25/12 và 01/01 chỗ nào đóng, chuông Bosingak, lễ đèn lồng và bình minh 07:47.</p>
           <span class="go">Xem giờ mở cửa →</span>
         </a>
-        <a class="tool" href="spring-weather-cherry-blossom-guide.html">
-          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9c0-3.3 1-5.4 2.6-5.4s2.2 2.6-.5 4.6"/><path d="M14 10.8c3.1 1 5.1 2.3 4.8 3.9s-3.1 1.5-4.6-1.1"/><path d="M13.7 13.2c1.5 3 1.7 5.3.2 6s-3-1.5-1.7-4.7"/><path d="M10.3 13.2c-3 1.5-5.3 1.7-6 .2s1.5-3 4.7-1.7"/><path d="M10 10.8c-1-3.1-2.3-5.1-3.9-4.8s-1.5 3.1 1.1 4.6"/></svg></span></span>
-          <h3>Thời tiết mùa xuân &amp; hoa anh đào</h3>
-          <p>Nhiệt độ tháng 3–4, cách mặc nhiều lớp, thời điểm hoa nở ở Seoul, Busan, Jinhae, Gyeongju và Jeju, và cách tránh bụi vàng.</p>
-          <span class="go">Lên kế hoạch mùa xuân →</span>
+      </div>
+    </div>
+    <div class="stage" id="by-trip-type" role="group" aria-labelledby="by-trip-type-title">
+      <div class="stage-head">
+        <span class="stage-num" aria-hidden="true">6</span>
+        <div class="stage-copy">
+          <h3 class="stage-title" id="by-trip-type-title">Theo kiểu chuyến đi</h3>
+          <p class="stage-sub">DMZ, lộ trình 10–12 ngày và đi cùng trẻ nhỏ.</p>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <a class="tool" href="korea-10-12-day-itinerary-jeju-idp-guide.html">
+          <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="5.5" cy="6" r="1.9"/><path d="M7.4 6h4.6a2.6 2.6 0 0 1 0 5.2h-1.4a2.6 2.6 0 0 0 0 5.2h4.6"/><circle cx="18.5" cy="18.4" r="1.9"/><path d="M4 19.5l4.5-3.6M15.5 8.2L20 4.5"/></svg></span></span>
+          <h3>Lịch trình 10–12 ngày &amp; IDP Jeju</h3>
+          <p>Seoul, Gyeongju, Busan và Jeju bằng KTX và máy bay — giá vé, thời gian di chuyển, hành lý, và ba loại giấy tờ cần để thuê xe ở Jeju.</p>
+          <span class="go">Dựng lộ trình →</span>
         </a>
         <a class="tool" href="dmz-daytrip-ktx-weekend-guide.html">
           <span class="tool-top"><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4.4" y="3.6" width="15.2" height="14" rx="3.2"/><path d="M4.4 10.8h15.2"/><path d="M8.8 20.4L10.4 17.6M15.2 20.4l-1.6-2.8"/><circle cx="8.4" cy="14" r=".9" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14" r=".9" fill="currentColor" stroke="none"/><path d="M8 6.6h8"/></svg></span></span>
@@ -960,9 +1001,9 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
         </a>
       </div>
     </div>
-    <div class="stage" id="before-you-leave" role="group" aria-labelledby="before-you-leave-title">
+<div class="stage" id="before-you-leave" role="group" aria-labelledby="before-you-leave-title">
       <div class="stage-head">
-        <span class="stage-num" aria-hidden="true">6</span>
+        <span class="stage-num" aria-hidden="true">7</span>
         <div class="stage-copy">
           <h3 class="stage-title" id="before-you-leave-title">Trước khi rời đi</h3>
           <p class="stage-sub">Hoàn số dư thẻ, nhận hoàn thuế, lấy hàng miễn thuế và tính ngược từ giờ bay.</p>

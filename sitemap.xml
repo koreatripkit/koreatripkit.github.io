@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Korea Trip Kit - 162 URLs: 6 languages x 27 pages, with hreflang alternates. -->
+<!-- Korea Trip Kit - 186 URLs: 6 languages x 31 pages, with hreflang alternates. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://koreatripkit.github.io/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/"/>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/yearend-holiday-hours-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
@@ -120,7 +120,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/winter-packing-padding-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
@@ -353,8 +353,60 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
   </url>
   <url>
+    <loc>https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/muslim-halal-korea-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/seoul-late-night-food-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+  </url>
+  <url>
     <loc>https://koreatripkit.github.io/ja/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/"/>
@@ -458,7 +510,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/ja/yearend-holiday-hours-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
@@ -471,7 +523,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/ja/winter-packing-padding-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
@@ -704,8 +756,60 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
   </url>
   <url>
+    <loc>https://koreatripkit.github.io/ja/summer-monsoon-typhoon-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/ja/autumn-foliage-chuseok-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/ja/muslim-halal-korea-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/ja/seoul-late-night-food-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+  </url>
+  <url>
     <loc>https://koreatripkit.github.io/zh-cn/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/"/>
@@ -809,7 +913,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-cn/yearend-holiday-hours-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
@@ -822,7 +926,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-cn/winter-packing-padding-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
@@ -1055,8 +1159,60 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
   </url>
   <url>
+    <loc>https://koreatripkit.github.io/zh-cn/summer-monsoon-typhoon-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/zh-cn/autumn-foliage-chuseok-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/zh-cn/muslim-halal-korea-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/zh-cn/seoul-late-night-food-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+  </url>
+  <url>
     <loc>https://koreatripkit.github.io/zh-tw/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/"/>
@@ -1160,7 +1316,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/yearend-holiday-hours-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
@@ -1173,7 +1329,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/zh-tw/winter-packing-padding-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
@@ -1406,8 +1562,60 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
   </url>
   <url>
+    <loc>https://koreatripkit.github.io/zh-tw/summer-monsoon-typhoon-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/zh-tw/autumn-foliage-chuseok-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/zh-tw/muslim-halal-korea-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/zh-tw/seoul-late-night-food-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+  </url>
+  <url>
     <loc>https://koreatripkit.github.io/vi/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/"/>
@@ -1511,7 +1719,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/vi/yearend-holiday-hours-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
@@ -1524,7 +1732,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/vi/winter-packing-padding-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
@@ -1757,8 +1965,60 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
   </url>
   <url>
+    <loc>https://koreatripkit.github.io/vi/summer-monsoon-typhoon-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/vi/autumn-foliage-chuseok-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/vi/muslim-halal-korea-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/vi/seoul-late-night-food-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+  </url>
+  <url>
     <loc>https://koreatripkit.github.io/th/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/"/>
@@ -1862,7 +2122,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/th/yearend-holiday-hours-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/yearend-holiday-hours-guide.html"/>
@@ -1875,7 +2135,7 @@
   </url>
   <url>
     <loc>https://koreatripkit.github.io/th/winter-packing-padding-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/winter-packing-padding-guide.html"/>
@@ -2106,5 +2366,57 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/departure-day-checklist-guide.html"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/departure-day-checklist-guide.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/departure-day-checklist-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/th/summer-monsoon-typhoon-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/summer-monsoon-typhoon-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/summer-monsoon-typhoon-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/th/autumn-foliage-chuseok-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/autumn-foliage-chuseok-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/autumn-foliage-chuseok-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/th/muslim-halal-korea-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/muslim-halal-korea-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/muslim-halal-korea-guide.html"/>
+  </url>
+  <url>
+    <loc>https://koreatripkit.github.io/th/seoul-late-night-food-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatripkit.github.io/ja/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatripkit.github.io/zh-tw/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatripkit.github.io/zh-cn/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://koreatripkit.github.io/vi/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://koreatripkit.github.io/th/seoul-late-night-food-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatripkit.github.io/seoul-late-night-food-guide.html"/>
   </url>
 </urlset>
