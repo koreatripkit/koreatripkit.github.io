@@ -800,6 +800,37 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       document.head.appendChild(script);
   })();
 </script>
+<style id="ktk-nav-2026-12-24">
+/* ===== top nav 1안 (2026-12-24): seven key entries, always one scrollable line ===== */
+.site-header .site-nav{
+  display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-start;
+  gap:8px;margin:0;padding:9px 0 10px;border-top:1px solid var(--line);
+  overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;
+  font-size:14px;font-weight:600;letter-spacing:-.01em;line-height:1;
+  -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 22px),rgba(0,0,0,.35) 100%);
+  mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 22px),rgba(0,0,0,.35) 100%);
+}
+.site-header .site-nav::-webkit-scrollbar{display:none;width:0;height:0}
+.site-header .site-nav a{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  min-height:36px;margin:0;padding:0 14px;white-space:nowrap;line-height:1;
+  color:#475569;background:#fff;border:1px solid var(--line);border-radius:999px;
+  font-size:inherit;font-weight:600;letter-spacing:-.01em;text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:border-color .14s ease,background-color .14s ease,color .14s ease;
+}
+.site-header .site-nav a:hover{color:var(--ink);border-color:var(--line-2)}
+.site-header .site-nav a.on,
+.site-header .site-nav a[aria-current="page"]{color:var(--ink);border-color:#2563EB;background:#EFF6FF;font-weight:700}
+.site-header .site-nav a:focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+@media (max-width:640px){
+  .site-header .site-nav{gap:6px;padding:8px 0 9px;font-size:12.5px;
+    -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 18px),rgba(0,0,0,.4) 100%);
+    mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 18px),rgba(0,0,0,.4) 100%);}
+  .site-header .site-nav a{min-height:32px;padding:0 11px;font-size:inherit}
+}
+</style>
 </head>
 <body>
 
@@ -817,22 +848,13 @@ summary:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius
       </div>
     </div>
     <nav class="site-nav" aria-label="เว็บไซต์">
-      <a href="./">หน้าแรก</a>
-      <a href="transit-card-picker.html" class="on" aria-current="page">บัตร</a>
+      <a href="./">เครื่องมือทั้งหมด</a>
+      <a href="airport-limousine-vs-arex-guide.html">สนามบิน</a>
+      <a href="transit-card-picker.html" class="on" aria-current="page">บัตรโดยสาร</a>
       <a href="tax-refund-calculator.html">คืนภาษี</a>
       <a href="essential-apps-korea.html">แอป</a>
-      <a href="incheon-layover-guide.html">ต่อเครื่อง</a>
-      <a href="esim-payment-guide.html">eSIM</a>
-      <a href="booking-without-korean-phone.html">การจอง</a>
-      <a href="ski-shuttle-guide.html">สกี</a>
-      <a href="yearend-holiday-hours-guide.html">วันหยุด</a>
-      <a href="winter-packing-padding-guide.html">เสื้อหนาว</a>
-      <a href="allergy-vegan-korean-food-card.html">การ์ดอาหาร</a>
-      <a href="delivery-kiosk-foreign-cards-guide.html">เดลิเวอรี</a>
-      <a href="ktx-bus-luggage-guide.html">KTX &amp; สัมภาระ</a>
-      <a href="pharmacy-clinic-guide.html">ร้านยา</a>
-      <a href="entry-keta-arrival-card-guide.html">เข้าเมือง &amp; K-ETA</a>
-      <a href="airport-limousine-vs-arex-guide.html">รถบัสหรือ AREX</a>
+      <a href="allergy-vegan-korean-food-card.html">อาหาร</a>
+      <a href="departure-day-checklist-guide.html">ขาออก</a>
     </nav>
   </div>
 </header>
