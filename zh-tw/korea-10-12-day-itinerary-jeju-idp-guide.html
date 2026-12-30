@@ -486,6 +486,7 @@ small{font-size:14px;line-height:1.6}
 .route code{font-size:12.5px;background:var(--wash);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)}
 .msgbox{border:1px solid var(--line);border-radius:10px;background:var(--wash);padding:14px 16px;font-size:14px;line-height:1.6;color:var(--ink);white-space:pre-line;margin:14px 0 0}
 .cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cards-2x2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;text-decoration:none;border-bottom-width:1px}
 .gcard:hover{border-color:var(--line-2);box-shadow:0 10px 28px -20px rgba(15,23,42,.45)}
 .gcard .k{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px}
@@ -494,7 +495,7 @@ small{font-size:14px;line-height:1.6}
 .gcard .go{margin-top:auto;font-size:13.5px;font-weight:650;color:var(--blue-ink)}
 .lead-in{font-size:16px;line-height:1.6;color:var(--body);max-width:70ch;margin:0 0 18px}
 @media (max-width:900px){
-  .two-col,.routes,.cards-3{grid-template-columns:1fr}
+  .two-col,.routes,.cards-3,.cards-2x2{grid-template-columns:1fr}
   .cards-3{gap:10px}
 }
 /* ===== at-a-glance summary, jump chips, mobile folds ===== */
@@ -891,6 +892,8 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
     </div>
   </div>
 <div class="wrap"><div class="glance"><div class="ghead"><b>先看結論</b><span>2026 年 12 月 21 日確認</span></div><ul><li><b>環線：</b>首爾5晚→慶州2→釜山2→濟州3＝11晚12天。10天版是首爾4、慶州1、釜山2、濟州2（9晚）。</li><li><b>2026年9月1日合併後的KTX：</b>首爾–慶州 ₩44,500（1小時58分–2小時20分）、慶州–釜山 ₩10,100（27–36分）、釜山–首爾 ₩54,400（2小時18分–2小時40分）。車票開放2個月前的07:00。</li><li><b>慶州站離王陵區西邊10公里。</b>搭公車50／51（約20分，₩1,450）或計程車（₩15,000–18,000）；客運站就在 Hwangnidan-gil 旁邊。</li><li><b>釜山（金海）→濟州：</b>約1小時，單程 ₩40,000–120,000（依日期）。濟州沒有鐵路。濟州–金浦1小時10分。</li><li><b>濟州租車：</b>21歲以上、駕照持有滿1年（部分車款23、26、30歲以上）；帶護照、本國駕照、紙本IDP（1949日內瓦或1968維也納公約小冊、B類）的正本，加上租車人本人的信用卡。</li><li><b>不能租：</b>中國大陸、墨西哥、印尼、哥倫比亞駕照；塑膠卡式IDP；翻譯駕照、只有歐盟駕照、線上「IDL」。美國人只能用AAA或AATA。</li></ul><div class="gscroll"><table><thead><tr><th>停留</th><th>晚數</th><th>下一段</th><th>成人票價</th></tr></thead><tbody><tr><td>首爾</td><td>5</td><td>KTX首爾站→慶州，1小時58分–2小時20分</td><td>₩44,500</td></tr><tr><td>慶州</td><td>2</td><td>KTX→釜山，27–36分</td><td>₩10,100</td></tr><tr><td>釜山</td><td>2</td><td>金海→濟州 班機約1小時</td><td>₩40,000–120,000</td></tr><tr><td>濟州</td><td>3</td><td>濟州→金浦 1小時10分，或仁川</td><td>₩40,000–120,000</td></tr></tbody></table></div></div></div>
+<div class="wrap"><div class="note"><p><b>手機裡：</b>這條環線靠幾個 App —— KTX 座位用 Korail+，步行和大眾運輸路線查 NAVER Map，叫車用 Kakao T 或 Uber（兩者在濟州島上都能用），地鐵和公車用 T-money。哪些 App 沒有韓國號碼、ARC 或韓國卡也能打開，出發前要裝好什麼，都在<a href="essential-apps-korea.html">必備 App 與驗證門檻</a>。</p></div></div>
+
 <section id="route">
     <div class="wrap">
       <div class="sec-head"><h2>路線：為什麼是首爾→慶州→釜山→濟州</h2><p>一個方向、不走回頭路，最後在島上放慢腳步。</p></div>
@@ -949,10 +952,11 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
 <section id="related">
     <div class="wrap">
       <div class="sec-head"><h2>接下來讀</h2></div>
-      <div class="cards-3">
+      <div class="cards-3 cards-2x2">
         <a class="gcard" href="ktx-bus-luggage-guide.html"><span class="k">列車與置物櫃</span><h4>KTX、高速巴士與行李</h4><p>用海外卡訂票、T-Locker與當日行李配送。</p><span class="go">開啟 →</span></a>
         <a class="gcard" href="airport-limousine-vs-arex-guide.html"><span class="k">機場到首爾</span><h4>仁川機場到首爾：AREX還是機場巴士</h4><p>票價、首末班車與買票方式。</p><span class="go">開啟 →</span></a>
         <a class="gcard" href="dmz-daytrip-ktx-weekend-guide.html"><span class="k">週末小旅行</span><h4>DMZ、板門店現況與KTX週末1泊2日</h4><p>KTX 1泊2日與2027年坡州DMZ行程。</p><span class="go">開啟 →</span></a>
+        <a class="gcard" href="essential-apps-korea.html"><span class="k">手機裡</span><h4>必備 App 與驗證門檻</h4><p>沒有韓國號碼、ARC或韓國卡也能打開的 App，以及出發前要裝好的東西。</p><span class="go">開啟 →</span></a>
       </div>
     </div>
   </section>

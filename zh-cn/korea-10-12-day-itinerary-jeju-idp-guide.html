@@ -486,6 +486,7 @@ small{font-size:14px;line-height:1.6}
 .route code{font-size:12.5px;background:var(--wash);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)}
 .msgbox{border:1px solid var(--line);border-radius:10px;background:var(--wash);padding:14px 16px;font-size:14px;line-height:1.6;color:var(--ink);white-space:pre-line;margin:14px 0 0}
 .cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cards-2x2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;text-decoration:none;border-bottom-width:1px}
 .gcard:hover{border-color:var(--line-2);box-shadow:0 10px 28px -20px rgba(15,23,42,.45)}
 .gcard .k{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px}
@@ -494,7 +495,7 @@ small{font-size:14px;line-height:1.6}
 .gcard .go{margin-top:auto;font-size:13.5px;font-weight:650;color:var(--blue-ink)}
 .lead-in{font-size:16px;line-height:1.6;color:var(--body);max-width:70ch;margin:0 0 18px}
 @media (max-width:900px){
-  .two-col,.routes,.cards-3{grid-template-columns:1fr}
+  .two-col,.routes,.cards-3,.cards-2x2{grid-template-columns:1fr}
   .cards-3{gap:10px}
 }
 /* ===== at-a-glance summary, jump chips, mobile folds ===== */
@@ -891,6 +892,8 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
     </div>
   </div>
 <div class="wrap"><div class="glance"><div class="ghead"><b>先看结论</b><span>2026 年 12 月 21 日确认</span></div><ul><li><b>环线：</b>首尔5晚→庆州2→釜山2→济州3＝11晚12天。10天版是首尔4、庆州1、釜山2、济州2（9晚）。</li><li><b>2026年9月1日合并后的KTX：</b>首尔–庆州 ₩44,500（1小时58分–2小时20分）、庆州–釜山 ₩10,100（27–36分）、釜山–首尔 ₩54,400（2小时18分–2小时40分）。车票在2个月前07:00开放。</li><li><b>庆州站离王陵区西边10公里。</b>坐公交50／51（约20分，₩1,450）或出租车（₩15,000–18,000）；客运站就在Hwangnidan-gil旁边。</li><li><b>釜山（金海）→济州：</b>约1小时，单程₩40,000–120,000（看日期）。济州没有铁路。济州–金浦1小时10分。</li><li><b>济州租车：</b>21岁以上、驾照持有满1年（部分车型23、26、30岁以上）；带护照、本国驾照、纸质IDP（1949日内瓦或1968维也纳公约小册、B类）的原件，加上租车人本人的信用卡。</li><li><b>不能租：</b>中国大陆、墨西哥、印尼、哥伦比亚驾照；塑料卡式IDP；翻译驾照、只有欧盟驾照、线上「IDL」。美国人只能用AAA或AATA。</li></ul><div class="gscroll"><table><thead><tr><th>停留</th><th>晚数</th><th>下一段</th><th>成人票价</th></tr></thead><tbody><tr><td>首尔</td><td>5</td><td>KTX首尔站→庆州，1小时58分–2小时20分</td><td>₩44,500</td></tr><tr><td>庆州</td><td>2</td><td>KTX→釜山，27–36分</td><td>₩10,100</td></tr><tr><td>釜山</td><td>2</td><td>金海→济州 航班约1小时</td><td>₩40,000–120,000</td></tr><tr><td>济州</td><td>3</td><td>济州→金浦 1小时10分，或仁川</td><td>₩40,000–120,000</td></tr></tbody></table></div></div></div>
+<div class="wrap"><div class="note"><p><b>手机里：</b>这条环线靠几个 App —— KTX 座位用 Korail+，步行和公共交通路线查 NAVER Map，打车用 Kakao T 或 Uber（两者在济州岛上都能用），地铁和公交用 T-money。哪些 App 没有韩国号码、ARC 或韩国卡也能打开，出发前要装好什么，都在<a href="essential-apps-korea.html">必备 App 与验证门槛</a>。</p></div></div>
+
 <section id="route">
     <div class="wrap">
       <div class="sec-head"><h2>路线：为什么是首尔→庆州→釜山→济州</h2><p>一个方向、不走回头路，最后在岛上放慢脚步。</p></div>
@@ -949,10 +952,11 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
 <section id="related">
     <div class="wrap">
       <div class="sec-head"><h2>接下来读</h2></div>
-      <div class="cards-3">
+      <div class="cards-3 cards-2x2">
         <a class="gcard" href="ktx-bus-luggage-guide.html"><span class="k">列车与储物柜</span><h4>KTX、高速巴士与行李</h4><p>用海外卡订票、T-Locker与当天行李配送。</p><span class="go">打开 →</span></a>
         <a class="gcard" href="airport-limousine-vs-arex-guide.html"><span class="k">机场到首尔</span><h4>仁川机场到首尔：AREX还是机场巴士</h4><p>票价、首末班车与买票方式。</p><span class="go">打开 →</span></a>
         <a class="gcard" href="dmz-daytrip-ktx-weekend-guide.html"><span class="k">周末小旅行</span><h4>DMZ、板门店现状与KTX周末1泊2日</h4><p>KTX 1泊2日与2027年坡州DMZ行程。</p><span class="go">打开 →</span></a>
+        <a class="gcard" href="essential-apps-korea.html"><span class="k">手机里</span><h4>必备 App 与验证门槛</h4><p>没有韩国号码、ARC或韩国卡也能打开的 App，以及出发前要装好的东西。</p><span class="go">打开 →</span></a>
       </div>
     </div>
   </section>

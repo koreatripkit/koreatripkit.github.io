@@ -486,6 +486,7 @@ small{font-size:14px;line-height:1.6}
 .route code{font-size:12.5px;background:var(--wash);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)}
 .msgbox{border:1px solid var(--line);border-radius:10px;background:var(--wash);padding:14px 16px;font-size:14px;line-height:1.6;color:var(--ink);white-space:pre-line;margin:14px 0 0}
 .cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cards-2x2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;text-decoration:none;border-bottom-width:1px}
 .gcard:hover{border-color:var(--line-2);box-shadow:0 10px 28px -20px rgba(15,23,42,.45)}
 .gcard .k{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px}
@@ -494,7 +495,7 @@ small{font-size:14px;line-height:1.6}
 .gcard .go{margin-top:auto;font-size:13.5px;font-weight:650;color:var(--blue-ink)}
 .lead-in{font-size:16px;line-height:1.6;color:var(--body);max-width:70ch;margin:0 0 18px}
 @media (max-width:900px){
-  .two-col,.routes,.cards-3{grid-template-columns:1fr}
+  .two-col,.routes,.cards-3,.cards-2x2{grid-template-columns:1fr}
   .cards-3{gap:10px}
 }
 /* ===== at-a-glance summary, jump chips, mobile folds ===== */
@@ -891,6 +892,8 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
     </div>
   </div>
 <div class="wrap"><div class="glance"><div class="ghead"><b>Kết luận nhanh</b><span>Kiểm tra 21/12/2026</span></div><ul><li><b>Vòng đi:</b> Seoul 5 đêm → Gyeongju 2 → Busan 2 → Jeju 3 = 11 đêm, 12 ngày. Bản 10 ngày: Seoul 4, Gyeongju 1, Busan 2, Jeju 2 (9 đêm).</li><li><b>KTX sau sáp nhập 1/9/2026:</b> Seoul–Gyeongju ₩44.500 (1 giờ 58–2 giờ 20), Gyeongju–Busan ₩10.100 (27–36 phút), Busan–Seoul ₩54.400 (2 giờ 18–2 giờ 40). Vé mở bán trước 2 tháng lúc 07:00.</li><li><b>Ga Gyeongju cách khu mộ 10 km về phía tây.</b> Đi buýt 50/51 (khoảng 20 phút, ₩1.450) hoặc taxi (₩15.000–18.000); bến xe cạnh Hwangnidan-gil.</li><li><b>Bay Busan (Gimhae) → Jeju:</b> khoảng 1 giờ, một chiều ₩40.000–120.000 tuỳ ngày. Không có tàu hoả ra Jeju. Jeju–Gimpo 1 giờ 10 phút.</li><li><b>Thuê xe Jeju:</b> tài xế từ 21 tuổi, có bằng từ 1 năm (một số xe 23, 26 hoặc 30); mang hộ chiếu, bằng lái quê nhà và IDP bìa giấy (sổ theo Công ước Geneva 1949 hoặc Vienna 1968, hạng B) — bản gốc — cộng thẻ tín dụng đứng tên người thuê.</li><li><b>Không được thuê:</b> bằng lái Trung Quốc đại lục, Mexico, Indonesia, Colombia; IDP thẻ nhựa; bằng dịch, chỉ bằng EU, giấy "IDL" online. Người Mỹ: chỉ AAA hoặc AATA.</li></ul><div class="gscroll"><table><thead><tr><th>Điểm dừng</th><th>Đêm</th><th>Chặng kế</th><th>Vé người lớn</th></tr></thead><tbody><tr><td>Seoul</td><td>5</td><td>KTX ga Seoul → Gyeongju, 1 giờ 58–2 giờ 20</td><td>₩44.500</td></tr><tr><td>Gyeongju</td><td>2</td><td>KTX → Busan, 27–36 phút</td><td>₩10.100</td></tr><tr><td>Busan</td><td>2</td><td>Bay Gimhae → Jeju, khoảng 1 giờ</td><td>₩40.000–120.000</td></tr><tr><td>Jeju</td><td>3</td><td>Bay Jeju → Gimpo 1 giờ 10, hoặc Incheon</td><td>₩40.000–120.000</td></tr></tbody></table></div></div></div>
+<div class="wrap"><div class="note"><p><b>Trên điện thoại:</b> vòng này chỉ cần vài ứng dụng — Korail+ để đặt ghế KTX, NAVER Map để đi bộ và đi xe công cộng, Kakao T hoặc Uber để bắt taxi (cả hai đều chạy trên đảo Jeju), và T-money cho tàu điện và xe buýt. Ứng dụng nào mở được khi không có số Hàn Quốc, ARC hay thẻ Hàn Quốc, và cần cài gì trước khi bay, có trong <a href="essential-apps-korea.html">Ứng dụng thiết yếu &amp; xác minh</a>.</p></div></div>
+
 <section id="route">
     <div class="wrap">
       <div class="sec-head"><h2>Lộ trình: vì sao Seoul → Gyeongju → Busan → Jeju</h2><p>Một hướng, không quay đầu, kết thúc trên đảo để chậm lại.</p></div>
@@ -949,10 +952,11 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
 <section id="related">
     <div class="wrap">
       <div class="sec-head"><h2>Bài tiếp theo</h2></div>
-      <div class="cards-3">
+      <div class="cards-3 cards-2x2">
         <a class="gcard" href="ktx-bus-luggage-guide.html"><span class="k">Tàu &amp; tủ gửi</span><h4>KTX, xe khách và hành lý ở Hàn Quốc</h4><p>Đặt vé bằng thẻ nước ngoài, T-Locker và giao hành lý trong ngày.</p><span class="go">Mở →</span></a>
         <a class="gcard" href="airport-limousine-vs-arex-guide.html"><span class="k">Sân bay về Seoul</span><h4>Incheon về Seoul: AREX hay buýt limousine</h4><p>Giá vé, chuyến đầu và cuối, cách mua vé.</p><span class="go">Mở →</span></a>
         <a class="gcard" href="dmz-daytrip-ktx-weekend-guide.html"><span class="k">Chuyến cuối tuần</span><h4>DMZ, hiện trạng Panmunjom và KTX 1 đêm 2 ngày</h4><p>Chuyến KTX 1 đêm 2 ngày và tour DMZ Paju 2027.</p><span class="go">Mở →</span></a>
+        <a class="gcard" href="essential-apps-korea.html"><span class="k">Trên điện thoại</span><h4>Ứng dụng thiết yếu &amp; xác minh</h4><p>Ứng dụng nào mở được khi không có số Hàn Quốc, ARC hay thẻ Hàn Quốc — và nên cài gì trước khi bay.</p><span class="go">Mở →</span></a>
       </div>
     </div>
   </section>
