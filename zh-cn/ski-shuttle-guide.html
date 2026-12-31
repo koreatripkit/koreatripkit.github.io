@@ -486,6 +486,7 @@ small{font-size:14px;line-height:1.6}
 .route code{font-size:12.5px;background:var(--wash);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)}
 .msgbox{border:1px solid var(--line);border-radius:10px;background:var(--wash);padding:14px 16px;font-size:14px;line-height:1.6;color:var(--ink);white-space:pre-line;margin:14px 0 0}
 .cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cards-2x2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;text-decoration:none;border-bottom-width:1px}
 .gcard:hover{border-color:var(--line-2);box-shadow:0 10px 28px -20px rgba(15,23,42,.45)}
 .gcard .k{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px}
@@ -494,7 +495,7 @@ small{font-size:14px;line-height:1.6}
 .gcard .go{margin-top:auto;font-size:13.5px;font-weight:650;color:var(--blue-ink)}
 .lead-in{font-size:16px;line-height:1.6;color:var(--body);max-width:70ch;margin:0 0 18px}
 @media (max-width:900px){
-  .two-col,.routes,.cards-3{grid-template-columns:1fr}
+  .two-col,.routes,.cards-3,.cards-2x2{grid-template-columns:1fr}
   .cards-3{gap:10px}
 }
 /* ===== at-a-glance summary, jump chips, mobile folds ===== */
@@ -964,16 +965,18 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
 <details><summary>需要自己带雪衣吗？</summary><p>不用。雪衣裤租一天 ₩25,000–35,000，比买一件厚外套便宜。手套与雪镜请自备；头盔随租借附上或 ₩5,000–8,000。</p></details>
 <details><summary>仁川机场有接驳车吗？</summary><p>龙平与 High1 在 12 月上旬到 2 月下旬卖机场直达巴士（龙平第二航站楼 07:30、09:30，单程约 ₩42,000）。维瓦尔第没有机场线，先坐 AREX 进首尔再换滑雪巴士。</p></details>
 <details><summary>雪融了怎么办？</summary><p>主要雪道靠人工雪维持，但天气太暖时雪场会关闭雪道——2026 年 12 月维瓦尔第就停了一周。接驳车退票只到前一天 16:00，要决定请在那之前。</p></details>
+<details><summary>10～12天的韩国行程里能加一天滑雪吗？</summary><p>可以——放在首尔住的那几晚。12天环线在首尔住5晚（10天版4晚）；维瓦尔第公园06:30的接驳车、去伊利希安江村的火车都在当天晚上把你送回首尔。整条路线、KTX票价和济州租车文件都在<a href="korea-10-12-day-itinerary-jeju-idp-guide.html">10～12天行程</a>里。</p></details>
       </div>
     </div>
   </section>
 <section id="related">
     <div class="wrap">
       <div class="sec-head"><h2>接着看</h2></div>
-      <div class="cards-3">
+      <div class="cards-3 cards-2x2">
         <a class="gcard" href="winter-packing-padding-guide.html"><span class="k">出发前</span><h4>冬季穿着与长款羽绒服</h4><p>零下 8 度穿什么，以及在首尔哪里买 ₩10 万左右的羽绒服。</p><span class="go">打开 →</span></a>
         <a class="gcard" href="yearend-holiday-hours-guide.html"><span class="k">同一周</span><h4>圣诞与新年营业时间</h4><p>12 月 25 日与 1 月 1 日哪些店、银行、宫殿休息。</p><span class="go">打开 →</span></a>
         <a class="gcard" href="transit-card-picker.html"><span class="k">当地</span><h4>交通卡怎么选</h4><p>滑雪巴士、地铁、机场铁路都能用的卡。</p><span class="go">打开 →</span></a>
+        <a class="gcard" href="korea-10-12-day-itinerary-jeju-idp-guide.html"><span class="k">更长行程</span><h4>10～12天环线与济州IDP</h4><p>用KTX和国内航班串起首尔、庆州、釜山、济州：票价、换乘实际时间、行李，以及济州租车要带的三份文件。</p><span class="go">打开 →</span></a>
       </div>
 
     </div>
@@ -1068,6 +1071,14 @@ table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted)
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "主要雪道靠人工雪维持，但天气太暖时雪场会关闭雪道——2026 年 12 月维瓦尔第就停了一周。接驳车退票只到前一天 16:00，要决定请在那之前。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "10～12天的韩国行程里能加一天滑雪吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以——放在首尔住的那几晚。12天环线在首尔住5晚（10天版4晚）；维瓦尔第公园06:30的接驳车、去伊利希安江村的火车都在当天晚上把你送回首尔。整条路线、KTX票价和济州租车文件都在10～12天行程里。"
           }
         }
       ]
